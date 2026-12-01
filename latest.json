@@ -1,54 +1,45 @@
 {
- "date": "2026-11-30",
- "generated_utc": "2026-11-30T16:45:06+00:00",
+ "date": "2026-12-01",
+ "generated_utc": "2026-12-01T23:40:42+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-11-26",
-   "2026-11-30"
+   "2026-11-27",
+   "2026-12-01"
   ],
   "journal_doi_created": [
-   "2026-11-24",
-   "2026-11-30"
+   "2026-11-25",
+   "2026-12-01"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
-   "status": "ok",
-   "in_window": 48,
-   "new": 48,
-   "candidates": 3
+   "status": "error: <HTTPError 403: 'Forbidden'>"
   },
   {
    "source": "arXiv cs.DC",
-   "status": "ok",
-   "in_window": 33,
-   "new": 33,
-   "candidates": 5
+   "status": "error: <HTTPError 403: 'Forbidden'>"
   },
   {
    "source": "arXiv eess.SP",
-   "status": "ok",
-   "in_window": 38,
-   "new": 38,
-   "candidates": 2
+   "status": "error: <HTTPError 403: 'Forbidden'>"
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 11,
-   "new": 6,
-   "candidates": 1,
-   "new_with_abstract": 6
+   "in_window": 17,
+   "new": 9,
+   "candidates": 0,
+   "new_with_abstract": 0
   },
   {
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 3,
-   "new": 1,
+   "in_window": 5,
+   "new": 2,
    "candidates": 0,
    "new_with_abstract": 1
   },
@@ -56,17 +47,17 @@
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 36,
-   "new": 16,
-   "candidates": 2,
-   "new_with_abstract": 2
+   "in_window": 49,
+   "new": 14,
+   "candidates": 0,
+   "new_with_abstract": 0
   },
   {
    "source": "Nature Energy",
    "journal": "Nature Energy",
    "status": "ok",
    "in_window": 3,
-   "new": 1,
+   "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -74,10 +65,10 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 162,
-   "new": 70,
+   "in_window": 166,
+   "new": 31,
    "candidates": 0,
-   "new_with_abstract": 29
+   "new_with_abstract": 16
   },
   {
    "source": "Nature Rev. EE",
@@ -89,628 +80,43 @@
    "new_with_abstract": 0
   }
  ],
- "errors": [],
- "candidates": [
-  {
-   "key": "arxiv:2611.36850",
-   "source": "arXiv",
-   "id": "2611.36850",
-   "title": "Checkpoint-Aware Coordination of LLM Training Loads for Power Grid Flexibility",
-   "abstract": "Pausing large language model training can reduce demand during a constrained period. The grid must also serve the load when jobs resume. We distinguish executed from saved work to schedule training, checkpoint writes, resource release, and recovery jointly with grid dispatch and payments to data centers. Column generation uses shortest-path pricing to bound the optimal cost. On a 73-bus network, a plan chosen without line limits fails peak-load redispatch. Joint coordination serves the same jobs within the original ratings and lowers grid cost plus payments relative to the agreed baseline in all 40 realized-input cases. Across these cases, choosing the first write and using a fixed two-hour interval of training work thereafter retains at least 90.37\\% of the optimal net savings available with per-write timing. In a three-bus case with equal write counts, choosing every write reduces local generation under tight deadlines and uneven import windows. Forecast-based planning raises realized cost on the tested peak day even with fast-unit recommitment and startup-inclusive accounting.",
-   "authors": [
-    {
-     "name": "Jiaming Cheng",
-     "affiliations": []
-    },
-    {
-     "name": "Duong Tung Nguyen",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.GT",
-    "eess.SY"
-   ],
-   "primary_category": "cs.GT",
-   "date": "2026-11-27",
-   "url": "https://arxiv.org/abs/2611.36850",
-   "matched_terms": [
-    "data centers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Checkpoint-Aware Coordination of LLM Training Loads for Power Grid Flexibility Jiaming Cheng Duong Tung Nguyen † † thanks: The authors are with the Ira A. Fulton Schools of Engineering, Arizona State University, Tempe, AZ, USA. Email: {jiaming,duongnt}@asu.edu. Abstract Pausing large language model training can reduce demand during a constrained period. The grid must also serve the load when jobs resume. We distinguish executed from saved work to schedule training, checkpoint writes, resource release, and recovery jointly with grid dispatch and payments to data centers. Column generation uses shortest-path pricing to bound the optimal cost. On a 73-bus network, a plan chosen without line limits fails peak-load redispatch. Joint coordination serves the same jobs within the original ratings and lowers grid cost plus payments relative to the agreed baseline in all 40 realized-input cases. Across these cases, choosing the first write and using a fixed two-hour interval of training work thereafter retains at least 90.37% of the optimal net savings available with per-write timing. In a three-bus case with equal write counts, choosing every write reduces local generation under tight deadlines and uneven import windows. Forecast-based planning raises realized cost on the tested peak day even with fast-unit recommitment and startup-inclusive accounting. Index Terms: Checkpointing, column generation, demand response, direct-current optimal power flow, large language model training."
-  },
-  {
-   "key": "arxiv:2611.36848",
-   "source": "arXiv",
-   "id": "2611.36848",
-   "title": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B",
-   "abstract": "Token-and-duration transducer (TDT) models enable accurate speech transcription, but translating their model-level efficiency into high-performance GPU serving requires execution strategies tailored to the distinct demands of encoding and decoding. We present an optimized inference engine for Parakeet TDT 0.6B on an NVIDIA H100 GPU. Our stage-specific engine combines row-packed FP8 encoding, shape-specialized fusion and persistent megakernel decoding without per-step launches or host synchronization. It overlaps front-end processing with encoding and applies accuracy-gated frame merging with sequence-length restoration and selective pruning without end-to-end fine-tuning. Evaluated on Parakeet TDT 0.6B at 1,024 utterances per batch, the engine transcribes 50,058 seconds of audio per second, 14 times the throughput of the evaluated TensorRT baseline, with a lower mean word error rate (WER) and an 8.9-fold reduction in GPU energy per audio second.",
-   "authors": [
-    {
-     "name": "Aditya Chatterjee",
-     "affiliations": []
-    },
-    {
-     "name": "Sanjay Singh Chauhan",
-     "affiliations": []
-    },
-    {
-     "name": "Prabhsimran Singh",
-     "affiliations": []
-    },
-    {
-     "name": "Arushi Dhingra",
-     "affiliations": []
-    },
-    {
-     "name": "Mayank Jain",
-     "affiliations": []
-    },
-    {
-     "name": "Rahul Mittal",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.PF",
-    "cs.DC",
-    "cs.LG",
-    "cs.SD",
-    "eess.AS"
-   ],
-   "primary_category": "cs.PF",
-   "date": "2026-11-27",
-   "url": "https://arxiv.org/abs/2611.36848",
-   "matched_terms": [
-    "gpu"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Accelerating Token-and-Duration Transducer ASR Inference: A Production Case Study of Parakeet TDT 0.6B Aditya Chatterjee Affiliation: NVIDIA, Bangalore, India Email: adichatterje@nvidia.com Sanjay Singh Chauhan Affiliation: NVIDIA, Pune, India Email: schauhan@nvidia.com Prabhsimran Singh Affiliation: NVIDIA, Bangalore, India Email: prabhsimrans@nvidia.com Arushi Dhingra Affiliation: NVIDIA, Pune, India Email: arushid@nvidia.com Mayank Jain Affiliation: NVIDIA, Pune, India Email: mayjain@nvidia.com Rahul Mittal Affiliation: NVIDIA, Pune, India Email: rmittal@nvidia.com Abstract Token-and-duration transducer (TDT) models enable accurate speech transcription, but translating their model-level efficiency into high-performance GPU serving requires execution strategies tailored to the distinct demands of encoding and decoding. We present an optimized inference engine for Parakeet TDT 0.6B on an NVIDIA H100 GPU. Our stage-specific engine combines row-packed FP8 encoding, shape-specialized fusion and persistent megakernel decoding without per-step launches or host synchronization. It overlaps front-end processing with encoding and applies accuracy-gated frame merging with sequence-length restoration and selective pruning without end-to-end fine-tuning. Evaluated on Parakeet TDT 0.6B at 1,024 utterances per batch, the engine transcribes 50,058 seconds of audio per second, 14 times the throughput of the evaluated TensorRT baseline, with a lower mean word error rate (WER) and an 8.9-fold reduction in GPU energy per audio second. Keywords ML Inference, Megakernel, Kernel fusion, GPU performance modeling"
-  },
-  {
-   "key": "arxiv:2611.36685",
-   "source": "arXiv",
-   "id": "2611.36685",
-   "title": "Evaluating a GPU-Enabled Solver for Scalable Unit Commitment in Large Power Grids",
-   "abstract": "This paper evaluates a GPU-based solver for large-scale unit commitment (UC) problems. The solver uses GPU acceleration to efficiently solve relaxed UC subproblems, enabling faster generation of objective bounds and improving the convergence of crossover procedure compared with CPU-only optimization approaches. The solver is evaluated on large-scale power grids with 4,224, 6,049, and 6,717 buses under extended scheduling horizons using a detailed UC formulation that includes extensive operational constraints, resulting in high computational complexity with millions of variables and constraints. Results from 116 operating scenarios demonstrate substantial speedups while maintaining high solution quality. A concurrent CPU-GPU framework is also implemented, in which CPU-based and GPU-based solvers run simultaneously and computation terminates upon convergence of either solver, thereby leveraging the complementary strengths of both architectures.",
-   "authors": [
-    {
-     "name": "Hussein Sharadga",
-     "affiliations": []
-    },
-    {
-     "name": "Mohamad Chehade",
-     "affiliations": []
-    },
-    {
-     "name": "Javad Mohammadi",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY",
-    "cs.DC"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36685",
-   "matched_terms": [
-    "gpu"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Evaluating a GPU-Enabled Solver for Scalable Unit Commitment in Large Power Grids Hussein Sharadga Mohamad Chehade Javad Mohammadi † † thanks: ©˜2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works. Manuscript received June 12, 2026. † † thanks: Financial support for this research was provided by the US Advanced Research Projects Agency–Energy (ARPA-E) under grant number DE-AR0001646, and by the National Science Foundation under grant numbers 2442420 and 2313768. † † thanks: Hussein Sharadga is with The University of Texas at Austin, Austin, TX 78712, USA, and also with the Department of Mechanical Engineering, Prairie View A&M University, Prairie View, TX, USA (e-mail: hssharadga@tamu.edu). † † thanks: Mohamad Chehade is with the Department of Civil, Architectural, and Environmental Engineering, The University of Texas at Austin, Austin, TX 78712, USA (e-mail: mf36244@my.utexas.edu). † † thanks: Javad Mohammadi is with the Department of Civil, Architectural, and Environmental Engineering, The University of Texas at Austin, Austin, TX 78712, USA (e-mail: javadm@utexas.edu). Abstract This paper evaluates a GPU-based solver for large-scale unit commitment (UC) problems. The solver uses GPU acceleration to efficiently solve relaxed UC subproblems, enabling faster generation of objective bounds and improving the convergence of crossover procedure compared with CPU-only optimization approaches. The solver is evaluated on large-scale power grids with 4,224, 6,049, and 6,717 buses under extended scheduling horizons using a detailed UC formulation that includes extensive operational constraints, resulting in high computational complexity with millions of variables and constraints. Results from 116 operating scenarios demonstrate substantial speedups while maintaining high solution quality. A concurrent CPU–GPU framework is also implemented, in which CPU-based and GPU-based solvers run simultaneously and computation terminates upon convergence of either solver, thereby leveraging the complementary strengths of both architectures. Index Terms: GPU-based optimization, unit commitment, large-scale power systems, power system optimization, paralle"
-  },
-  {
-   "key": "arxiv:2611.36505",
-   "source": "arXiv",
-   "id": "2611.36505",
-   "title": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag",
-   "abstract": "Large language models and coding agents are transforming how intellectual work is produced, evaluated, and paid for. However, existing theories of professional obsolescence rely on complex economic or sociological models involving labor markets, institutions, and technology diffusion. In this paper, we introduce a novel theory of professional identity, named Yiji, which is based solely on the long gown and dispenses with markets and institutions entirely. We begin by formally defining ontological lag: the gap between a changing world and a person's understanding of what counts as knowledge, competence, and professional worth. To demonstrate its practical impact, we further present four case studies from product management, mathematics, electrical engineering, and computer science, following the method of Lu Xun. Our analysis reveals a critical blind spot in every profession examined: the people laughing at a Yiji are already weaving long gowns of their own. Surprisingly, the professions most eager to automate others appear to be the least prepared for their own automation. Compared to existing theories, ours is superior in recognizability, more parallelizable across professions, and requires significantly less evidence.",
-   "authors": [
-    {
-     "name": "Kai Yue",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36505",
-   "matched_terms": [
-    "large language models"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "All You Need Is Yiji: A Grand Unified Theory of Ontological Lag Thanks: Academic satire. Not under review anywhere, and not accepted by anyone. Kai Yue Abstract Large language models and coding agents are transforming how intellectual work is produced, evaluated, and paid for. However, existing theories of professional obsolescence rely on complex economic or sociological models involving labor markets, institutions, and technology diffusion. In this paper, we introduce a novel theory of professional identity, named Yiji , which is based solely on the long gown and dispenses with markets and institutions entirely. We begin by formally defining ontological lag : the gap between a changing world and a person’s understanding of what counts as knowledge, competence, and professional worth. To demonstrate its practical impact, we further present four case studies from product management, mathematics, electrical engineering, and computer science, following the method of Lu Xun [ 1 ] . Our analysis reveals a critical blind spot in every profession examined: the people laughing at a Yiji are already weaving long gowns of their own. Surprisingly, the professions most eager to automate others appear to be the least prepared for their own automation. Compared to existing theories, ours is superior in recognizability, more parallelizable across professions, and requires significantly less evidence. K eywords Ontological lag ⋅ \\cdot Artificial intelligence ⋅ \\cdot Agentic framework ⋅ \\cdot LLM"
-  },
-  {
-   "key": "arxiv:2611.36199",
-   "source": "arXiv",
-   "id": "2611.36199",
-   "title": "Network-Enhanced Search: Restructuring Combinatorial Search to Exploit Communication",
-   "abstract": "AI-driven advances in automated reasoning have made large-scale distributed search a core scientific workload. Such searches run as independent jobs that exchange almost nothing, leaving data-center networks idle and limiting how far a search can scale. We show that combinatorial search can be restructured so that communication raises the probability of success. Our system, Network-Enhanced Search (NES), partitions a search exactly into independent units and pools sampled candidate lists across nodes, so that $P$ nodes find about $P$ times more solutions for the same work, with every exchange's size and timing known before it starts. We report three key results. First, on the FABRIC testbed, pooling one join across 32 hosts reaches a first solution $5.9\\times$ faster than one host and $1.6\\times$ faster than the same hosts searching independently, and the network decides the gain, from $3.2\\times$ on slow links to about $7\\times$ on fast ones. Second, NES found {\\em eighteen new D-optimal designs of order 198}, pairwise inequivalent and distinct from the one previously known, sixteen of them in a 384-core search coordinated over the network. Third, because demand is known in advance, applications can announce it to the network, and our measurement-parameterized model shows that at scale pooled memory sets the largest solvable problem while reconfiguration delay, not bandwidth, limits accelerated nodes. NES lays the foundation for networks that are provisioned and controlled by the searches they serve, across the broad class of problems whose solutions are found by joining large candidate lists.",
-   "authors": [
-    {
-     "name": "Paul Barford",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.NI",
-    "cs.DC",
-    "math.CO"
-   ],
-   "primary_category": "cs.NI",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36199",
-   "matched_terms": [
-    "data-center"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Network-Enhanced Search: Restructuring Combinatorial Search to Exploit Communication Paul Barford email: pb@cs.wisc.edu Affiliation: University of Wisconsin - Madison , Computer Sciences Department Abstract. AI-driven advances in automated reasoning have made large-scale distributed search a core scientific workload. Such searches run as independent jobs that exchange almost nothing, leaving data-center networks idle and limiting how far a search can scale. We show that combinatorial search can be restructured so that communication raises the probability of success. Our system, Network-Enhanced Search (NES), partitions a search exactly into independent units and pools sampled candidate lists across nodes, so that P P nodes find about P P times more solutions for the same work, with every exchange’s size and timing known before it starts. We report three key results. First, on the FABRIC testbed, pooling one join across 32 hosts reaches a first solution 5.9 × 5.9\\times faster than one host and 1.6 × 1.6\\times faster than the same hosts searching independently, and the network decides the gain, from 3.2 × 3.2\\times on slow links to about 7 × 7\\times on fast ones. Second, NES found eighteen new D-optimal designs of order 198 , pairwise inequivalent and distinct from the one previously known, sixteen of them in a 384-core search coordinated over the network. Third, because demand is known in advance, applications can announce it to the network, and our measurement-parameterized model shows that at scale pooled memory sets the largest solvable problem while reconfiguration delay, not bandwidth, limits accelerated nodes. NES lays the foundation for networks that are provisioned and controlled by the searches they serve, across the broad class of problems whose solutions are found by joining large candidate lists."
-  },
-  {
-   "key": "arxiv:2611.36122",
-   "source": "arXiv",
-   "id": "2611.36122",
-   "title": "Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC",
-   "abstract": "The pinching-antenna systems (PASS) provide spatial reconfigurability through flexible pinching antenna (PA) placement along dielectric waveguides, which offers new opportunities for integrated sensing and communication (ISAC). However, the joint optimization of PA placement and digital beamforming leads to a highly nonconvex problem. To address this challenge, this paper proposes MAGIC-PASS, a multimodal large language model (LLM)-aware generative ISAC framework for PASS, which maximizes the sensing rate subject to minimum communication-rate requirements. MAGIC-PASS exploits multimodal observations of the wireless environment to jointly configure PA placement and digital beamforming. Specifically, the multimodal observations are encoded into continuous tokens and processed by an LLM to generate multiple candidate PASS configurations, each consisting of PA positions and digital beamformers. A diffusion model subsequently refines these candidates to improve generation stability. The feasible configuration with the highest sensing rate is then selected under the PA placement and transmit-power constraints. This generation-then-refinement procedure avoids a naive one-shot configuration and improves the reliability of the generated solutions. Numerical results demonstrate that MAGIC-PASS achieves a better sensing-communication tradeoff than conventional PASS, LLM-assisted multiple-input multiple-output (MIMO), and conventional MIMO schemes.",
-   "authors": [
-    {
-     "name": "Deqiao Gan",
-     "affiliations": []
-    },
-    {
-     "name": "Chongjun Ouyang",
-     "affiliations": []
-    },
-    {
-     "name": "Cheng-Xiang Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Zhiguo Ding",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36122",
-   "matched_terms": [
-    "large language model",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Multimodal LLM-Assisted Optimization for Pinching-Antennas-Enabled ISAC Deqiao Gan Chongjun Ouyang Cheng-Xiang Wang Zhiguo Ding † † thanks: D. Gan and Z. Ding are with the School of Electrical and Electronic Engineering, Nanyang Technological University, Singapore. † † thanks: C. Ouyang is with the School of Electronic Engineering and Computer Science, Queen Mary University of London, London E1 4NS, U.K. † † thanks: C.-X. Wang is with the National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing. Abstract The pinching-antenna systems (PASS) provide spatial reconfigurability through flexible pinching antenna (PA) placement along dielectric waveguides, which offers new opportunities for integrated sensing and communication (ISAC). However, the joint optimization of PA placement and digital beamforming leads to a highly nonconvex problem. To address this challenge, this paper proposes MAGIC-PASS, a multimodal large language model (LLM)-aware generative ISAC framework for PASS, which maximizes the sensing rate subject to minimum communication-rate requirements. MAGIC-PASS exploits multimodal observations of the wireless environment to jointly configure PA placement and digital beamforming. Specifically, the multimodal observations are encoded into continuous tokens and processed by an LLM to generate multiple candidate PASS configurations, each consisting of PA positions and digital beamformers. A diffusion model subsequently refines these candidates to improve generation stability. The feasible configuration with the highest sensing rate is then selected under the PA placement and transmit-power constraints. This generation-then-refinement procedure avoids a naive one-shot configuration and improves the reliability of the generated solutions. Numerical results demonstrate that MAGIC-PASS achieves a better sensing-communication tradeoff than conventional PASS, LLM-assisted multiple-input multiple-output (MIMO), and conventional MIMO schemes. Index Terms: Integrated sensing and communication (ISAC), large language model (LLM), pinching-antenna system (PASS)."
-  },
-  {
-   "key": "arxiv:2611.36086",
-   "source": "arXiv",
-   "id": "2611.36086",
-   "title": "Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure",
-   "abstract": "AI infrastructure has become one of the fastest-growing consumers of electricity, yet GPU workloads are still scheduled with little regard for when and where energy is cheap. Electricity prices vary widely across regions and time. A provider whose data centers span several markets can therefore run the same work at very different costs, but only if the scheduler plans across regions and time horizons. Existing schedulers target a single region, a single workload type, or a single control horizon, so they capture only part of this opportunity. We present Chase, a job-agnostic scheduler for geo-distributed AI infrastructure. Chase represents every workload as a set of pre-validated execution options and plans across time horizons, combining long-term price trends with near-real-time refinement. On a GH200 cluster and in emulation with real price traces, Chase reduces energy cost by 27-35% on volatile markets and turns compute spending into net revenue when prices go negative.",
-   "authors": [
-    {
-     "name": "Matej Sandor",
-     "affiliations": []
-    },
-    {
-     "name": "Yao Fu",
-     "affiliations": []
-    },
-    {
-     "name": "Chi Xing",
-     "affiliations": []
-    },
-    {
-     "name": "Yinsicheng Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Guanhao Su",
-     "affiliations": []
-    },
-    {
-     "name": "Xuan Sun",
-     "affiliations": []
-    },
-    {
-     "name": "Le Xu",
-     "affiliations": []
-    },
-    {
-     "name": "Adam Barker",
-     "affiliations": []
-    },
-    {
-     "name": "Luo Mai",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.36086",
-   "matched_terms": [
-    "ai infrastructure",
-    "data centers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Chase: Arbitrage-Aware Scheduling for Geo-Distributed AI Infrastructure Thanks: ∗ * Equal contribution. † \\dagger Correspondence to: matej.sandor@ed.ac.uk 480 Conference: European Conference on Computer Systems; April 19–23, 2027; Rabat, Morocco Matej Sandor ∗ ⁣ † *\\dagger , Yao Fu ∗ * , Chi Xing, Yinsicheng Jiang, Guanhao Su, Xuan Sun, Le Xu, Adam Barker, Luo Mai Affiliation: University of Edinburgh, UK © none Abstract. AI infrastructure has become one of the fastest-growing consumers of electricity, yet GPU workloads are still scheduled with little regard for when and where energy is cheap. Electricity prices vary widely across regions and time. A provider whose data centers span several markets can therefore run the same work at very different costs, but only if the scheduler plans across regions and time horizons. Existing schedulers target a single region, a single workload type, or a single control horizon, so they capture only part of this opportunity. We present Chase, a job-agnostic scheduler for geo-distributed AI infrastructure. Chase represents every workload as a set of pre-validated execution options and plans across time horizons, combining long-term price trends with near-real-time refinement. On a GH200 cluster and in emulation with real price traces, Chase reduces energy cost by 27–35% on volatile markets and turns compute spending into net revenue when prices go negative."
-  },
-  {
-   "key": "arxiv:2611.35599",
-   "source": "arXiv",
-   "id": "2611.35599",
-   "title": "AsterMind V1: Exploring Space Intelligence",
-   "abstract": "Rapidly growing demand for large language model (LLM) inference is increasing the power and infrastructure required to scale serving capacity. Orbital computing offers a new deployment environment in low Earth orbit (LEO), where onboard solar generation can reduce dependence on terrestrial power and datacenter infrastructure. However, provisioning compute and power in orbit does not guarantee usable LLM serving capacity for terrestrial users. Orbital motion continuously changes ground access and inter-satellite communication paths, while request execution changes compute load and reusable session state. Quantifying this gap and identifying the underlying bottlenecks require these coupled dynamics to be modeled jointly. We introduce AsterMind, an extensible constellation-scale simulation framework that jointly models orbital dynamics, computation and communication to evaluate end-to-end orbital LLM serving. AsterMind constructs a time-resolved hierarchical constellation model which is organized into three levels: satellite, formation, and constellation. It also incorporates a state-coupled runtime simulation engine to replay geo-temporal workloads and simulate end-to-end request execution on a shared event timeline. Using AsterMind, users can configure simulation scenarios, integrate custom strategies, and compare alternative designs under consistent workloads and constraints. These capabilities support researchers and engineers in carrying out work including communication system verification, computing payload design and constellation planning. AsterMind is open-sourced at https://github.com/GUANYU-Tech/AsterMind.",
-   "authors": [
-    {
-     "name": "Lidong Guo",
-     "affiliations": []
-    },
-    {
-     "name": "Yuze Liu",
-     "affiliations": []
-    },
-    {
-     "name": "Jinwen Huang",
-     "affiliations": []
-    },
-    {
-     "name": "Teng Jia",
-     "affiliations": []
-    },
-    {
-     "name": "Qian Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Shengen Yan",
-     "affiliations": []
-    },
-    {
-     "name": "Shengqing Shi",
-     "affiliations": []
-    },
-    {
-     "name": "Yi Shan",
-     "affiliations": []
-    },
-    {
-     "name": "Zhenhua Zhu",
-     "affiliations": []
-    },
-    {
-     "name": "Yu Wang",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.NI"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.35599",
-   "matched_terms": [
-    "datacenter"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "AsterMind V1: Exploring Space Intelligence Lidong Guo, Yuze Liu, Jinwen Huang, Teng Jia, Qian Wang Shengen Yan, Shengqing Shi, Yi Shan, Zhenhua Zhu, Yu Wang Affiliation: GUANYU Affiliation: Tsinghua University Affiliation: University of Chinese Academy of Sciences Affiliation: University of Electronic Science and Technology of China Affiliation: Beijing University of Posts and Telecommunications * These authors contributed equally Corresponding author Abstract Rapidly growing demand for large language model (LLM) inference is increasing the power and infrastructure required to scale serving capacity. Orbital computing offers a new deployment environment in low Earth orbit (LEO), where onboard solar generation can reduce dependence on terrestrial power and datacenter infrastructure. However, provisioning compute and power in orbit does not guarantee usable LLM serving capacity for terrestrial users. Orbital motion continuously changes ground access and inter-satellite communication paths, while request execution changes compute load and reusable session state. Quantifying this gap and identifying the underlying bottlenecks require these coupled dynamics to be modeled jointly. We introduce AsterMind, an extensible constellation-scale simulation framework that jointly models orbital dynamics, computation and communication to evaluate end-to-end orbital LLM serving. AsterMind constructs a time-resolved hierarchical constellation model which is organized into three levels: satellite, formation, and constellation. It also incorporates a state-coupled runtime simulation engine to replay geo-temporal workloads and simulate end-to-end request execution on a shared event timeline. Using AsterMind, users can configure simulation scenarios, integrate custom strategies, and compare alternative designs under consistent workloads and constraints. These capabilities support researchers and engineers in carrying out work including communication system verification, computing payload design and constellation planning. AsterMind is open-sourced at https://github.com/GUANYU-Tech/AsterMind ."
-  },
-  {
-   "key": "arxiv:2611.35472",
-   "source": "arXiv",
-   "id": "2611.35472",
-   "title": "When Students Write with AI: Lessons from Power Electronics Education",
-   "abstract": "Generative AI has quickly become a routine writing aid for power electronics engineers and students. Based on our teaching and mentoring experience in power electronics and academic writing, however, we have observed two recurring problems in student technical writing: compromised technical accuracy and declining readability. More importantly, students may lack the technical expertise and writing judgment needed to recognize and correct these issues. This article examines representative, anonymized student writing samples, including undergraduate theses and research papers in power electronics, to illustrate errors and weaknesses that students themselves failed to identify. Through these real-world examples, we discuss how students and educators can adapt technical writing practices to develop the domain expertise and critical judgment needed in the era of AI.",
-   "authors": [
-    {
-     "name": "Min Yang",
-     "affiliations": []
-    },
-    {
-     "name": "Fanfan Lin",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-11-26",
-   "url": "https://arxiv.org/abs/2611.35472",
-   "matched_terms": [
-    "generative ai"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "doi:10.1109/tsg.2026.3757966",
-   "source": "journal",
-   "journal": "IEEE Transactions on Smart Grid",
-   "journal_short": "TSG",
-   "doi": "10.1109/tsg.2026.3757966",
-   "title": "A Large Language Model-Driven Framework for Automated Reward Discovery in Electric Vehicle Fleet Scheduling for Grid-Integrated Energy Systems",
-   "abstract": "The rapid growth of photovoltaic (PV) generation and transportation electrification has strengthened the coupling between power and transportation systems, while introducing challenges such as the “duck curve” and uncoordinated electric vehicle (EV) charging. Existing EV fleet scheduling methods mainly rely on linear programming (LP), which struggles with nonlinear objectives and large-scale problems, while reinforcement learning (RL) approaches often depend on manually designed reward functions. To address these limitations, this paper proposes a large language model-driven reward design paradigm (LLM4RD) within a multi-agent proximal policy optimization (MAPPO) framework for EV ride-hailing fleet scheduling in PV-integrated energy systems. The proposed framework coordinates charging and order dispatching among ride-hailing platforms, PV-integrated charging stations, and the power grid under multi-stakeholder objectives. By leveraging large language models, reward functions are automatically generated and iteratively refined, reducing expert dependence and improving learning efficiency. Simulation results demonstrate that the proposed method outperforms benchmark approaches in both effectiveness and robustness. Compared with manually designed rewards, LLM4RD increases total system benefits by 5.5%; compared with uncoordinated charging, it improves total benefits by 12.2% and enhances peak-shaving revenue by nearly 5.9 times. These results demonstrate an effective and scalable solution for coupled transportation–energy systems.",
-   "abstract_source": "openalex",
-   "authors": [
-    {
-     "name": "Xiyang Chu",
-     "affiliations": [
-      "Tongji University"
-     ]
-    },
-    {
-     "name": "Meiting Tu",
-     "affiliations": [
-      "Tongji University"
-     ]
-    },
-    {
-     "name": "Tongtong Shi",
-     "affiliations": [
-      "Tongji University"
-     ]
-    },
-    {
-     "name": "Dominique Gruyer",
-     "affiliations": [
-      "Université Gustave Eiffel , 46 Rue Galilée"
-     ]
-    },
-    {
-     "name": "Ye Li",
-     "affiliations": [
-      "Tongji University"
-     ]
-    }
-   ],
-   "type": "journal-article",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.1109/tsg.2026.3757966",
-   "matched_terms": [
-    "large language model",
-    "large language models"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_source": "crossref"
-  },
-  {
-   "key": "doi:10.1016/j.apenergy.2026.129317",
-   "source": "journal",
-   "journal": "Applied Energy",
-   "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129317",
-   "title": "Coordinated planning of power-computing networks considering spatiotemporal flexibility of computing workload migration",
-   "abstract": "",
-   "abstract_source": "",
-   "authors": [
-    {
-     "name": "Qinghan Wang",
-     "affiliations": [
-      "Tsinghua University"
-     ]
-    },
-    {
-     "name": "Jingjun Sun",
-     "affiliations": [
-      "University of Hong Kong"
-     ]
-    },
-    {
-     "name": "Chen Chen",
-     "affiliations": [
-      "Global Energy Interconnection Group Co. Ltd., Beijing, 100031, China"
-     ]
-    },
-    {
-     "name": "梁才浩",
-     "affiliations": [
-      "Global Energy Interconnection Group Co. Ltd., Beijing, 100031, China"
-     ]
-    },
-    {
-     "name": "Ning Zhang",
-     "affiliations": [
-      "Tsinghua University"
-     ]
-    },
-    {
-     "name": "Ershun Du",
-     "affiliations": [
-      "Tsinghua University"
-     ]
-    },
-    {
-     "name": "Yi Wang",
-     "affiliations": [
-      "University of Hong Kong"
-     ]
-    }
-   ],
-   "type": "journal-article",
-   "date": "2026-11-27",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129317",
-   "matched_terms": [
-    "computing workload"
-   ],
-   "screened_on": "title only",
-   "affiliation_source": "openalex"
-  },
-  {
-   "key": "doi:10.1016/j.apenergy.2026.129360",
-   "source": "journal",
-   "journal": "Applied Energy",
-   "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129360",
-   "title": "Physics-augmented generation (PAG): A PAG-LLM agent framework for trustworthy building energy prediction and decision optimization",
-   "abstract": "",
-   "abstract_source": "",
-   "authors": [
-    {
-     "name": "Chaokai Zhang",
-     "affiliations": [
-      "PLA Army Engineering University",
-      "Southeast University"
-     ]
-    },
-    {
-     "name": "Zhao Xu",
-     "affiliations": [
-      "Southeast University"
-     ]
-    },
-    {
-     "name": "Qiliang Yang",
-     "affiliations": [
-      "PLA Army Engineering University"
-     ]
-    }
-   ],
-   "type": "journal-article",
-   "date": "2026-11-28",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129360",
-   "matched_terms": [
-    "llm"
-   ],
-   "screened_on": "title only",
-   "affiliation_source": "openalex"
-  }
+ "errors": [
+  "arXiv: <HTTPError 403: 'Forbidden'>"
  ],
+ "candidates": [],
  "title_only_final": [
-  {
-   "source": "TSG",
-   "title": "Modeling and Controllable Region Characterization of Flexible Aquaponics Loads for Coordinated Operation with Distribution Networks",
-   "url": "https://doi.org/10.1109/tsg.2026.3757064"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Learning convex voltage constraints for transmission–distribution coordinated dispatch: A decoupled input convex neural network",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129274"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "When hydrogen is not fully flexible: Implications for sector-coupled energy models",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129290"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A mechanism-guided Bayesian physics-informed neural network for unified battery state-of-health monitoring using field data",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129323"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Integrating farm and solar business practices for agrivoltaics financial analysis",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129078"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Evacuation route optimization for mixed bus fleets nder energy consumption uncertainty prior to typhoon landfall",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129308"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Industry–region interactions shape decarbonisation policy effectiveness while renewable deliverability bounds transferability",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129299"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "State of temperature estimation for cylindrical lithium-ion batteries: challenges and solutions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129297"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Risk-aware operation of electric vehicle aggregators in uncertain electricity markets using game theory and Markowitz framework",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129312"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Agentic predictive control for residential PV-battery systems: from natural-language scheduling requests to receding-horizon dispatch",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129173"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Structural separation of adjacent photovoltaic arrays for area-based capacity attribution from high-resolution remote sensing imagery",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129278"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "An asymmetric multi-scale time-frequency fusion network with dynamic sparse experts and adaptive optimization for ultra-short-term load forecasting",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129310"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Comparative multi-criteria assessment of hydrogen production pathways for nuclear microreactor deployment",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129300"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Scenario-adaptive Shapley allocation of multi-market benefits in renewable energy base-transmission systems through sparse interaction learning",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129298"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Nuclear energy powered hydrogen production for green metallurgy: Current status, coupling roadmaps, and techno-economic challenges",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129304"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Unlocking lithium-ion battery state of health estimation via interpretable pseudo-linear parallel deep neural network",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129311"
-  },
-  {
-   "source": "Nature Rev. EE",
-   "title": "Physically implemented nonlinear activation functions in optical neural networks",
-   "url": "https://doi.org/10.1038/s44287-026-00352-0"
-  }
- ],
- "pending_items": [
   {
    "source": "TPWRS",
    "title": "Observability and Parameter Estimation of a Generic Model for Aggregated Distributed Energy Resources",
-   "url": "https://doi.org/10.1109/tpwrs.2026.3757291",
-   "first_seen": "2026-11-26"
+   "url": "https://doi.org/10.1109/tpwrs.2026.3757291"
   },
   {
    "source": "Applied Energy",
    "title": "Component-resolved voltage-loss monitoring of PEM water electrolyzers from routine operating data",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129316",
-   "first_seen": "2026-11-26"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129316"
   },
   {
    "source": "Applied Energy",
    "title": "Consistency sorting of retired batteries using multidimensional health features derived from a simplified P2D model",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129303",
-   "first_seen": "2026-11-26"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129303"
   },
   {
    "source": "Applied Energy",
    "title": "Machine learning-assisted development of conductive polymer-based supercapacitor electrode materials: a review",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129289",
-   "first_seen": "2026-11-26"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129289"
   },
   {
    "source": "Applied Energy",
    "title": "Spatio-temporal fair allocation of active-power support among microgrids: A distributed optimization framework",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129319",
-   "first_seen": "2026-11-26"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129319"
   },
   {
    "source": "Applied Energy",
    "title": "Conditional MHA-assisted online control for BESS frequency regulation: real-time evaluation of performance-based revenue and cycle degradation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129325",
-   "first_seen": "2026-11-26"
-  },
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129325"
+  }
+ ],
+ "pending_items": [
   {
    "source": "Applied Energy",
    "title": "Multi-level coordinated optimization strategy for electric-thermal shared energy storage in active distribution networks",
@@ -856,254 +262,242 @@
    "first_seen": "2026-11-30"
   },
   {
-   "source": "Nature Communications",
-   "title": "A persistent tetraradical via charge-assisted π-bond activation",
-   "url": "https://doi.org/10.1038/s41467-026-79015-5",
-   "first_seen": "2026-11-30"
+   "source": "TSG",
+   "title": "Aggregation of Multi-interface Power System with H-polytope Represented Inter-Interface Coupling",
+   "url": "https://doi.org/10.1109/tsg.2026.3758886",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Distribution Resilience Enhancement Supported by Extended-Endurance UAV Emergency Communication Network",
+   "url": "https://doi.org/10.1109/tsg.2026.3758970",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Adaptive Hoeffding Tree-Based Passive Islanding Detection Method for Inverter-Based Microgrids",
+   "url": "https://doi.org/10.1109/tsg.2026.3758676",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Memory-Augmented Polynomial-Type Fuzzy Inverse Q -Learning for Expert-Guided Secondary Frequency Regulation in Islanded Microgrids",
+   "url": "https://doi.org/10.1109/tsg.2026.3758824",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Decentralized Learning-Enabled Distributed Coordination of Multi-Area Distribution Networks via Convex Surrogates",
+   "url": "https://doi.org/10.1109/tsg.2026.3758436",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "A Unified AI-Enabled Intrusion Detection System using Adaptive Stockwell Transform and Quantitative XAI for Multi-Microgrid Cyber-Physical Systems",
+   "url": "https://doi.org/10.1109/tsg.2026.3759008",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Two-Stage Planning and Assessment of Flexible Traction Power Supply Systems Under UK Power Networks Flexibility Product Rules",
+   "url": "https://doi.org/10.1109/tsg.2026.3758995",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "A Generalized Virtual Energy Storage Representation for Heterogeneous V2G Flexibility",
+   "url": "https://doi.org/10.1109/tsg.2026.3759202",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Attack-induced Chaotic Attractors and Limit Cycles in High-voltage Direct-current Power Systems",
+   "url": "https://doi.org/10.1109/tsg.2026.3759352",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Multi-Stage Economic Dispatch With Renewable and Energy Storage: A Penalized Distributionally Robust Programming Approach",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3758515",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Cost-optimal control and sizing of hybrid hydrogen-battery railway powertrains",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129309",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Frequency-constrained optimal scheduling method for long-term off-grid green hydrogen-chemical coupling systems based on electromechanical dynamics model transformation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129343",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Efficient wind speed prediction based on aerodynamically inspired downscaling from meteorological grid to turbine level",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129321",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Thermocline suppression mechanism and rapid design methodology for the packed-bed heat storage device: Combined theoretical and experimental investigation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129336",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A high-accuracy integrated framework for clear-sky rooftop radiation assessment using monthly Linke turbidity modeling with an evaluation of cross-site applicability",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129337",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "BULCA: A bottom-up life cycle analysis model for floating offshore wind farms in the North Sea",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129359",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Coordinated scheduling of a short-route steel industrial park with production flexibility and multi-energy demand response",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129330",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Unit commitment with source-load-storage coordination for system and nodal frequency security",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129348",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Causal effects of incentive-based energy pricing on electric vehicle charging behavior",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129238",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Decentralized reserve-aware adaptive grid-forming control for dynamic power sharing in photovoltaic microgrids",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129349",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Adaptive distributional forecasting of carbon-allowance risk with a causal multiscale mixture of experts",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129326",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Utilizing energy communities for distribution-level flexibility services: A systematic review",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129344",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Electro-thermal feasibility-aware SafeSAC for battery energy storage participation in the imbalance settlement market",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129365",
+   "first_seen": "2026-12-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Three-dimensional fully coupled multi-physical modeling and dynamic response analysis of proton exchange membrane electrolyzer",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129402",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Discovery of amyloid-like short peptide assembly codes via an experimentally validated predictive computational platform",
-   "url": "https://doi.org/10.1038/s41467-026-79591-6",
-   "first_seen": "2026-11-30"
+   "title": "Postnatal antibiotic exposure and a NICU outbreak drive nasopharyngeal microbiota development in preterm infants",
+   "url": "https://doi.org/10.1038/s41467-026-79670-8",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Evolution of origin sequence and recognition for licensing of eukaryotic DNA replication",
-   "url": "https://doi.org/10.1038/s41467-026-80203-6",
-   "first_seen": "2026-11-30"
+   "title": "Bio-inspired helical metamaterials with tunable properties",
+   "url": "https://doi.org/10.1038/s41467-026-80212-5",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study",
-   "url": "https://doi.org/10.1038/s41467-026-79954-z",
-   "first_seen": "2026-11-30"
+   "title": "Harnessing endogenous tissue forces for self-powered electrical stimulation-driven maturation and therapeutic enhancement of spinal cord organoids",
+   "url": "https://doi.org/10.1038/s41467-026-80256-7",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Deep learning-based analysis of routine histopathology slides predicts response to PARP inhibitors in high grade serous ovarian cancer",
-   "url": "https://doi.org/10.1038/s41467-026-79239-5",
-   "first_seen": "2026-11-30"
+   "title": "Hierarchical-structured metal–insulator framework with strong infrared emission for passive self-cooling electronics",
+   "url": "https://doi.org/10.1038/s41467-026-80007-8",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Pericytes modulate brain vascular integrity in social stress in mice and human depression",
-   "url": "https://doi.org/10.1038/s41467-026-79439-z",
-   "first_seen": "2026-11-30"
+   "title": "Taking the community’s pulse on Earth’s oxygenation and life’s evolution",
+   "url": "https://doi.org/10.1038/s41467-026-79641-z",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove",
-   "url": "https://doi.org/10.1038/s41467-026-79749-2",
-   "first_seen": "2026-11-30"
+   "title": "Deciphering the substituent effect on charge transport in solid-state framework lattice",
+   "url": "https://doi.org/10.1038/s41467-026-79729-6",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Heterogeneous superconductivity emerging from a charge-stripe state in kagome lattices",
-   "url": "https://doi.org/10.1038/s41467-026-79530-5",
-   "first_seen": "2026-11-30"
+   "title": "Self-propelled nanoswimmers enrich extracellular vesicles from complex biospecimens",
+   "url": "https://doi.org/10.1038/s41467-026-80431-w",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Targeted activation of USP5 ameliorates MASLD by stabilizing CPT1A to restore hepatic lipid homeostasis",
-   "url": "https://doi.org/10.1038/s41467-026-79850-6",
-   "first_seen": "2026-11-30"
+   "title": "Metasurface accelerated neural networks for gaze estimation in AR and VR",
+   "url": "https://doi.org/10.1038/s41467-026-80377-z",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "MVCBench: a multimodal benchmark for drug-induced virtual cell phenotypes",
-   "url": "https://doi.org/10.1038/s41467-026-80303-3",
-   "first_seen": "2026-11-30"
+   "title": "Mesophotic refugia for reef corals under past climatic changes",
+   "url": "https://doi.org/10.1038/s41467-026-79769-y",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Less-acidic boric acid-functionalized self-assembled monolayer for mitigating NiOx corrosion for efficient all-perovskite tandem solar cells",
-   "url": "https://doi.org/10.1038/s41467-026-80457-0",
-   "first_seen": "2026-11-30"
+   "title": "Power scaling of extreme-ultraviolet laser beam via actively controllable multi-spot high-harmonic generation in crystalline solids",
+   "url": "https://doi.org/10.1038/s41467-026-79834-6",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Controlled living ring expansion polymerization for the precision synthesis of cyclic poly(aryl isocyanides)",
-   "url": "https://doi.org/10.1038/s41467-026-80394-y",
-   "first_seen": "2026-11-30"
+   "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages",
+   "url": "https://doi.org/10.1038/s41467-026-79234-w",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Visualization of oxophilic regulation for alkaline hydrogen evolution on Ni-based electrocatalyst via multimodal operando approaches",
-   "url": "https://doi.org/10.1038/s41467-026-80151-1",
-   "first_seen": "2026-11-30"
+   "title": "μSeq: Universal mutation rate quantification via deep sequencing of a single clonal expansion",
+   "url": "https://doi.org/10.1038/s41467-026-78961-4",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Strong metal-support interaction of Ru-NPs/WCx boosts alkaline hydrogen evolution and oxidation for alkaline fuel cells and electrolyzers",
-   "url": "https://doi.org/10.1038/s41467-026-80454-3",
-   "first_seen": "2026-11-30"
+   "title": "Janus effect in heteronuclear Fe-Co dual-atom sites regulates catalytic ozonation pathway",
+   "url": "https://doi.org/10.1038/s41467-026-79688-y",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Macrogenetic atlas of prokaryotes reveals selection-driven structures",
-   "url": "https://doi.org/10.1038/s41467-026-79918-3",
-   "first_seen": "2026-11-30"
+   "title": "A pipeline for improved 16S rRNA gene-based phylogeny and diversity analyses of Bacteria and Archaea",
+   "url": "https://doi.org/10.1038/s41467-026-79839-1",
+   "first_seen": "2026-12-01"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Aperiodic 1/f noise drives ripple activity in humans",
-   "url": "https://doi.org/10.1038/s41467-026-80008-7",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Patchwork AGI: a safety framework",
-   "url": "https://doi.org/10.1038/s41467-026-79141-0",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Cultured meat with enriched organoleptic properties by regulating cell differentiation",
-   "url": "https://doi.org/10.1038/s41467-026-78183-8",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: All-optical temporal integration mediated by subwavelength heat antennas",
-   "url": "https://doi.org/10.1038/s41467-026-80000-1",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Engineering ultra-strong electron-phonon coupling and nonclassical electron transport in crystalline gold with nanoscale interfaces",
-   "url": "https://doi.org/10.1038/s41467-026-79999-0",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Systemic impacts of disruptions at maritime chokepoints",
-   "url": "https://doi.org/10.1038/s41467-026-80185-5",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: The bacteroidal metabolite O-LysoPE facilitates hepatocyte-mediated immunosuppression in autoimmune hepatitis",
-   "url": "https://doi.org/10.1038/s41467-026-79462-0",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Persistent semiquinone radicals enable efficient near-infrared-driven H2O2 photosynthesis",
-   "url": "https://doi.org/10.1038/s41467-026-80003-y",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Sensory-guided human-machine joint learning accelerates the acquisition of motor imagery brain computer interface control",
-   "url": "https://doi.org/10.1038/s41467-026-80010-z",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Interplay of ECM organization, ROCK signaling, and cell polarity drives mesothelium formation and lung growth",
-   "url": "https://doi.org/10.1038/s41467-026-80006-9",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Structural basis for 3C and 3CD recruitment by enteroviral genomes during negative-strand RNA synthesis",
-   "url": "https://doi.org/10.1038/s41467-026-80152-0",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: A 14-3-3 modulator of seed weight and quality for unlocking the yield potential of soybean",
-   "url": "https://doi.org/10.1038/s41467-026-79997-2",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: A covalent peptide-based lysosome-targeting protein degradation platform for cancer immunotherapy",
-   "url": "https://doi.org/10.1038/s41467-026-79734-9",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Dubosiella newyorkensis modulates immune tolerance in colitis via the L-lysine-activated AhR-IDO1-Kyn pathway",
-   "url": "https://doi.org/10.1038/s41467-026-80182-8",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Ultra-low power-consumption OLEDs via phosphor-assisted thermally-activated-delayed-fluorescence-sensitized narrowband emission",
-   "url": "https://doi.org/10.1038/s41467-026-79463-z",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Dynamic coupling enables impulsive ejection in a hydrogel catapult",
-   "url": "https://doi.org/10.1038/s41467-026-79664-6",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Photocatalytic CO2 reduction to syngas using metallosalen covalent organic frameworks",
-   "url": "https://doi.org/10.1038/s41467-026-80453-4",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Flexible TAM requirement of TnpB enables efficient single-nucleotide editing with expanded targeting scope",
-   "url": "https://doi.org/10.1038/s41467-026-80499-4",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Structural basis of amyloid Fibril assembly by plant seed storage proteins",
-   "url": "https://doi.org/10.1038/s41467-026-80184-6",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: 3D Printing of glasses with tunable UV–VIS–IR photoluminescence via low-temperature nanoscale engineering",
-   "url": "https://doi.org/10.1038/s41467-026-80395-x",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Fullerene-derived hierarchical sp2 carbon exhibiting united hardness, elasticity, and thermal stability",
-   "url": "https://doi.org/10.1038/s41467-026-79662-8",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Systematic benchmarking of imaging spatial transcriptomics platforms in FFPE tissues",
-   "url": "https://doi.org/10.1038/s41467-026-80300-6",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: A dual-pronged host-directed therapeutic targeting cyclophilin A and pathogenic interferon response abrogates virus-triggered pregnancy pathologies",
-   "url": "https://doi.org/10.1038/s41467-026-80009-6",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Non-thermal aging of supercooled liquids in optical microcavities",
-   "url": "https://doi.org/10.1038/s41467-026-79753-6",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Mapping the human cardiac histone proteoform landscape",
-   "url": "https://doi.org/10.1038/s41467-026-79511-8",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Biodiversity production benefits in aquaculture depend on precision ecological design: a meta-analysis",
-   "url": "https://doi.org/10.1038/s41467-026-79953-0",
-   "first_seen": "2026-11-30"
+   "title": "Self-powered infrared 2D Nb8PtSe20 sensors for nighttime unmanned aerial vehicle perception",
+   "url": "https://doi.org/10.1038/s41467-026-80135-1",
+   "first_seen": "2026-12-01"
   }
  ],
- "pending_abstract": 71,
+ "pending_abstract": 63,
  "runs_utc": [
-  "2026-11-30T16:45:06+00:00"
+  "2026-12-01T23:40:42+00:00"
  ]
 }
