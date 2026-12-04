@@ -1,45 +1,45 @@
 {
- "date": "2026-12-03",
- "generated_utc": "2026-12-03T04:48:05+00:00",
+ "date": "2026-12-04",
+ "generated_utc": "2026-12-04T05:50:40+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-11-29",
-   "2026-12-03"
+   "2026-11-30",
+   "2026-12-04"
   ],
   "journal_doi_created": [
-   "2026-11-27",
-   "2026-12-03"
+   "2026-11-28",
+   "2026-12-04"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 128,
-   "new": 128,
-   "candidates": 4
+   "in_window": 136,
+   "new": 31,
+   "candidates": 1
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 63,
-   "new": 63,
-   "candidates": 9
+   "in_window": 82,
+   "new": 27,
+   "candidates": 2
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 104,
-   "new": 104,
-   "candidates": 2
+   "in_window": 122,
+   "new": 31,
+   "candidates": 0
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 16,
-   "new": 1,
+   "in_window": 12,
+   "new": 2,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -48,25 +48,25 @@
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
    "in_window": 3,
-   "new": 0,
-   "candidates": 0,
+   "new": 1,
+   "candidates": 1,
    "new_with_abstract": 0
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 45,
-   "new": 9,
-   "candidates": 0,
+   "in_window": 41,
+   "new": 7,
+   "candidates": 1,
    "new_with_abstract": 0
   },
   {
    "source": "Nature Energy",
    "journal": "Nature Energy",
    "status": "ok",
-   "in_window": 5,
-   "new": 2,
+   "in_window": 4,
+   "new": 1,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -74,8 +74,8 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 141,
-   "new": 26,
+   "in_window": 153,
+   "new": 33,
    "candidates": 0,
    "new_with_abstract": 10
   },
@@ -83,7 +83,7 @@
    "source": "Nature Rev. EE",
    "journal": "Nature Reviews Electrical Engineering",
    "status": "ok",
-   "in_window": 1,
+   "in_window": 0,
    "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
@@ -92,200 +92,129 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.03838",
+   "key": "arxiv:2612.05877",
    "source": "arXiv",
-   "id": "2612.03838",
-   "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
-   "abstract": "Serving dense (27.48 GiB 8-bit 27B) and sparse Mixture-of-Experts (19.03 GiB 4-bit 35B-A3B) models interactively across 7x16 GiB Apple M4 Mac minis exposes three hardware and software walls that break datacenter parallelism: (1) a dual-speed Thunderbolt 4 (TB4) cliff, where macOS L3 forwarding collapses 11.01 Gbps 1-hop links 25.9x-59.1x to 424-186 Mbps -- slower than Gigabit Ethernet (915 Mbps); (2) an M4 two-stage GPU DVFS collapse after 6-7 ms of pipeline idleness (1,577 to 799 MHz at 7 ms in 100 ms telemetry; 2.26x-2.67x Stage-1, 5.39x at 850 ms), causing naive tensor parallelism to regress below pipeline parallelism (2.03 tok/s); and (3) an MoE prefill-to-decode routing shift, where prefill Top-16 experts capture only 28.6% $\\pm$ 4.5% of decode dispatches per prompt (12.5% pooled across 40 public prompts) while Expert Parallelism inflates decode wire traffic 91.8x. We present MiniMesh, a distributed MLX runtime co-designed around these walls via a 100% 1-hop 1 Draft + (TP=2 x PP=3) dual-fabric ring, Single-Pass Snapshot Rollback (SSR) for $(K+1)$ speculative verification (0.15-0.64 ms/round zero-weight-read commit), and decode-only GPU keep-warm with conservative UMA admission control. Across 10 trials on 7 M4 nodes (orig-64), MiniMesh reaches 9.35 $\\pm$ 0.11 tok/s on 27B q8 (2.64x over 5-trial stock mlx.distributed TB4; 41.6% lower GPU energy/tok than non-speculative TP under keep-warm) and 23.63 $\\pm$ 0.24 tok/s on 35B-A3B (1.55x over unprofiled PP=7; 13.96x over EP=7) where stock mlx_lm fails disk admission. Across 40 public prompts (Pub40-128), MiniMesh averages 11.61 $\\pm$ 3.41 tok/s on q8 (3.38x vs. PP=7) and 22.31 $\\pm$ 5.66 tok/s on 35B-A3B (1.39x vs. unprofiled PP=7; 27.30 tok/s / 1.71x on HumanEval), preserving 100% within-topology bitwise parity and matched 7/10 HumanEval pass rates across PP=7 and TPxPP.",
+   "id": "2612.05877",
+   "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
+   "abstract": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
    "authors": [
     {
-     "name": "YinChing Zhao",
+     "name": "Fathima Nuzla Ismail",
      "affiliations": []
     },
     {
-     "name": "YangKuang Ou",
+     "name": "Shanika Amarasoma",
      "affiliations": []
     },
     {
-     "name": "Kenny Gao",
+     "name": "Abira Sengupta",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05877",
+   "matched_terms": [
+    "ai infrastructure"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Big Data Architecture for Large Organizations: Incorporating Generative AI and Agentic AI Fathima Nuzla Ismail Affiliation: John W. Deming Department of Medicine – Gastroenterology Tulane University School of Medicine New Orleans, LA, USA Shanika Amarasoma Affiliation: Independent Researcher AI & Advanced Analytics Colombo, Sri Lanka Abira Sengupta Affiliation: School of Computing University of Otago Dunedin, New Zealand Abstract The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work [ 1 ] : a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed. The paper also examines recent advancements, including foundation model diversification and capability, Generative AI, data mesh, and the Data Ocean paradigm. The framework is evaluated through a scenario-based methodology on a simulated large-organisation reference workload, comprising an analytical cost model built from published cloud list prices, a latency and throughput analysis of the retrieval-augmented and agentic request paths, a Responsible-AI governance scorecard, and a weighted multi-criteria comparison of the three cloud realisations; model routing and prompt caching through the AI Gateway reduce modelled total cost by 48–59% and storage tiering separately cuts the storage line by about 70%, provided routed models m"
+  },
+  {
+   "key": "arxiv:2612.05145",
+   "source": "arXiv",
+   "id": "2612.05145",
+   "title": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
+   "abstract": "Offline LLM inference issues a fixed batch of requests at once and optimizes whole-batch completion time rather than the latency of any single request. It underpins many LLM applications, e.g., data curation, model evaluation, and reinforcement-learning rollout. Their highly skewed, long-tail output lengths expose two weaknesses in inference engines whose TP/DP layout is fixed at launch: (I) low arithmetic intensity: the growing KV-Cache shrinks the runnable batch, pushing it below the hardware ridge point and leaving decode memory-bound. (II) load imbalance: a few long requests keep running after their peers finish, and since generation lengths are unpredictable, no static schedule can avoid it. We present xInfer, an inference system that adapts both its parallel layout and its request placement at runtime. To raise arithmetic intensity, Flexible Parallelism Switching consolidates data-parallel replicas into larger tensor-parallel groups at the price of extra intra-node all-reduce communication. Whether this trade pays off depends on the evolving workload, so a performance model fitted ahead of time (five-fold cross-validated R^2 >= 0.96) lets the runtime coordinator predict candidate-layout makespans and switch only when the expected gain outweighs the reconfiguration cost. Dedicated re-sharding optimizations further shrink this cost by 2.6x. Layout adaptation alone cannot fix load imbalance across instances, so a two-level Distributed Overflow Queue redistributes requests within and across nodes off the critical decode path. To our knowledge, xInfer is the first inference system to drive runtime parallelism switching with a performance model grounded in arithmetic intensity. Across three long-tail offline workloads with Qwen3-8B/14B/32B on up to 32 H100 GPUs, xInfer achieves end-to-end speedups of up to 1.46x over vLLM and 1.49x over SGLang.",
+   "authors": [
+    {
+     "name": "Ao Sun",
      "affiliations": []
     },
     {
-     "name": "Yuanjie Wu",
+     "name": "Yinghao Chen",
+     "affiliations": []
+    },
+    {
+     "name": "Shiju Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Weilin Zhao",
+     "affiliations": []
+    },
+    {
+     "name": "Yuxiang Huang",
+     "affiliations": []
+    },
+    {
+     "name": "Chaojun Xiao",
+     "affiliations": []
+    },
+    {
+     "name": "Xu Han",
+     "affiliations": []
+    },
+    {
+     "name": "Zhiyuan Liu",
      "affiliations": []
     }
    ],
    "categories": [
     "cs.DC",
-    "cs.AR",
+    "cs.AI",
     "cs.PF"
    ],
    "primary_category": "cs.DC",
-   "date": "2026-12-02",
-   "url": "https://arxiv.org/abs/2612.03838",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.05145",
    "matched_terms": [
-    "datacenter"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "MiniMesh : Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters Conference: arXiv; 2026; YinChing Zhao Affiliation: Basis Bilingual School Shenzhen , Shenzhen , China email: YinChing.Zhao16003-bbsz@basischina.com , YangKuang Ou Affiliation: Basis Bilingual School Shenzhen , Shenzhen , China email: Yang-Kuang.Ou602994-bbsz@basischina.com , Kenny Gao Affiliation: Basis Bilingual School Shenzhen , Shenzhen , China email: Kenny.gao90514-bbsz@basischina.com and Yuanjie Wu Affiliation: Basis Bilingual School Shenzhen , Shenzhen , China email: Yuanjie.Wu602339-bbsz@basischina.com Abstract. Serving dense (27.48 GiB 8-bit 27B) and sparse Mixture-of-Experts (19.03 GiB 4-bit 35B-A3B) models interactively across 7 × \\times 16 GiB Apple M4 Mac minis exposes three hardware and software walls that break datacenter parallelism: (1) a dual-speed Thunderbolt 4 (TB4) cliff , where macOS L3 forwarding collapses 11.01 Gbps 1-hop links 25.9 × \\times –59.1 × \\times to 424–186 Mbps—slower than Gigabit Ethernet (915 Mbps); (2) an M4 two-stage GPU DVFS collapse after 6–7 ms of pipeline idleness (1,577 → \\to 799 MHz at 7 ms in 100 ms telemetry; 2.26 × \\times –2.67 × \\times Stage-1, 5.39 × \\times at 850 ms), causing naive tensor parallelism to regress below pipeline parallelism (2.03 tok/s); and (3) an MoE prefill-to-decode routing shift , where prefill Top-16 experts capture only 28.6% ± \\pm 4.5% of decode dispatches per prompt (12.5% pooled across 40 public prompts) while Expert Parallelism inflates decode wire traffic 91.8 × \\times . We present MiniMesh , a distributed MLX runtime co-designed around these walls via a 100% 1-hop 1 Draft + ( TP = 2 × PP = 3 \\text{TP}{=}2\\times\\text{PP}{=}3 ) dual-fabric ring, Single-Pass Snapshot Rollback (SSR) for ( K + 1 ) (K{+}1) speculative verification (0.15–0.64 ms/round zero-weight-read commit), and decode-only GPU keep-warm with conservative UMA admission control. Across 10 trials on 7 M4 nodes ( orig-64 ), MiniMesh reaches 9.35 ± \\pm 0.11 tok/s on 27B q8 (2.64 × \\times over 5-trial stock mlx.distributed TB4; 41.6% lower GPU energy/tok than non-speculative TP under keep-warm) and 23.63 ± \\pm 0.24 tok/s on 35B-A3B (1.55 × \\times over unprofiled PP=7 ; 13.96 × \\times over EP=7 ) where stock mlx_lm fails disk admission. Across 40 public prompts ( Pub40-128 ), MiniMesh averages 11.61 ± \\pm 3.41 tok/s on q8 (3.38 × \\times vs. PP=7 ) and 22.31 ± \\pm 5.66 tok/s on 35B-A3B (1.39 × \\times vs"
-  },
-  {
-   "key": "arxiv:2612.03357",
-   "source": "arXiv",
-   "id": "2612.03357",
-   "title": "Rank Count, Placement and Decomposition: Strong Scaling of an Automotive RANS Case on the AMD EPYC 9655 Nodes of HoreKa 2",
-   "abstract": "We report a strong-scaling and MPI rank-placement study of the OpenFOAM HPC Challenge occDrivAer external-aerodynamics case on HoreKa 2, a dual-socket AMD EPYC 9655 (Zen 5) system with 192 physical cores, 8 NUMA domains and 24 L3-cache slices per node. We benchmark OpenFOAM's simpleFoam under the OHC hardware-track rules, which leave only the execution configuration free, and treat a modified domain decomposition and the NeoFOAM solver as software-track results. Our central finding is that under hardware-track rules how many ranks run on a node and how they are placed are the dominant tunable parameters: running fewer ranks and spreading them across all L3 slices yields 2.1-2.7x more throughput than packing every core at 32 nodes, and 1.3-1.4x more than 96 ranks per node packed by NUMA domain, partly due to better partition quality. In our 10-node sweeps, the best operating point leaves five of every eight cores per L3 slice idle yet outperforms full packing by 50% per node, with the lower rank count and the placement contributing roughly equal parts. We further show that the throughput ceiling under hierarchical decomposition is largely a decomposition artefact: replacing the geometric hierarchical partitioner with a multiLevel graph partition lets throughput rise monotonically to full core occupancy, 74% above the best hierarchical result. Finally, we compare strong scaling against NeoFOAM, a performance-portable hybrid MPI+OpenMP reimplementation, which performs comparably, within about 25%, to the best simpleFoam configuration under hardware-track rules across the mid-range and outperforms it by 1.31-1.33x at 128 nodes, where that simpleFoam configuration has reached its scaling limit. All measurements are reported in a hardware-agnostic throughput metric and placed against the time- and energy-to-solution Pareto front of the OpenFOAM HPC Challenge submission field.",
-   "authors": [
-    {
-     "name": "Gregor Olenik",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.PF",
-    "physics.flu-dyn"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-02",
-   "url": "https://arxiv.org/abs/2612.03357",
-   "matched_terms": [
-    "hpc"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "arxiv:2612.03021",
-   "source": "arXiv",
-   "id": "2612.03021",
-   "title": "Multi-Signal Internal-State Online Quality Monitoring for LLM Serving",
-   "abstract": "Internal-state probes can flag hallucinations, unsafe outputs, and prompt injections while an LLM is still generating, at a fraction of the cost of text judges. Production deployments need many such probes at once, chosen per request and reading different layers and tokens. Yet serving engines replay CUDA graphs over continuously batched requests, leaving no clean way to reach activations: host hooks give up graph replay, in-graph probe kernels slow every decoding step, and data-collection layers copy fixed layers whether or not any monitor needs them. We present MISO (\\emph{Multi-Signal Internal-State Online} monitoring), a system for LLM serving built on one idea: integrate monitoring per \\emph{observation}, one request's activation at one layer and step, rather than per probe. Because probe demand is sparse and overlapping, MISO compiles all active monitors into a per-step capture plan, captures each planned observation once inside an unchanged CUDA graph, and shares it across monitors outside the graph. On vLLM, MISO adds at most 0.4\\% median TPOT by default and 1.4--3.8\\% under 16-monitor stress, versus 8.6--13.4\\% for in-graph kernels that support only 9 of the 16 monitors. It exports $67\\times$ fewer bytes than static capture and powers a multi-agent guard that cuts hijacking propagation in AutoGen from 52\\% to 8\\%.",
-   "authors": [
-    {
-     "name": "Yibo Zhao",
-     "affiliations": []
-    },
-    {
-     "name": "Nengneng Yu",
-     "affiliations": []
-    },
-    {
-     "name": "Sixian Xiong",
-     "affiliations": []
-    },
-    {
-     "name": "Yunze Zhao",
-     "affiliations": []
-    },
-    {
-     "name": "Zaoxing Liu",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.DC"
-   ],
-   "primary_category": "cs.LG",
-   "date": "2026-12-02",
-   "url": "https://arxiv.org/abs/2612.03021",
-   "matched_terms": [
+    "gpus",
     "llm"
    ],
    "screened_on": "title+abstract",
    "affiliation_block": "(author block not found in HTML)"
   },
   {
-   "key": "arxiv:2612.02766",
+   "key": "arxiv:2612.04603",
    "source": "arXiv",
-   "id": "2612.02766",
-   "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
-   "abstract": "As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LLMs) and small language models (SLMs), unpredictable training duration becomes an operational bottleneck. Under GPU scarcity and prohibitive compute costs, accurate estimation of end-to-end training time becomes critical for efficient resource utilization. However, estimating GLM fine-tuning duration is a multifactorial problem. Real-world pipelines also add orchestration overheads, such as model loading, periodic evaluation, and checkpointing, that affect wall-clock time. Existing analytical estimates fail to capture the end-to-end duration of full jobs running on a shared, multi-tenant production cluster. We present a machine learning-based methodology for predicting GLM fine-tuning job duration on GPU clusters, built on a feature set encompassing model, dataset, hardware, and fine-tuning configurations known before job dispatch, including engineered features that expose these overheads. Using production executions lasting 1.6 to 172.4 h (mean 23.43 h), we compare analytical baselines with linear and gradient-boosting regressors. The best analytical baseline reaches $R^2 = 0.31$ (MAE = 12.41 h), whereas the best predictor, based on CatBoost, achieved a mean absolute error (MAE) of 1.71 h, a median absolute error of 0.51 h, and a coefficient of determination ($R^2$) of 0.98 in 5-fold cross-validation.",
+   "id": "2612.04603",
+   "title": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration",
+   "abstract": "Transients on the time scale of inverter-based controls are of interest as the grid experiences a rapid growth of large loads. As a consequence, the wider frequency bandwidth in transient simulations exposes a broad range of dynamics that scale poorly with fixed timestep integration methods. In this work, we demonstrate that off-the-shelf numerical integrators, such as IDA from SUNDIALS high performance computing (HPC) library, can accelerate phasor dynamics simulations for large power systems using the proposed methods. We develop a practical, scalable approach to adaptive timestep simulation via smoothed phasor dynamics models compatible with continuous nonlinear numerical integrators. Validation against PowerWorld on synthetic test cases such as WECC240 and ACTIVSg2000 confirms the correctness of the implementation. Using a solver-agnostic system model and an extensible, component-based approach, we demonstrate that the proposed methods achieve significant performance gains compared to commercial tools.",
    "authors": [
     {
-     "name": "Breno Beleza",
+     "name": "Luke Lowery",
      "affiliations": []
     },
     {
-     "name": "Felipe Lima",
+     "name": "Bart Szymanowski",
      "affiliations": []
     },
     {
-     "name": "Isis Carvalho",
+     "name": "Jongoh Baek",
      "affiliations": []
     },
     {
-     "name": "Moises Dantas dos Santos",
+     "name": "Nicholson Koukpaizan",
      "affiliations": []
     },
     {
-     "name": "Gabriel Pimenta de Freitas Cardoso",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.LG",
-    "cs.AI",
-    "cs.DC",
-    "cs.PF"
-   ],
-   "primary_category": "cs.LG",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.02766",
-   "matched_terms": [
-    "ai factory"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Predicting End-to-End Fine-Tuning Time for Generative Language Models Breno Beleza Affiliation: Dharma-AI Email: breno.beleza@dharma-ai.com Felipe Lima Affiliation: Dharma-AI Email: felipe.lima@dharma-ai.com Isis Carvalho Affiliation: Dharma-AI Email: isis.carvalho@dharma-ai.com Moises Dantas dos Santos Affiliation: Universidade Federal da Paraíba Email: moises.dantas@ci.ufpb.br Gabriel Pimenta de Freitas Cardoso Affiliation: Dharma-AI Email: gabriel.pimenta@dharma-ai.com Abstract As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LLMs) and small language models (SLMs), unpredictable training duration becomes an operational bottleneck. Under GPU scarcity and prohibitive compute costs, accurate estimation of end-to-end training time becomes critical for efficient resource utilization. However, estimating GLM fine-tuning duration is a multifactorial problem. Real-world pipelines also add orchestration overheads, such as model loading, periodic evaluation, and checkpointing, that affect wall-clock time. Existing analytical estimates fail to capture the end-to-end duration of full jobs running on a shared, multi-tenant production cluster. We present a machine learning-based methodology for predicting GLM fine-tuning job duration on GPU clusters, built on a feature set encompassing model, dataset, hardware, and fine-tuning configurations known before job dispatch, including engineered features that expose these overheads. Using production executions lasting 1.6 to 172.4 h (mean 23.43 h), we compare analytical baselines with linear and gradient-boosting regressors. The best analytical baseline reaches R 2 = 0.31 R^{2}=0.31 (MAE = 12.41 h), whereas the best predictor, based on CatBoost, achieved a mean absolute error (MAE) of 1.71 h, a median absolute error of 0.51 h, and a coefficient of determination ( R 2 R^{2} ) of 0.98 in 5-fold cross-validation. December 1, 2026 K eywords generative language models ⋅ \\cdot fine-tuning ⋅ \\cdot training time prediction ⋅ \\cdot gradient boosting ⋅ \\cdot CatBoost ⋅ \\cdot AI Factory ⋅ \\cdot feature selection"
-  },
-  {
-   "key": "arxiv:2612.02758",
-   "source": "arXiv",
-   "id": "2612.02758",
-   "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
-   "abstract": "Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57$\\%$ to 71$\\%$ while cutting VLM calls by 2.0x, tokens by 2.3x, and latency by 1.8x. These results advocate for evaluating on-device agents on memory, context, and latency traces rather than success rate alone.",
-   "authors": [
-    {
-     "name": "Samreen Anjum",
+     "name": "Kaleb Brunhoeber",
      "affiliations": []
     },
     {
-     "name": "Muhammad Saad",
+     "name": "Philip Fackler",
      "affiliations": []
     },
     {
-     "name": "Ibrahim AbuAlhaol",
+     "name": "Adam Birchfield",
      "affiliations": []
     },
     {
-     "name": "Gwenael Poitau",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.AI",
-    "cs.CV",
-    "cs.DC"
-   ],
-   "primary_category": "cs.AI",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.02758",
-   "matched_terms": [
-    "datacenter"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents Samreen Anjum Affiliation: Dell Technologies Email: samreen.anjum@dell.com Muhammad Saad † † thanks: Work done during an internship at Dell Technologies. Affiliation: Dell Technologies Affiliation: University of Ottawa Email: ibrahim.abualhaol@dell.com Ibrahim AbuAlhaol Affiliation: Dell Technologies Email: gwenael.poitau@dell.com Gwenael Poitau Affiliation: Dell Technologies Email: msaad104@uottawa.ca Abstract Small Language Models (SLMs) are a natural component for on-device Computer-Using Agents (CUAs), keeping data local, working offline, and avoiding per-token cloud costs. Standard pass/fail benchmarks, measured on datacenter GPUs, say little about whether such agents can actually run on client hardware. We characterize the UI-TARS CUA family on OSWorld across two hardware tiers, from H100 servers to a workstation PC, using a telemetry harness that logs per-step latency, token growth, VRAM composition, and GPU utilization. Three bottlenecks emerge. Under long-context serving engines, non-weight serving state exceeds static model weights in VRAM. Re-encoding full-frame screenshots can rapidly inflate prompts, consuming a substantial portion of the context window within only a few steps. Compute is duty-cycled, with brief saturation bursts separated by multi-second idle gaps. We also derive a trace-level taxonomy of agent failure modes. Motivated by these findings, we build AgOS, an OS-integrated system pairing a 2B CUA with NPU intent routing and vector task memory, and evaluate it on a separate 30-task suite (300 trials) on a consumer AI PC. AgOS raises task success rate from 57 % \\% to 71 % \\% while cutting VLM calls by 2.0×, tokens by 2.3×, and latency by 1.8×. These results advocate for evaluating on-device agents on memory, context, and latency traces rather than success rate alone. 2 2 footnotetext: Corresponding author: samreen.anjum@dell.com"
-  },
-  {
-   "key": "arxiv:2612.02082",
-   "source": "arXiv",
-   "id": "2612.02082",
-   "title": "Towards an Operator-Algebraic Theory of Hybrid Systems",
-   "abstract": "We present an operator-algebraic framework for modeling, analyzing, and synthesizing hybrid dynamical systems for a systems-and-control audience by combining $C^{\\ast}$-algebras (norm-closed self-adjoint operator algebras), $K$-theory, Kasparov $KK$-theory, and Connes' noncommutative geometry. Unlike classical Hamilton--Jacobi reachability methods that solve partial differential equations backward in time over discretized grids---suffering from the curse of dimensionality and requiring offline precomputation---our approach propagates completely positive operator semigroups forward in time and establishes a new Forward Spectral-Triple Reachability and Safety Theorem. Beyond handling Zeno accumulations, sliding modes, and discontinuous resets, the framework natively incorporates symbolic reinforcement learning (RL) agents, maps abstract operator tensor products into finite-dimensional numerical tensors for graphics processing unit (GPU) acceleration via the Gelfand--Naimark--Segal (GNS) construction, and certifies safety and optimality across four real-world examples: a hysteresis thermostat, a Carrier Sense Multiple Access (CSMA) network interface, a $14$-bit power-grid breaker topology with Grid-Forming (GFM) and Grid-Following (GFL) control, and a multi-agent RL contention controller.",
-   "authors": [
-    {
-     "name": "Richard H. Sherman",
+     "name": "Slaven Peles",
      "affiliations": []
     }
    ],
@@ -293,525 +222,87 @@
     "eess.SY"
    ],
    "primary_category": "eess.SY",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.02082",
+   "date": "2026-12-02",
+   "url": "https://arxiv.org/abs/2612.04603",
    "matched_terms": [
-    "gpu"
+    "hpc",
+    "large loads"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Richard H. Sherman Abstract We present an operator-algebraic framework for modeling, analyzing, and synthesizing hybrid dynamical systems for a systems-and-control audience by combining C ∗ C^{\\ast} -algebras (norm-closed self-adjoint operator algebras), K K -theory, Kasparov K ​ K KK -theory, and Connes’ noncommutative geometry. Unlike classical Hamilton–Jacobi reachability methods that solve partial differential equations backward in time over discretized grids—suffering from the curse of dimensionality and requiring offline precomputation—our approach propagates completely positive operator semigroups forward in time and establishes a new Forward Spectral-Triple Reachability and Safety Theorem. Beyond handling Zeno accumulations, sliding modes, and discontinuous resets, the framework natively incorporates symbolic reinforcement learning (RL) agents, maps abstract operator tensor products into finite-dimensional numerical tensors for graphics processing unit (GPU) acceleration via the Gelfand–Naimark–Segal (GNS) construction, and certifies safety and optimality across four real-world examples: a hysteresis thermostat, a Carrier Sense Multiple Access (CSMA) network interface, a 14 14 -bit power-grid breaker topology with Grid-Forming (GFM) and Grid-Following (GFL) control, and a multi-agent RL contention controller. “A big advantage of the module setup is that the act of ‘injecting’ an input sequence into a system initially in the zero state can be represented by a single algebraic operation.” — R. E. Kalman, P. L. Falb, and M. A. Arbib, Topics in Mathematical Systems Theory , Ch. 10, 1969 [ 1 ]"
+   "affiliation_block": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration Luke Lowery Affiliation: Texas A&M University Email: lukel@tamu.edu Affiliation: Nicholson Koukpaizan Affiliation: Oak Ridge National Laboratory Email: koukpaizannk@ornl.gov Affiliation: Adam Birchfield Affiliation: Texas A&M University Email: abirchfield@tamu.edu Bart Szymanowski Affiliation: Texas A&M University Email: bszymanowski@tamu.edu Affiliation: Kaleb Brunhoeber Affiliation: Oak Ridge National Laboratory Email: brunhoeberkx@ornl.gov Affiliation: Slaven Peles Affiliation: Oak Ridge National Laboratory Email: peless@ornl.gov Jongoh Baek Affiliation: Texas A&M University Email: jongoh@tamu.edu Affiliation: Philip Fackler Affiliation: Oak Ridge National Laboratory Email: facklerpw@ornl.gov Abstract Transients on the time scale of inverter-based controls are of interest as the grid experiences a rapid growth of large loads. As a consequence, the wider frequency bandwidth in transient simulations exposes a broad range of dynamics that scale poorly with fixed timestep integration methods. In this work, we demonstrate that off-the-shelf numerical integrators, such as IDA from SUNDIALS hpc ( hpc ) library, can accelerate phasor dynamics simulations for large power systems using the proposed methods. We develop a practical, scalable approach to adaptive timestep simulation via smoothed phasor dynamics models compatible with continuous nonlinear numerical integrators. Validation against PowerWorld on synthetic test cases such as WECC240 and ACTIVSg2000 confirms the correctness of the implementation. Using a solver-agnostic system model and an extensible, component-based approach, we demonstrate that the proposed methods achieve significant performance gains compared to commercial tools. 1 1 1 This manuscript has been authored by UT-Battelle, LLC, under contract DE-AC05-00OR22725 with the US Department of Energy (DOE). The US government retains and the publisher, by accepting the work for publication, acknowledges that the US government retains a non-exclusive, paid-up, irrevocable, world-wide license to publish or reproduce the submitted manuscript version of this work, or allow others to do so, for US government purposes. DOE will provide public access to these results of federally sponsored research in accordance with the DOE Public Access Plan (https://energy.gov/doe-public-access-plan)."
   },
   {
-   "key": "arxiv:2612.01613",
-   "source": "arXiv",
-   "id": "2612.01613",
-   "title": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments",
-   "abstract": "Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate pipelines. Unifying both in one zero-shot model requires exact score adherence and expressive timbre cloning from short references. We present Mureka-Synth, a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous variational autoencoder (VAE) latents under discrete MIDI notes or continuous fundamental frequency (F0) contours. Sharing one latent space and F0 interface across singing, speech, and instruments enables playing an instrument into singing without MIDI authoring, humming into an instrument track, speech-to-singing, and voice conversion. SingerDINO preserves cross-register identity via multi-slot self-distillation, Joint Latent Fine-Tuning co-adapts the VAE and DiT with equal-weighted flow-matching and entropy gradients, and residual-orthogonal distribution matching with dual critics distills 20-step sampling into two-step Mureka-Synth (Distilled). On 92 bilingual zero-shot songs (24 listeners), Mureka-Synth reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall listening mean opinion score (MOS) against SoulX-Singer (3.17, 3.54, and 3.45) and non-zero-shot ACE Studio (4.02 audio quality and 3.97 overall), with 5.51% English word error rate and 1.74% Mandarin syllable error rate. On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth (3.23, 3.52, and 3.47), with 100.0% timbre consistency. Mureka-Synth (Distilled) cuts single-GPU real-time factor by 11.9x (to 0.0282, and 0.0097 on 30 s clips) while raising SingMOS from 4.2431 to 4.3152. Human panels cover Mandarin and English singing and monophonic instruments, whereas Japanese singing, speech-to-singing, two-pass controls, and Mureka-Synth (Distilled) are evaluated objectively.",
+   "key": "doi:10.1109/tpwrs.2026.3759919",
+   "source": "journal",
+   "journal": "IEEE Transactions on Power Systems",
+   "journal_short": "TPWRS",
+   "doi": "10.1109/tpwrs.2026.3759919",
+   "title": "Dynamic Load Model for Data Centers with Pattern-Consistent Calibration",
+   "abstract": "",
+   "abstract_source": "",
    "authors": [
     {
-     "name": "Yijin Xing",
-     "affiliations": []
+     "name": "Siyu Lu",
+     "affiliations": [
+      "Arizona State University"
+     ]
     },
     {
-     "name": "Jianyi Chen",
-     "affiliations": []
+     "name": "Chenhan Xiao",
+     "affiliations": [
+      "Arizona State University"
+     ]
     },
     {
-     "name": "Changhao Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Heyang Xue",
-     "affiliations": []
-    },
-    {
-     "name": "Fuqiang Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Hangyu Liu",
-     "affiliations": []
-    },
-    {
-     "name": "Yi Peng",
-     "affiliations": []
-    },
-    {
-     "name": "Bo Zhu",
-     "affiliations": []
-    },
-    {
-     "name": "Jiuxin Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Weiya You",
-     "affiliations": []
-    },
-    {
-     "name": "Tianfan Xu",
-     "affiliations": []
-    },
-    {
-     "name": "Yixiao Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Haolin Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Dehu Li",
-     "affiliations": []
-    },
-    {
-     "name": "Yu Han",
-     "affiliations": []
-    },
-    {
-     "name": "Weilin Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "Jing Dai",
-     "affiliations": []
-    },
-    {
-     "name": "Yu-Hua Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Hanyu Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Tong Feng",
-     "affiliations": []
-    },
-    {
-     "name": "Xi Cheng",
-     "affiliations": []
-    },
-    {
-     "name": "Qi Cui",
-     "affiliations": []
-    },
-    {
-     "name": "Yinliang Qiu",
-     "affiliations": []
-    },
-    {
-     "name": "Jianyu Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Jiahao Liu",
-     "affiliations": []
-    },
-    {
-     "name": "Chao Yang",
-     "affiliations": []
-    },
-    {
-     "name": "Zhenyuan Guo",
-     "affiliations": []
-    },
-    {
-     "name": "Liuwei Wei",
-     "affiliations": []
-    },
-    {
-     "name": "Shuai Yuan",
-     "affiliations": []
-    },
-    {
-     "name": "Chien-Hung Liu",
-     "affiliations": []
-    },
-    {
-     "name": "Max W. Y. Lam",
-     "affiliations": []
-    },
-    {
-     "name": "Guibin Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Yahui Zhou",
-     "affiliations": []
+     "name": "Yang Weng",
+     "affiliations": [
+      "Arizona State University"
+     ]
     }
    ],
-   "categories": [
-    "cs.SD",
-    "cs.MM",
-    "eess.AS",
-    "eess.SP"
-   ],
-   "primary_category": "cs.SD",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.01613",
-   "matched_terms": [
-    "gpu"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Mureka-Synth: Unified Zero-Shot Synthesis of Singing Voices and Instruments Yijin Xing Jianyi Chen Changhao Jiang Heyang Xue Fuqiang Jiang Hangyu Liu Yi Peng Bo Zhu Jiuxin Lin Weiya You Tianfan Xu Yixiao Zhang Haolin Chen Dehu Li Yu Han Weilin Zhou Jing Dai Yu-Hua Chen Hanyu Chen Tong Feng Xi Cheng Qi Cui Yinliang Qiu Jianyu Chen Jiahao Liu Chao Yang Zhenyuan Guo Liuwei Wei Shuai Yuan Chien-Hung Liu Max W. Y. Lam Guibin Chen Yahui Zhou Affiliation: Mureka AI https://mureka.ai/ Email: maxwy.lam@kunlun-inc.com Abstract Score-driven neural synthesizers for singing voices and solo instruments have evolved as separate, single-domain pipelines. Unifying both domains in one zero-shot model requires exact score adherence alongside expressive timbre cloning from short, multi-register references. We present Mureka-Synth, a 1B-parameter Diffusion Transformer (DiT) trained with conditional flow matching over continuous variational autoencoder (VAE) latents in two switchable pitch modes, discrete MIDI notes and continuous fundamental frequency (F0) contours. Sharing one acoustic latent space and F0 interface across singing, speech, and instruments enables an all-in-one studio workflow: musicians can play a keyboard or solo instrument directly into expressive singing without manual MIDI authoring, hum a melody into a solo instrument track, or perform speech-to-singing and voice conversion. Three methodological advances drive its fidelity and speed: SingerDINO preserves cross-register vocal identity via unordered multi-slot self-distillation, Joint Latent Fine-Tuning (JLFT) co-adapts the VAE and DiT on curated post-training data with equal weighting of acoustic flow-matching and posterior entropy gradient terms, and projected distribution matching orthogonal to the sample-wise prediction residual with dual latent-waveform critics distills 20-step sampling into two-step Mureka-Synth (Distilled). Mureka-Synth achieves state-of-the-art performance across both domains in blind human listening. On 92 full-length bilingual zero-shot songs (24 listeners), it reaches 4.05 timbre similarity, 4.21 audio quality, and 4.14 overall listening mean opinion score (MOS) against SoulX-Singer (3.17, 3.54, and 3.45) and commercial non-zero-shot ACE Studio (4.02 audio quality and 3.97 overall), with 5.51% English word error rate and 1.74% Mandarin syllable error rate. On 60 unseen monophonic instrument clips (13 listeners), it achieves 4.39, 4.35, and 4.29 MOS against TokenSynth (3.23, 3.52,"
-  },
-  {
-   "key": "arxiv:2612.01561",
-   "source": "arXiv",
-   "id": "2612.01561",
-   "title": "An Autonomous Power-of-Two-Choices Layer-4 Load Balancer for Programmable Switching ASICs",
-   "abstract": "Switch-based Layer-4 load balancers achieve line rate by hashing the five-tuple to a backend, but a hash cannot observe how long a flow lives or how many sessions a server already carries. Under the heavy-tailed flow sizes of datacenters this produces persistent imbalance. Least-connection-first selection removes it, but a fixed-function match-action pipeline cannot scan n counters in one pass, so published P4 designs such as LCF and DPPLCF delegate the choice to a controller and inherit its throughput ceiling. This paper presents Po2C, a family of power-of-two-choices Layer-4 load balancers performing least-connection-style selection inside an Intel Tofino-1 pipeline: hardware random number generators draw backend indices, the pipeline reads their live session counters from parallel register arrays, and commits the connection to the lighter one in constant time; no packet on the forwarding path reaches the control plane. Po2C applies the textbook two-choice rule; two variants are measured against it. Across a prolonged hardware stress test driving web-search traffic from 100 to 10,000 connections per second, all three hold handshake success above 99.98 percent and per-connection consistency at 100.000 percent, and reach a peak-to-mean server load ratio of 1.010 against 1.145 for stateful hashing on the same switch. Relative to Po2C, the two variants move in opposite directions: Po2C-H (adding a memoized best to two samples) gains 0.0276 in Jain's Fairness Index (JFI) at 5.7 standard deviations above Po2C, whereas H-Best (replacing the second sample with the memoized best) loses 0.0301 in JFI at 6.2 standard deviations below Po2C. Sampling breadth, not retained state, does most of the fairness work; H-Best trades part of that margin for twice the connection-table depth, a choice worth making when capacity rather than fairness is the binding constraint.",
-   "authors": [
-    {
-     "name": "Ting-Ching Hung",
-     "affiliations": []
-    },
-    {
-     "name": "Chien Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Jyh-Cheng Chen",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.NI",
-    "cs.DC"
-   ],
-   "primary_category": "cs.NI",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.01561",
-   "matched_terms": [
-    "datacenters"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "arxiv:2612.01241",
-   "source": "arXiv",
-   "id": "2612.01241",
-   "title": "Joint Workflow Scheduling and Resource Allocation for Terahertz-Interconnected Hybrid Quantum-Classical Data Centers",
-   "abstract": "The development of large-scale quantum computing is driving the integration of quantum processing units (QPUs) with classical computing resources in hybrid quantum--classical data centers, where efficient workflow execution relies on high-capacity, low-latency interconnects. Terahertz (THz) wireless communication provides a promising pathway owing to its abundant spectrum and flexible short-range connectivity. Nevertheless, existing studies investigate THz interconnect technologies, hybrid quantum--classical resource management, and measurement allocation separately, while network-level coupling among workflow-dependent computing demands, measurement decisions, and shared wireless resources remains insufficiently explored. To address this gap, a workflow-aware resource-management framework for THz-interconnected hybrid quantum--classical data centers is developed. The model captures interactions among circuit-dependent execution requirements, measurement-shot selection, workflow evolution, and shared THz resources. A joint optimization problem is formulated for subband allocation, transmit-power allocation, and shot selection. A proximal policy optimization (PPO) scheduler adapts these decisions to channel and workflow states. Furthermore, a quantum neural network (QNN) actor replaces classical feature encoders and action heads with parameterized quantum circuits, using gate rotation angles as trainable parameters. Numerical results show that joint adaptation of communication allocation and shot selection with the classical actor improves average reward by 19.81% over fixed-shots scheduling. The quantum actor reduces the parameter count from 230,545 to 676 (99.71%), while retaining 88.65% of the classical policy's average reward.",
-   "authors": [
-    {
-     "name": "Lutong Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "Wen Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "Chong Han",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-01",
-   "url": "https://arxiv.org/abs/2612.01241",
+   "type": "journal-article",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3759919",
    "matched_terms": [
     "data centers"
    ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Joint Workflow Scheduling and Resource Allocation for Terahertz-Interconnected Hybrid Quantum–Classical Data Centers Lutong Zhou Wen Zhou Chong Han † † thanks: Lutong Zhou is with the Terahertz Wireless Communications Interdisciplinary Research Center (TWC IRC), Shanghai Jiao Tong University, Shanghai 200240, China (e-mail: zhoulutong@sjtu.edu.cn). † † thanks: Wen Zhou is with the State Key Laboratory of Chips and Systems, the Key Laboratory for Information Science of Electromagnetic Waves, and the College of Future Information Technology, Fudan University, Shanghai 200433, China (e-mail: zwen@fudan.edu.cn). † † thanks: Chong Han is with the Terahertz Wireless Communications Interdisciplinary Research Center (TWC IRC), Cooperative Medianet Innovation Center (CMIC), and School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai 200240, China (e-mail: chong.han@sjtu.edu.cn). Abstract The development of large-scale quantum computing is driving the integration of quantum processing units (QPUs) with classical computing resources in future hybrid quantum–classical data centers, where efficient workflow execution relies on high-capacity and low-latency interconnects. Terahertz (THz) wireless communication provides a promising pathway for such interconnects owing to its abundant spectrum resources and flexible short-range connectivity. Nevertheless, existing studies have attempted to investigate THz interconnect technologies, hybrid quantum–classical resource management, and measurement allocation from separate perspectives, while the challenges on network-level coupling among workflow-dependent computing demands, measurement decisions, and shared wireless communication resources remain insufficiently explored. To address this research gap, a workflow-aware resource-management framework for THz-interconnected hybrid quantum–classical data centers is developed in this work. The proposed model captures the interactions among circuit-dependent execution requirements, the number of measurement shots, workflow evolution, and shared THz resources. Based on this model, a joint optimization problem is formulated to solve for subband allocation, transmit power allocation, and shot selection. A proximal policy optimization (PPO) scheduler adapts these decisions to current channel and workflow states. Furthermore, a quantum neural network (QNN) actor is developed, which replaces classical feature encoders and action heads with paramete"
+   "screened_on": "title only",
+   "affiliation_source": "crossref"
   },
   {
-   "key": "arxiv:2611.41852",
-   "source": "arXiv",
-   "id": "2611.41852",
-   "title": "When AI Data Center Dynamics Shift: Spectral Changepoint Detection in Ambient PMU Data",
-   "abstract": "Power system oscillatory dynamics often undergo significant variations, which are directly reflected in ambient data. These variations challenge traditional monitoring tools by continually shifting the baseline of normal behavior. AI training loads, which abruptly change their consumption characteristics every few days, are a prominent example. This paper proposes a data-driven method that segments ambient data into homogeneous intervals by their spectral characteristics and validates it on synthetic and real PMU data.",
+   "key": "doi:10.1016/j.apenergy.2026.129401",
+   "source": "journal",
+   "journal": "Applied Energy",
+   "journal_short": "Applied Energy",
+   "doi": "10.1016/j.apenergy.2026.129401",
+   "title": "Frequency-constrained coordination of data centre microgrids leveraging spatial-temporal workload flexibility for power system security",
+   "abstract": "",
+   "abstract_source": "",
    "authors": [
     {
-     "name": "Chetan Mishra",
+     "name": "Xiaoxuan Chen",
      "affiliations": []
     },
     {
-     "name": "Luigi Vanfretti",
+     "name": "Yi Wang",
      "affiliations": []
     },
     {
-     "name": "Jaime Delaree",
-     "affiliations": []
-    },
-    {
-     "name": "Kevin D. Jones",
+     "name": "Goran Strbac",
      "affiliations": []
     }
    ],
-   "categories": [
-    "eess.SY"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41852",
+   "type": "journal-article",
+   "date": "2026-12-03",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129401",
    "matched_terms": [
-    "data center"
+    "data centre"
    ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "arxiv:2611.41045",
-   "source": "arXiv",
-   "id": "2611.41045",
-   "title": "AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays",
-   "abstract": "Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present Adaptshift, an iteration-level GPU frequency controller that selects energy-efficient operating points under latency service-level objectives (SLOs) and accounts for the time needed to reach them. The Iteration Latency Predictor composes reusable kernel performance models to predict latency across frequencies. The Dual-objective Frequency Selector uses these predictions and GPU power models to choose the lowest-energy frequency within the iteration's latency budget. The Adjustment Decision Maker combines the expected workload duration with a measured distribution of downshift effective times to estimate whether a downshift will take effect early enough to save energy. We implement Adaptshift in SGLang and evaluate it on three GPU types using two production traces, covering dense models, mixture-of-experts models, colocated serving, and prefill--decode disaggregation. Adaptshift saves up to 40.2% GPU energy and achieves up to 1.67$\\times$ output tokens per joule (TPJ) relative to NVIDIA's default frequency management. Compared with throttLL'eM and GreenLLM, it achieves up to 1.41$\\times$ TPJ while reducing time-to-first-token (TTFT) and time-per-output-token (TPOT) SLO violation rates by up to 2.67$\\times$ and 22.5$\\times$, respectively.",
-   "authors": [
-    {
-     "name": "Yunfan Cui",
-     "affiliations": []
-    },
-    {
-     "name": "Kaixuan Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Shuhao Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Jiaqi Shi",
-     "affiliations": []
-    },
-    {
-     "name": "Shiyou Qian",
-     "affiliations": []
-    },
-    {
-     "name": "Luping Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Jian Cao",
-     "affiliations": []
-    },
-    {
-     "name": "Guangtao Xue",
-     "affiliations": []
-    },
-    {
-     "name": "Cheng Huang",
-     "affiliations": []
-    },
-    {
-     "name": "Guodong Yang",
-     "affiliations": []
-    },
-    {
-     "name": "Liping Zhang",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.PF"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.41045",
-   "matched_terms": [
-    "gpu",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Yunfan Cui 1,3 , Kaixuan Zhang 1 , Shuhao Zhang 1 , Jiaqi Shi 1 , Shiyou Qian 1,* , Luping Wang 2,* , Jian Cao 1 , Guangtao Xue 1 , Cheng Huang 2 , Guodong Yang 2 , and Liping Zhang 2 Affiliation: 1 Shanghai Jiao Tong University, China 2 Alibaba Group, China * Corresponding authors 3 Work done during an internship at Alibaba Group { cuiyunfan , zks1anx , zhang-shuhao , sjiaq1 , qshiyou , cao-jian , gt_xue }@sjtu.edu.cn Abstract Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present AdaptShift, an iteration-level GPU frequency controller that selects energy-efficient operating points under latency service-level objectives (SLOs) and accounts for the time needed to reach them. The Iteration Latency Predictor composes reusable kernel performance models to predict latency across frequencies. The Dual-objective Frequency Selector uses these predictions and GPU power models to choose the lowest-energy frequency within the iteration’s latency budget. The Adjustment Decision Maker combines the expected workload duration with a measured distribution of downshift effective times to estimate whether a downshift will take effect early enough to save energy. We implement AdaptShift in SGLang and evaluate it on three GPU types using two production traces, covering dense models, mixture-of-experts models, colocated serving, and prefill–decode disaggregation. AdaptShift saves up to 40.2% GPU energy and achieves up to 1.67 × \\times output tokens per joule (TPJ) relative to NVIDIA’s default frequency management. Compared with throttLL’eM and GreenLLM, it achieves up to 1.41 × \\times TPJ while reducing time-to-first-token (TTFT) and time-per-output-token (TPOT) SLO violation rates by up to 2.67 × \\times and 22.5 × \\times , respectively."
-  },
-  {
-   "key": "arxiv:2611.40314",
-   "source": "arXiv",
-   "id": "2611.40314",
-   "title": "Clock-Variable Discrete Simulated Bifurcation: A GPU Algorithm for Large-Scale Discrete-Phase Optimization",
-   "abstract": "We introduce clock-variable discrete simulated bifurcation (dSB), which represents each $M$-phase variable by a planar oscillator and evaluates the coupling at its nearest constellation point. For $M=2$, real couplings and real initial states, the update reduces exactly to dSB. We derive the local-field torque and conditions for improving cyclic-neighbor phase moves. Each step uses one real tensor-core matrix product and a fused update kernel, with CUDA Graph capture and multi-GPU row sharding. We evaluate the method on dense planted $\\mathbb{Z}_M$ synchronization instances, including the pure clock spin glass, with $N=20{,}000$-$500{,}000$ and $M=4$-$64$. GPU methods share one engine, proxy-instance tuning and fp64 scoring on the same fp32-defined matrix. On the tested dense synchronization instances with $M\\ge16$, clock-variable dSB achieves a higher objective than Gray-coded binary dSB on nearly every instance. At $N=20{,}000$, it also achieves a higher objective than the free-energy machine in 70 of 72 equal-wall-time comparisons. At $N=20{,}000$, $λ=1.1$ and $M=16,64$, at the tested budgets binary dSB requires about 3.5 times as long to match the 8.6 s clock-variable dSB result. Binary dSB performs best at $M=4$, while the free-energy machine remains competitive at $M=8$. One RTX PRO 6000 GPU sustains about 390 TFLOPS in FP16; eight GPUs process $N=400{,}000$ in FP16 and $N=500{,}000$ in INT8 at 85 ms per step. On modeled reconfigurable intelligent surface and phased-array problems with up to $128\\times128$ elements, clock-variable dSB attains the best score on 20 of 24 surface instances, while the array instances yield near-ties across methods.",
-   "authors": [
-    {
-     "name": "Yaocheng Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Jiapei Zhuang",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-11-30",
-   "url": "https://arxiv.org/abs/2611.40314",
-   "matched_terms": [
-    "gpu",
-    "gpus"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Clock-Variable Discrete Simulated Bifurcation: A GPU Algorithm for Large-Scale Discrete-Phase Optimization Yaocheng Chen Affiliation: Instituto de Astronomia, Geofísica e Ciências Atmosféricas (IAG-USP), Affiliation: Universidade de São Paulo, Rua do Matão 1226, Affiliation: São Paulo, SP 05508-090, Brazil Email: yaochengchen@usp.br Jiapei Zhuang Affiliation: Quantum Science Center of Guangdong-Hong Kong-Macao Greater Bay Area, Affiliation: Shenzhen 518045, China Email: jpzhuangphy@gmail.com 2026 Abstract We introduce clock-variable discrete simulated bifurcation (dSB), which represents each M M -phase variable by a planar oscillator and evaluates the coupling at its nearest constellation point. For M = 2 M=2 , real couplings and real initial states, the update reduces exactly to dSB. We derive the local-field torque and conditions for improving cyclic-neighbor phase moves. Each step uses one real tensor-core matrix product and a fused update kernel, with CUDA Graph capture and multi-GPU row sharding. We evaluate the method on dense planted ℤ M \\mathbb{Z}_{M} synchronization instances, including the pure clock spin glass, with N = 20,000 N=20{,}000 – 500,000 500{,}000 and M = 4 M=4 – 64 64 . GPU methods share one engine, proxy-instance tuning and fp64 scoring on the same fp32-defined matrix. On the tested dense synchronization instances with M ≥ 16 M\\geq 16 , clock-variable dSB achieves a higher objective than Gray-coded binary dSB on nearly every instance. At N = 20,000 N=20{,}000 , it also achieves a higher objective than the free-energy machine in 70 of 72 equal-wall-time comparisons. At N = 20,000 N=20{,}000 , λ = 1.1 \\lambda=1.1 and M = 16 , 64 M=16,64 , at the tested budgets binary dSB requires about 3.5 times as long to match the 8.6 s clock-variable dSB result. Binary dSB performs best at M = 4 M=4 , while the free-energy machine remains competitive at M = 8 M=8 . One RTX PRO 6000 GPU sustains about 390 TFLOPS in FP16; eight GPUs process N = 400,000 N=400{,}000 in FP16 and N = 500,000 N=500{,}000 in INT8 at 85 ms per step. On modeled reconfigurable intelligent surface and phased-array problems with up to 128 × 128 128\\times 128 elements, clock-variable dSB attains the best score on 20 of 24 surface instances, while the array instances yield near-ties across methods. Keywords: Clock model, discrete phases, GPU computing, phased arrays, planar Potts model, reconfigurable intelligent surfaces, simulated bifurcation, tensor cores. Corresponding authors"
-  },
-  {
-   "key": "arxiv:2611.40049",
-   "source": "arXiv",
-   "id": "2611.40049",
-   "title": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites",
-   "abstract": "As the power demand of large language models (LLMs) surges, data centers are moving into space to harness abundant solar power. However, serving multi-turn LLM conversations in orbit breaks a foundational assumption of terrestrial serving systems, which rely on stationary servers to reuse each session's key-value (KV) cache. In space, the satellite holding a session's KV cache continuously drifts away between user turns, becoming a drifting holder. Although this drift adds only minor latency to a single turn, naive scheduling decisions severely overload scarce onboard GPUs and congest inter-satellite links, degrading performance for later requests. We present AstraLLM, the first scheduler designed for multi-turn LLM serving across orbital data centers. AstraLLM jointly selects the serving satellite and KV-cache action for each turn by pricing the congestion its GPU work and cache transfers impose on subsequent requests, while probabilistically spreading traffic across independent gateways. In a packet-level ns-3 simulation built from real Starlink orbits and production LLM traces, AstraLLM reduces mean time to first token (TTFT) by 2.5x compared with the strongest serving system, and serves 1.7x and 2.3x more requests per second than SGLang and Mooncake.",
-   "authors": [
-    {
-     "name": "Hung-chun Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Ting-Wei Hsu",
-     "affiliations": []
-    },
-    {
-     "name": "Ching-Lun Tai",
-     "affiliations": []
-    },
-    {
-     "name": "Karthikeyan Sundaresan",
-     "affiliations": []
-    },
-    {
-     "name": "Raghupathy Sivakumar",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.NI",
-    "cs.AI",
-    "cs.DC"
-   ],
-   "primary_category": "cs.NI",
-   "date": "2026-11-29",
-   "url": "https://arxiv.org/abs/2611.40049",
-   "matched_terms": [
-    "data centers",
-    "data-center"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites Hung-chun Lin 1 , Ting-Wei Hsu 1 , Ching-Lun Tai 2 , Karthikeyan Sundaresan 1 , Raghupathy Sivakumar 1 Affiliation: 1 Georgia Institute of Technology 2 Independent Researcher Abstract As the power demand of large language models (LLMs) surges, data centers are moving into space to harness abundant solar power. However, serving multi-turn LLM conversations in orbit breaks a foundational assumption of terrestrial serving systems, which rely on stationary servers to reuse each session’s key-value (KV) cache. In space, the satellite holding a session’s KV cache continuously drifts away between user turns, becoming a drifting holder . Although this drift adds only minor latency to a single turn, naive scheduling decisions severely overload scarce onboard GPUs and congest inter-satellite links, degrading performance for later requests. We present AstraLLM, the first scheduler designed for multi-turn LLM serving across orbital data centers. AstraLLM jointly selects the serving satellite and KV-cache action for each turn by pricing the congestion its GPU work and cache transfers impose on subsequent requests, while probabilistically spreading traffic across independent gateways. In a packet-level ns-3 simulation built from real Starlink orbits and production LLM traces, AstraLLM reduces mean time to first token (TTFT) by 2.5 × \\times compared with the strongest serving system, and serves 1.7 × \\times and 2.3 × \\times more requests per second than SGLang and Mooncake."
-  },
-  {
-   "key": "arxiv:2611.39921",
-   "source": "arXiv",
-   "id": "2611.39921",
-   "title": "Battery-Buffered Solid-State Transformers for AI Data Centers: Load Smoothing, Shaft Torsion and Fault Ride-Through",
-   "abstract": "AI training campuses threaten grid stability because their fluctuating load can excite the torsional modes of nearby generators, and grid codes now require them to ride through faults. We study a battery energy storage system (BESS) on the 800 V DC bus behind a solid-state transformer (SST) in an electromagnetic transient model. The BESS buffers sub-second fluctuations; the SST imports the filtered IT demand. A 1-s filter cuts the grid power's standard deviation by 67%, its maximum 1-s ramp by 68%, and the first torsional-mode torque by 95%. A BESS at 54% of the IT peak preserves the standard deviation and ramp rate at the point of interconnection but raises torsional torque 3.7 to 5 times over an IT-peak BESS. Ride-through needs a BESS near the IT peak, since the SST blocks its current during the sag. The campus then stays connected at the edge of the ERCOT ride-through envelope.",
-   "authors": [
-    {
-     "name": "Eihab E. E. Ahmed",
-     "affiliations": []
-    },
-    {
-     "name": "Saeed Manshadi",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY",
-    "math.OC"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-11-29",
-   "url": "https://arxiv.org/abs/2611.39921",
-   "matched_terms": [
-    "data centers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Battery-Buffered Solid-State Transformers for AI Data Centers: Load Smoothing, Shaft Torsion and Fault Ride-Through Eihab E. E. Ahmed Affiliation: Electrical and Computer Engineering San Diego State University and University of California San Diego San Diego, CA, USA eelgailyelmuks5457@sdsu.edu Saeed Manshadi Affiliation: Electrical and Computer Engineering San Diego State University San Diego, CA, USA smanshadi@sdsu.edu Abstract AI training campuses threaten grid stability because their fluctuating load can excite the torsional modes of nearby generators, and grid codes now require them to ride through faults. We study a battery energy storage system (BESS) on the 800 V DC bus behind a solid-state transformer (SST) in an electromagnetic transient model. The BESS buffers sub-second fluctuations; the SST imports the filtered IT demand. A 1-s filter cuts the grid power’s standard deviation by 67%, its maximum 1-s ramp by 68%, and the first torsional-mode torque by 95%. A BESS at 54% of the IT peak preserves the standard deviation and ramp rate at the point of interconnection but raises torsional torque 3.7 to 5 times over an IT-peak BESS. Ride-through needs a BESS near the IT peak, since the SST blocks its current during the sag. The campus then stays connected at the edge of the ERCOT ride-through envelope. Index Terms: AI data center, battery energy storage, fault ride-through, solid-state transformer, torsional oscillations"
-  },
-  {
-   "key": "arxiv:2611.39214",
-   "source": "arXiv",
-   "id": "2611.39214",
-   "title": "Unified Formulation of Voltage Control Constraints for Conventional and Continuation Power Flow via Semismooth Newton and On-Demand Schur Reduction",
-   "abstract": "Conventional AC power flow has long been challenged by bound constraints such as generator reactive-power limits ($Q_{\\lim}$) and remote voltage control (RVC). Existing methods rely on heuristic PV$\\leftrightarrow$PQ switching or costly optimization, causing complex implementations, low efficiency, and convergence difficulties in modern renewable-rich grids. This paper observes that $Q_{\\lim}$ and RVC are fundamentally voltage control constraints. Formulated as box mixed complementarity problems (Box-MCP) via \\texttt{mid} functions, they avoid auxiliary variables and admit single-loop semismooth Newton (SSN) solves without external switching, improving implementation simplicity and convergence. Direct augmentation, however, expands the Jacobian and slows unviolated solves. To address this, an on-demand Schur-complement solver with sparse factor projection is developed around a fixed, shared base Jacobian, preserving original Newton--Raphson matrix size, large-grid efficiency, and batched GPU parallelism. Implemented in RustPower with SuiteSparse KLU up to 9{,}241 buses, the method cuts Newton iterations from 7--15 to 5--9 with Karush--Kuhn--Tucker (KKT) residuals below $1.2\\times 10^{-10}$~p.u., speeds up Schur construction by $3.82\\times$ over blocked dense solves, and achieves competitive or faster runtimes than C++ lightsim2grid 1.3.1, including $2.4\\times$--$2.9\\times$ speedups on RVC. Furthermore, appending one continuation port extends the formulation to $Q_{\\lim}$- and RVC-bounded continuation power flow (CPF) capable of releasing constraints along the return path; this paper also shows that the reduced Schur complement isolates fold singularity near the nose point and aids bottleneck diagnosis, providing an efficient methodology for steady-state power system analysis.",
-   "authors": [
-    {
-     "name": "Tianshi Cheng",
-     "affiliations": []
-    },
-    {
-     "name": "Venkata Dinavahi",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY",
-    "cs.PF",
-    "math.NA"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-11-29",
-   "url": "https://arxiv.org/abs/2611.39214",
-   "matched_terms": [
-    "gpu"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Unified Formulation of Voltage Control Constraints for Conventional and Continuation Power Flow via Semismooth Newton and On-Demand Schur Reduction Tianshi Cheng and Venkata Dinavahi † † thanks: This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible. † † thanks: This work was supported by the Natural Sciences and Engineering Research Council of Canada (NSERC) and Mitacs. † † thanks: The authors are with the Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 2V4, Canada (e-mail: tcheng1@ualberta.ca; dinavahi@ualberta.ca). Abstract Conventional AC power flow has long been challenged by bound constraints such as generator reactive-power limits ( Q lim Q_{\\lim} ) and remote voltage control (RVC). Existing methods rely on heuristic PV ↔ \\leftrightarrow PQ switching or costly optimization, causing complex implementations, low efficiency, and convergence difficulties in modern renewable-rich grids. This paper observes that Q lim Q_{\\lim} and RVC are fundamentally voltage control constraints. Formulated as box mixed complementarity problems (Box-MCP) via mid functions, they avoid auxiliary variables and admit single-loop semismooth Newton (SSN) solves without external switching, improving implementation simplicity and convergence. Direct augmentation, however, expands the Jacobian and slows unviolated solves. To address this, an on-demand Schur-complement solver with sparse factor projection is developed around a fixed, shared base Jacobian, preserving original Newton–Raphson matrix size, large-grid efficiency, and batched GPU parallelism. Implemented in RustPower with SuiteSparse KLU up to 9,241 buses, the method cuts Newton iterations from 7–15 to 5–9 with Karush–Kuhn–Tucker (KKT) residuals below 1.2 × 10 − 10 1.2\\times 10^{-10} p.u., speeds up Schur construction by 3.82 × 3.82\\times over blocked dense solves, and achieves competitive or faster runtimes than C++ lightsim2grid 1.3.1, including 2.4 × 2.4\\times – 2.9 × 2.9\\times speedups on RVC. Furthermore, appending one continuation port extends the formulation to Q lim Q_{\\lim} - and RVC-bounded continuation power flow (CPF) capable of releasing constraints along the return path; this paper also shows that the reduced Schur complement isolates fold singularity near the nose point and aids bottleneck diagnosis, providing an efficient methodology for steady-state pow"
+   "screened_on": "title only",
+   "affiliation_source": "not available yet"
   }
  ],
- "title_only_final": [
-  {
-   "source": "Applied Energy",
-   "title": "Surface initiated electronic reconstruction enables bulk defect healing in directly regenerated LiFePO4 cathodes",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129329"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Editorial Board",
-   "url": "https://doi.org/10.1016/s0306-2619(26)02025-8"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Editorial Board",
-   "url": "https://doi.org/10.1016/s0306-2619(26)02031-3"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Cross-scale propagation of marine constraints in offshore wind planning: Buildable capacity, engineering feasibility, and delivered-shore value",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129219"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A dispatchable region-driven robust planning method for flexible green ammonia synthesis system",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129318"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Potential for advancing rural sustainability via straw gasification poly-generation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129338"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Regulation of proton transference for stable and efficient reactive capture of CO2 from air",
-   "url": "https://doi.org/10.1038/s41560-026-02158-8"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Molecular locking of lithium ions for improved efficiency and stability of perovskite solar cells",
-   "url": "https://doi.org/10.1038/s41560-026-02173-9"
-  },
-  {
-   "source": "Nature Rev. EE",
-   "title": "Transparent ultrasound transducers for bioimaging and beyond",
-   "url": "https://doi.org/10.1038/s44287-026-00354-y"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-level coordinated optimization strategy for electric-thermal shared energy storage in active distribution networks",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129302"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Editorial Board",
-   "url": "https://doi.org/10.1016/s0306-2619(26)02009-x"
-  }
- ],
+ "title_only_final": [],
  "pending_items": [
   {
    "source": "Applied Energy",
@@ -893,12 +384,6 @@
   },
   {
    "source": "TSG",
-   "title": "A Generalized Virtual Energy Storage Representation for Heterogeneous V2G Flexibility",
-   "url": "https://doi.org/10.1109/tsg.2026.3759202",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "TSG",
    "title": "Attack-induced Chaotic Attractors and Limit Cycles in High-voltage Direct-current Power Systems",
    "url": "https://doi.org/10.1109/tsg.2026.3759352",
    "first_seen": "2026-12-01"
@@ -943,18 +428,6 @@
    "source": "Applied Energy",
    "title": "Decentralized reserve-aware adaptive grid-forming control for dynamic power sharing in photovoltaic microgrids",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129349",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Adaptive distributional forecasting of carbon-allowance risk with a causal multiscale mixture of experts",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129326",
-   "first_seen": "2026-12-01"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Utilizing energy communities for distribution-level flexibility services: A systematic review",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129344",
    "first_seen": "2026-12-01"
   },
   {
@@ -1043,84 +516,6 @@
   },
   {
    "source": "Nature Communications",
-   "title": "A single memristor-array platform for multitasking via ultra-fast weight reconstruction with intrinsic transfer learning",
-   "url": "https://doi.org/10.1038/s41467-026-80078-7",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Publisher Correction: Gating hole back-transfer with molecular spacers programs rapid micropollutant decontamination",
-   "url": "https://doi.org/10.1038/s41467-026-78881-3",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Mind the Gap: Data disparities on antimicrobial resistance in Latin America and the Caribbean Region",
-   "url": "https://doi.org/10.1038/s41467-026-79980-x",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Large photo-induced valley Hall conductivity in twisted double bilayer graphene",
-   "url": "https://doi.org/10.1038/s41467-026-79352-5",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Germline stem cell isolation, lineage tracing, and aging in a protochordate",
-   "url": "https://doi.org/10.1038/s41467-026-80401-2",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Two-layered deep-ocean carbon storage and Pacific–Atlantic redistribution drive glacial CO₂ drawdowns",
-   "url": "https://doi.org/10.1038/s41467-026-79497-3",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Self-powered membrane-driven tensegrity robot built from edible materials",
-   "url": "https://doi.org/10.1038/s41467-026-79994-5",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Retinal projection augmented reality display based on perovskite light-emitting diodes",
-   "url": "https://doi.org/10.1038/s41467-026-79698-w",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: A dual-attribution framework reveals how foreign investment and trade redistribute cobalt availability",
-   "url": "https://doi.org/10.1038/s41467-026-80189-1",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Spotting critical point from atomic sites to heterointerfaces on catalysts by oxygen adsorption energy-regulated luminescence",
-   "url": "https://doi.org/10.1038/s41467-026-80425-8",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: De novo designed protein guiding targeted protein degradation",
-   "url": "https://doi.org/10.1038/s41467-026-79940-5",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Spatial organization of lipids drives GPCR conformational equilibria",
-   "url": "https://doi.org/10.1038/s41467-026-79669-1",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Interfacial line defects as kinetic modulators of chemically driven phase transformations",
-   "url": "https://doi.org/10.1038/s41467-026-79705-0",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
    "title": "Electron cloud redistribution activates fluorinated diluents for interfacial LiF formation in lithium metal batteries",
    "url": "https://doi.org/10.1038/s41467-026-79966-9",
    "first_seen": "2026-12-03"
@@ -1136,10 +531,202 @@
    "title": "Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads",
    "url": "https://doi.org/10.1038/s41467-026-80011-y",
    "first_seen": "2026-12-03"
+  },
+  {
+   "source": "TSG",
+   "title": "Reconfiguration of Integrated Electricity and Heating System under Hydraulic Security Constraint: A Generalized Benders Decomposition Approach",
+   "url": "https://doi.org/10.1109/tsg.2026.3759904",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "TSG",
+   "title": "Statistically Feasible Robust Aggregation and Equitable Scheduling of Electric Vehicles with Optimal Uncertainty Set Learning",
+   "url": "https://doi.org/10.1109/tsg.2026.3760101",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "How to enhance distributed photovoltaic accommodation capacity under electricity market volatility—A tripartite evolutionary game analysis",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129415",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Causality-aware active defense strategy against FDIAs in smart grids",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129328",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "The Fuel Optimizer: A data-driven numerical framework for formulation of aviation turbine fuel",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129345",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Probabilistic forecasting-driven optimal scheduling of high-altitude electricity-hydrogen multi-energy systems with physiological oxygen support",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129381",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "From hourly incentive to minute-level response: a trajectory tracking and multi-timescale risk-aware approach for integrated demand response",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129385",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Artificial intelligence for autonomous industrial energy management: A systematic review, cross-layer framework, and future research roadmap",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129379",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
+   "url": "https://doi.org/10.1038/s41560-026-02168-6",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Precision functional imaging in infants using multi-echo fMRI at 7T",
+   "url": "https://doi.org/10.1038/s41467-026-79367-y",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells",
+   "url": "https://doi.org/10.1038/s41467-026-80356-4",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Blue-light-excitable NIR-II luminescence in Fe3+-activated sulfide phosphors through tailored d-p orbital hybridization",
+   "url": "https://doi.org/10.1038/s41467-026-79756-3",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Surface energy regulation of perovskite nuclei for efficient and stable BT.2020 red electroluminescence",
+   "url": "https://doi.org/10.1038/s41467-026-80158-8",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "COVID-19 Vaccination around ICI initiation and survival in lung, kidney, and melanoma",
+   "url": "https://doi.org/10.1038/s41467-026-79057-9",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Systematic profiling of essential fungal transcriptional regulators uncovers Ezt1 as a central pathobiological and morphogenic regulator in Cryptococcus neoformans",
+   "url": "https://doi.org/10.1038/s41467-026-79564-9",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Ambient synthesis of 6.2 nm large-pore 3D covalent organic frameworks",
+   "url": "https://doi.org/10.1038/s41467-026-80245-w",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq",
+   "url": "https://doi.org/10.1038/s41467-026-78962-3",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Persistent morbidity after Mpox: a framework for long Mpox",
+   "url": "https://doi.org/10.1038/s41467-026-80022-9",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Salinity shapes microbial methane potential and methane accumulation in inland lakes",
+   "url": "https://doi.org/10.1038/s41467-026-80350-w",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Flag at origin: a modular fault-tolerant preparation for CSS codes",
+   "url": "https://doi.org/10.1038/s41467-026-79483-9",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Iron-depriving hydrogel: dual action in infection control and cell protection",
+   "url": "https://doi.org/10.1038/s41467-026-80119-1",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Spectral sensing at a glance",
+   "url": "https://doi.org/10.1038/s41467-026-80423-w",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Genetic analyses of the electrocardiographic QT interval and its components identify additional loci and pathways",
+   "url": "https://doi.org/10.1038/s41467-026-80240-1",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
+   "url": "https://doi.org/10.1038/s41467-026-80002-z",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI",
+   "url": "https://doi.org/10.1038/s41467-026-78508-7",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs",
+   "url": "https://doi.org/10.1038/s41467-026-80161-z",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Nuclear receptor NR4A1 promotes breast cancer invasion and metastasis by activating TGF-β signalling",
+   "url": "https://doi.org/10.1038/s41467-026-80238-9",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk",
+   "url": "https://doi.org/10.1038/s41467-026-80180-w",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Genome-wide analysis of Cushion willow provides insights into alpine plant divergence in a biodiversity hotspot",
+   "url": "https://doi.org/10.1038/s41467-026-80243-y",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Temperature adaptive self-regenerating ionic thermoelectric cycles for time domain thermal energy harvesting",
+   "url": "https://doi.org/10.1038/s41467-026-79732-x",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
+   "url": "https://doi.org/10.1038/s41467-026-80004-x",
+   "first_seen": "2026-12-04"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Targeted and high-throughput gene knockdown in diverse bacteria using synthetic sRNAs",
+   "url": "https://doi.org/10.1038/s41467-026-80293-2",
+   "first_seen": "2026-12-04"
   }
  ],
- "pending_abstract": 54,
+ "pending_abstract": 70,
  "runs_utc": [
-  "2026-12-03T04:48:05+00:00"
+  "2026-12-04T05:50:40+00:00"
  ]
 }
