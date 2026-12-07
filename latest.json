@@ -1,72 +1,72 @@
 {
- "date": "2026-12-04",
- "generated_utc": "2026-12-04T05:50:40+00:00",
+ "date": "2026-12-07",
+ "generated_utc": "2026-12-07T16:50:09+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-11-30",
-   "2026-12-04"
+   "2026-12-03",
+   "2026-12-07"
   ],
   "journal_doi_created": [
-   "2026-11-28",
-   "2026-12-04"
+   "2026-12-01",
+   "2026-12-07"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 136,
-   "new": 31,
-   "candidates": 1
+   "in_window": 49,
+   "new": 25,
+   "candidates": 2
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 82,
-   "new": 27,
-   "candidates": 2
+   "in_window": 41,
+   "new": 20,
+   "candidates": 3
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 122,
-   "new": 31,
+   "in_window": 51,
+   "new": 23,
    "candidates": 0
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 12,
-   "new": 2,
+   "in_window": 11,
+   "new": 6,
    "candidates": 0,
-   "new_with_abstract": 0
+   "new_with_abstract": 5
   },
   {
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 3,
-   "new": 1,
-   "candidates": 1,
+   "in_window": 1,
+   "new": 0,
+   "candidates": 0,
    "new_with_abstract": 0
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 41,
-   "new": 7,
-   "candidates": 1,
-   "new_with_abstract": 0
+   "in_window": 53,
+   "new": 24,
+   "candidates": 0,
+   "new_with_abstract": 3
   },
   {
    "source": "Nature Energy",
    "journal": "Nature Energy",
    "status": "ok",
-   "in_window": 4,
-   "new": 1,
+   "in_window": 3,
+   "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -74,10 +74,10 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 153,
-   "new": 33,
+   "in_window": 220,
+   "new": 136,
    "candidates": 0,
-   "new_with_abstract": 10
+   "new_with_abstract": 100
   },
   {
    "source": "Nature Rev. EE",
@@ -92,22 +92,75 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.05877",
+   "key": "arxiv:2612.07960",
    "source": "arXiv",
-   "id": "2612.05877",
-   "title": "Big Data Architecture for Large Organizations:Incorporating Generative AI and Agentic AI",
-   "abstract": "The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work: a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed.",
+   "id": "2612.07960",
+   "title": "Shoal: Hundreds of docked ligands per second on a single GPU",
+   "abstract": "Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput, but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal, a Python docking engine with OpenCL and CUDA backends that combines rapid pose exploration with low GPU memory use. Cooperating GPU threads refine each candidate pose with an adaptive gradient-based optimizer, using the Vina scoring function by default. Promising, geometrically distinct poses seed subsequent search rounds, while reusable receptor interaction maps and small active ligand batches limit GPU memory use. Across 102 DUD-E targets, Shoal showed mean early enrichment similar to Uni-Dock detailed, with comparable top-ranked pose recovery on CASF-2016 and Astex. In separate screening benchmarks, configurations optimized for throughput processed 5.3 to 10.1 times as many ligands per second as Uni-Dock fast, the fastest baseline at the tested settings, across three GPU models. On a single NVIDIA RTX 4090, the CUDA backend reached 463 ligands per second. Shoal also supports flexible docking by jointly optimizing ligand poses and selected receptor side chains, improving Vina-score optimization relative to QuickVina in the tested Abl1 and CDK2 systems at high receptor flexibility. Together, these results show how coordinated search and GPU execution can reduce the computational resources required for docking, creating opportunities to screen larger compound libraries and explore additional receptor conformations within a fixed computational budget.",
    "authors": [
     {
-     "name": "Fathima Nuzla Ismail",
+     "name": "AkshatKumar Nigam",
      "affiliations": []
     },
     {
-     "name": "Shanika Amarasoma",
+     "name": "Jeffry Setiadi",
      "affiliations": []
     },
     {
-     "name": "Abira Sengupta",
+     "name": "Christoph Gorgulla",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "q-bio.BM",
+    "cs.DC",
+    "physics.chem-ph",
+    "physics.comp-ph",
+    "q-bio.QM"
+   ],
+   "primary_category": "q-bio.BM",
+   "date": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.07960",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Shoal: Hundreds of docked ligands per second on a single GPU AkshatKumar Nigam Affiliation: Jeffry Setiadi Affiliation: Center of Excellence for Data Driven Discovery, Department of Structural Biology, St. Jude Children’s Research Hospital, Memphis, Tennessee 38105, USA Correspondence to: akshatkumarnigam@gmail.com , christoph.gorgulla@stjude.org Christoph Gorgulla Affiliation: Center of Excellence for Data Driven Discovery, Department of Structural Biology, St. Jude Children’s Research Hospital, Memphis, Tennessee 38105, USA Correspondence to: akshatkumarnigam@gmail.com , christoph.gorgulla@stjude.org December 4, 2026 Abstract Molecular docking predicts how small molecules bind to proteins and helps prioritize compounds for experimental testing. In ultralarge virtual screening, this calculation is repeated across billions of compounds, making computational time and cost major constraints. Acceleration with graphics processing units (GPUs) has increased docking throughput [ 45 , 54 ] , but the memory required to sustain many simultaneous searches can limit efficient use of the hardware. Here we introduce Shoal , a Python docking engine with OpenCL and CUDA backends that combines rapid pose exploration with low GPU memory use. Cooperating GPU threads refine each candidate pose with an adaptive gradient-based optimizer, using the Vina scoring function by default [ 48 , 14 ] . Promising, geometrically distinct poses seed subsequent search rounds, while reusable receptor interaction maps and small active ligand batches limit GPU memory use. Across 102 DUD-E targets, Shoal showed mean early enrichment similar to Uni-Dock detailed, with comparable top-ranked pose recovery on CASF-2016 and Astex. In separate screening benchmarks, configurations optimized for throughput processed 5.3–10.1 times as many ligands per second as Uni-Dock fast, the fastest baseline at the tested settings, across three GPU models. On a single NVIDIA RTX 4090, the CUDA backend reached 463 ligands per second. Shoal also supports flexible docking by jointly optimizing ligand poses and selected receptor side chains, improving Vina-score optimization relative to QuickVina in the tested Abl1 and CDK2 systems at high receptor flexibility. Together, these results show how coordinated search and GPU execution can reduce the computational resources required for docking, creating opportunities to screen larger compound libraries and explore additional receptor conformations within a fixed computati"
+  },
+  {
+   "key": "arxiv:2612.07902",
+   "source": "arXiv",
+   "id": "2612.07902",
+   "title": "CENT$: Cost-Efficient Token Serving at Scale",
+   "abstract": "KV reuse reduces redundant computation in agentic LLM serving, but shifts the economic burden toward retaining and retrieving large amounts of context. DRAM-backed caches provide fast access at high capacity and power costs, while SSD-backed caches offer economical capacity but incur retrieval and host-side I/O overheads. We present CENTS (Cost-EfficieNt Token serving at Scale), a remote KV caching system that co-designs CXL-hybrid memory hardware and serving software for cost-efficient token serving. Its key insight is to manage limited device DRAM as an explicit staging space whose lifecycle follows prefix retrieval and GPU transfer completion. By coordinating KV placement, device-side staging, and GPUDirect RDMA transfers, CENTS serves a terabyte-scale shared KV pool with a small DRAM footprint. Across the Opus 4.5 and Kimi-K2 coding-agent workloads and LMSYS-Chat-1M, CENTS retains 82.7%, 95.2%, and 75.5% of DRAM-only throughput, respectively. A more detailed comparison on the chat workload shows that CENTS achieves 1.70$\\times$ and 2.04$\\times$ higher throughput than optimized software-managed DRAM-SSD and SSD-backed caching, respectively.",
+   "authors": [
+    {
+     "name": "Hakbeom Jang",
+     "affiliations": []
+    },
+    {
+     "name": "Inho Song",
+     "affiliations": []
+    },
+    {
+     "name": "Younghun Min",
+     "affiliations": []
+    },
+    {
+     "name": "Junki Park",
+     "affiliations": []
+    },
+    {
+     "name": "Hoshik Kim",
+     "affiliations": []
+    },
+    {
+     "name": "Sam H. Noh",
+     "affiliations": []
+    },
+    {
+     "name": "Jongryool Kim",
      "affiliations": []
     }
    ],
@@ -115,106 +168,69 @@
     "cs.DC"
    ],
    "primary_category": "cs.DC",
-   "date": "2026-12-03",
-   "url": "https://arxiv.org/abs/2612.05877",
+   "date": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.07902",
    "matched_terms": [
-    "ai infrastructure"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Big Data Architecture for Large Organizations: Incorporating Generative AI and Agentic AI Fathima Nuzla Ismail Affiliation: John W. Deming Department of Medicine – Gastroenterology Tulane University School of Medicine New Orleans, LA, USA Shanika Amarasoma Affiliation: Independent Researcher AI & Advanced Analytics Colombo, Sri Lanka Abira Sengupta Affiliation: School of Computing University of Otago Dunedin, New Zealand Abstract The exponential growth of big data continues to transform how large organisations leverage information to drive innovation, optimise processes, and preserve competitive advantage. Managing and extracting insights from vast, heterogeneous data sources requires a scalable, secure, and well-integrated architecture. This paper presents a state-of-the-art big data framework that corresponds to organisational objectives while ensuring flexibility, scalability, and governance. The architecture introduces two foundational advances over prior work [ 1 ] : a dedicated Agentic AI layer supporting multi-agent orchestration, tool registries based on the Model Context Protocol (MCP), agent memory systems, and Human-In-The-Loop (HITL) controls; and an expanded AI infrastructure tier that unifies classical Machine Learning Operations (MLOps) with Large Language Model Operations (LLMOps), vector and knowledge stores, and a multi-provider AI gateway. Additional updates include formal Data Contracts within the Data Ocean layer, a restructured AI Trust, Governance and Security layer with agent audit trails and responsible AI dashboards, and a consolidated Analytics and Business Intelligence tier augmented by agentic analytics capabilities. Cloud-based implementations across Google Cloud, AWS, and Microsoft Azure are analysed. The paper also examines recent advancements, including foundation model diversification and capability, Generative AI, data mesh, and the Data Ocean paradigm. The framework is evaluated through a scenario-based methodology on a simulated large-organisation reference workload, comprising an analytical cost model built from published cloud list prices, a latency and throughput analysis of the retrieval-augmented and agentic request paths, a Responsible-AI governance scorecard, and a weighted multi-criteria comparison of the three cloud realisations; model routing and prompt caching through the AI Gateway reduce modelled total cost by 48–59% and storage tiering separately cuts the storage line by about 70%, provided routed models m"
-  },
-  {
-   "key": "arxiv:2612.05145",
-   "source": "arXiv",
-   "id": "2612.05145",
-   "title": "xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference",
-   "abstract": "Offline LLM inference issues a fixed batch of requests at once and optimizes whole-batch completion time rather than the latency of any single request. It underpins many LLM applications, e.g., data curation, model evaluation, and reinforcement-learning rollout. Their highly skewed, long-tail output lengths expose two weaknesses in inference engines whose TP/DP layout is fixed at launch: (I) low arithmetic intensity: the growing KV-Cache shrinks the runnable batch, pushing it below the hardware ridge point and leaving decode memory-bound. (II) load imbalance: a few long requests keep running after their peers finish, and since generation lengths are unpredictable, no static schedule can avoid it. We present xInfer, an inference system that adapts both its parallel layout and its request placement at runtime. To raise arithmetic intensity, Flexible Parallelism Switching consolidates data-parallel replicas into larger tensor-parallel groups at the price of extra intra-node all-reduce communication. Whether this trade pays off depends on the evolving workload, so a performance model fitted ahead of time (five-fold cross-validated R^2 >= 0.96) lets the runtime coordinator predict candidate-layout makespans and switch only when the expected gain outweighs the reconfiguration cost. Dedicated re-sharding optimizations further shrink this cost by 2.6x. Layout adaptation alone cannot fix load imbalance across instances, so a two-level Distributed Overflow Queue redistributes requests within and across nodes off the critical decode path. To our knowledge, xInfer is the first inference system to drive runtime parallelism switching with a performance model grounded in arithmetic intensity. Across three long-tail offline workloads with Qwen3-8B/14B/32B on up to 32 H100 GPUs, xInfer achieves end-to-end speedups of up to 1.46x over vLLM and 1.49x over SGLang.",
-   "authors": [
-    {
-     "name": "Ao Sun",
-     "affiliations": []
-    },
-    {
-     "name": "Yinghao Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Shiju Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Weilin Zhao",
-     "affiliations": []
-    },
-    {
-     "name": "Yuxiang Huang",
-     "affiliations": []
-    },
-    {
-     "name": "Chaojun Xiao",
-     "affiliations": []
-    },
-    {
-     "name": "Xu Han",
-     "affiliations": []
-    },
-    {
-     "name": "Zhiyuan Liu",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.AI",
-    "cs.PF"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-03",
-   "url": "https://arxiv.org/abs/2612.05145",
-   "matched_terms": [
-    "gpus",
+    "gpu",
     "llm"
    ],
    "screened_on": "title+abstract",
    "affiliation_block": "(author block not found in HTML)"
   },
   {
-   "key": "arxiv:2612.04603",
+   "key": "arxiv:2612.07601",
    "source": "arXiv",
-   "id": "2612.04603",
-   "title": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration",
-   "abstract": "Transients on the time scale of inverter-based controls are of interest as the grid experiences a rapid growth of large loads. As a consequence, the wider frequency bandwidth in transient simulations exposes a broad range of dynamics that scale poorly with fixed timestep integration methods. In this work, we demonstrate that off-the-shelf numerical integrators, such as IDA from SUNDIALS high performance computing (HPC) library, can accelerate phasor dynamics simulations for large power systems using the proposed methods. We develop a practical, scalable approach to adaptive timestep simulation via smoothed phasor dynamics models compatible with continuous nonlinear numerical integrators. Validation against PowerWorld on synthetic test cases such as WECC240 and ACTIVSg2000 confirms the correctness of the implementation. Using a solver-agnostic system model and an extensible, component-based approach, we demonstrate that the proposed methods achieve significant performance gains compared to commercial tools.",
+   "id": "2612.07601",
+   "title": "Delay-aware data center investments under flexible interconnections",
+   "abstract": "Data center construction often outpaces the transmission reinforcement required for grid interconnection. Flexible connections and on-site generation can accelerate deployment, but their value depends on delivery uncertainty, reliability, and unserved-compute costs. We develop a framework for developers to select co-located generation, backup, and conditional-firm grid access while anticipating transmission upgrades determined by the serving utility. A two-stage formulation couples investments with multi-period DC security-constrained optimal power flow recourse under normal, peak, and contingency conditions. Crucially, an explicit opportunity cost for delayed energization captures the economic value of earlier power access. Empirical lead-time quantiles and progressive transmission availability encode the developer's planning conservatism regarding upgrade completion. The problem is solved using Benders decomposition. A 500 MW IEEE 118-bus case study shows that higher values of earlier service favor co-located generation, while optimistic delivery assumptions expose developers to substantial cost overruns. Location, workload flexibility, and emissions costs further shape investment choices.",
    "authors": [
     {
-     "name": "Luke Lowery",
+     "name": "Nicolas Tselentis",
      "affiliations": []
     },
     {
-     "name": "Bart Szymanowski",
+     "name": "Ruaridh Macdonald",
      "affiliations": []
     },
     {
-     "name": "Jongoh Baek",
+     "name": "Mario Palone",
      "affiliations": []
     },
     {
-     "name": "Nicholson Koukpaizan",
+     "name": "Deepjyoti Deka",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY",
+    "math.OC"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.07601",
+   "matched_terms": [
+    "data center"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Delay-aware data center investments under flexible interconnections Nicolas Tselentis Affiliation: EPFL - Swiss Federal Technology Institute of Lausanne Emails: {nicolas.tselentis,mario.paolone}@epfl.ch , Ruaridh Macdonald Affiliation: MIT Energy Initiative, MIT, Cambridge, Massachusetts, USA Emails: {rmacd,deepj87}@mit.edu , * (corresponding author) Mario Palone Affiliation: EPFL - Swiss Federal Technology Institute of Lausanne Emails: {nicolas.tselentis,mario.paolone}@epfl.ch , Deepjyoti Deka Abstract Data center construction often outpaces the transmission reinforcement required for grid interconnection. Flexible connections and on-site generation can accelerate deployment, but their value depends on delivery uncertainty, reliability, and unserved-compute costs. We develop a framework for developers to select co-located generation, backup, and conditional-firm grid access while anticipating transmission upgrades determined by the serving utility. A two-stage formulation couples investments with multi-period DC security-constrained optimal power flow recourse under normal, peak, and contingency conditions. Crucially, an explicit opportunity cost for delayed energization captures the economic value of earlier power access. Empirical lead-time quantiles and progressive transmission availability encode the developer’s planning conservatism regarding upgrade completion. The problem is solved using Benders decomposition. A 500 MW IEEE 118-bus case study shows that higher values of earlier service favor co-located generation, while optimistic delivery assumptions expose developers to substantial cost overruns. Location, workload flexibility, and emissions costs further shape investment choices. Index Terms: Data centers, flexible interconnection, transmission expansion planning, co-located generation, infrastructure lead times, Benders decomposition."
+  },
+  {
+   "key": "arxiv:2612.06812",
+   "source": "arXiv",
+   "id": "2612.06812",
+   "title": "Grid-Aware Scheduling of Data Center Cooling and On-Site Batteries Using an Electro-Thermal Model",
+   "abstract": "As data center demand outpaces distribution grid upgrades, maintaining reliable power delivery to all customers is becoming increasingly challenging. Cooling accounts for a substantial share of data center demand, while behind-the-meter batteries provide additional flexibility to dynamically shift electricity consumption. Together, cooling setpoint adjustments and battery scheduling offer opportunities to adapt data center demand to grid conditions, but exploiting this flexibility requires models that capture the coupled grid, electrical, and thermal dynamics and operating constraints. This paper presents a unified electro-thermal framework that captures interactions between the distribution grid, data center cooling systems, and behind-the-meter batteries. A dynamic thermal model of data center cooling and workload behavior is coupled with a quasi-steady-state three-phase distribution grid model, jointly solving feeder voltages, data center temperatures, and data center power draw, including battery charging, at each time step. On a 393-node feeder serving 12 data centers, optimized cooling setpoints and coordinated battery scheduling eliminate voltage violations throughout the day. On a second feeder serving a 3.83 MW data center, joint cooling and battery optimization reduces the voltage violations from 141 five-minute time points to zero. Finally, an inverse capacity-expansion study shows that coordinated cooling and battery optimization increases the maximum supportable IT load by more than 25% on both feeders while maintaining grid voltage and thermal limits.",
+   "authors": [
+    {
+     "name": "Jillian Zitcovich",
      "affiliations": []
     },
     {
-     "name": "Kaleb Brunhoeber",
+     "name": "Larry Pileggi",
      "affiliations": []
     },
     {
-     "name": "Philip Fackler",
-     "affiliations": []
-    },
-    {
-     "name": "Adam Birchfield",
-     "affiliations": []
-    },
-    {
-     "name": "Slaven Peles",
+     "name": "Aayushya Agarwal",
      "affiliations": []
     }
    ],
@@ -222,232 +238,161 @@
     "eess.SY"
    ],
    "primary_category": "eess.SY",
-   "date": "2026-12-02",
-   "url": "https://arxiv.org/abs/2612.04603",
+   "date": "2026-12-04",
+   "url": "https://arxiv.org/abs/2612.06812",
    "matched_terms": [
-    "hpc",
-    "large loads"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "GridKit: Practical Modeling of Large Power Systems for Adaptive Time Step Integration Luke Lowery Affiliation: Texas A&M University Email: lukel@tamu.edu Affiliation: Nicholson Koukpaizan Affiliation: Oak Ridge National Laboratory Email: koukpaizannk@ornl.gov Affiliation: Adam Birchfield Affiliation: Texas A&M University Email: abirchfield@tamu.edu Bart Szymanowski Affiliation: Texas A&M University Email: bszymanowski@tamu.edu Affiliation: Kaleb Brunhoeber Affiliation: Oak Ridge National Laboratory Email: brunhoeberkx@ornl.gov Affiliation: Slaven Peles Affiliation: Oak Ridge National Laboratory Email: peless@ornl.gov Jongoh Baek Affiliation: Texas A&M University Email: jongoh@tamu.edu Affiliation: Philip Fackler Affiliation: Oak Ridge National Laboratory Email: facklerpw@ornl.gov Abstract Transients on the time scale of inverter-based controls are of interest as the grid experiences a rapid growth of large loads. As a consequence, the wider frequency bandwidth in transient simulations exposes a broad range of dynamics that scale poorly with fixed timestep integration methods. In this work, we demonstrate that off-the-shelf numerical integrators, such as IDA from SUNDIALS hpc ( hpc ) library, can accelerate phasor dynamics simulations for large power systems using the proposed methods. We develop a practical, scalable approach to adaptive timestep simulation via smoothed phasor dynamics models compatible with continuous nonlinear numerical integrators. Validation against PowerWorld on synthetic test cases such as WECC240 and ACTIVSg2000 confirms the correctness of the implementation. Using a solver-agnostic system model and an extensible, component-based approach, we demonstrate that the proposed methods achieve significant performance gains compared to commercial tools. 1 1 1 This manuscript has been authored by UT-Battelle, LLC, under contract DE-AC05-00OR22725 with the US Department of Energy (DOE). The US government retains and the publisher, by accepting the work for publication, acknowledges that the US government retains a non-exclusive, paid-up, irrevocable, world-wide license to publish or reproduce the submitted manuscript version of this work, or allow others to do so, for US government purposes. DOE will provide public access to these results of federally sponsored research in accordance with the DOE Public Access Plan (https://energy.gov/doe-public-access-plan)."
-  },
-  {
-   "key": "doi:10.1109/tpwrs.2026.3759919",
-   "source": "journal",
-   "journal": "IEEE Transactions on Power Systems",
-   "journal_short": "TPWRS",
-   "doi": "10.1109/tpwrs.2026.3759919",
-   "title": "Dynamic Load Model for Data Centers with Pattern-Consistent Calibration",
-   "abstract": "",
-   "abstract_source": "",
-   "authors": [
-    {
-     "name": "Siyu Lu",
-     "affiliations": [
-      "Arizona State University"
-     ]
-    },
-    {
-     "name": "Chenhan Xiao",
-     "affiliations": [
-      "Arizona State University"
-     ]
-    },
-    {
-     "name": "Yang Weng",
-     "affiliations": [
-      "Arizona State University"
-     ]
-    }
-   ],
-   "type": "journal-article",
-   "date": "2026-12-03",
-   "url": "https://doi.org/10.1109/tpwrs.2026.3759919",
-   "matched_terms": [
+    "data center",
     "data centers"
    ],
-   "screened_on": "title only",
-   "affiliation_source": "crossref"
+   "screened_on": "title+abstract",
+   "affiliation_block": "Grid-Aware Scheduling of Data Center Cooling and On-Site Batteries Using an Electro-Thermal Model Jillian Zitcovich, Larry Pileggi, Aayushya Agarwal Affiliation: Electrical and Computer Engineering Carnegie Mellon University Abstract As data center demand outpaces distribution grid upgrades, maintaining reliable power delivery to all customers is becoming increasingly challenging. Cooling accounts for a substantial share of data center demand, while behind-the-meter batteries provide additional flexibility to dynamically shift electricity consumption. Together, cooling setpoint adjustments and battery scheduling offer opportunities to adapt data center demand to grid conditions, but exploiting this flexibility requires models that capture the coupled grid, electrical, and thermal dynamics and operating constraints. This paper presents a unified electro-thermal framework that captures interactions between the distribution grid, data center cooling systems, and behind-the-meter batteries. A dynamic thermal model of data center cooling and workload behavior is coupled with a quasi-steady-state three-phase distribution grid model, jointly solving feeder voltages, data center temperatures, and data center power draw, including battery charging, at each time step. On a 393-node feeder serving 12 data centers, optimized cooling setpoints and coordinated battery scheduling eliminate voltage violations throughout the day. On a second feeder serving a 3.83 MW data center, joint cooling and battery optimization reduces the voltage violations from 141 five-minute time points to zero. Finally, an inverse capacity-expansion study shows that coordinated cooling and battery optimization increases the maximum supportable IT load by more than 25% on both feeders while maintaining grid voltage and thermal limits. Index Terms: Data centers, demand flexibility, distribution systems, thermal modeling, adjoint sensitivity, three-phase power flow."
   },
   {
-   "key": "doi:10.1016/j.apenergy.2026.129401",
-   "source": "journal",
-   "journal": "Applied Energy",
-   "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129401",
-   "title": "Frequency-constrained coordination of data centre microgrids leveraging spatial-temporal workload flexibility for power system security",
-   "abstract": "",
-   "abstract_source": "",
+   "key": "arxiv:2612.06640",
+   "source": "arXiv",
+   "id": "2612.06640",
+   "title": "Differentiation-Fourier Duality:Frequency-Resident Training for Fourier Neural Operators",
+   "abstract": "Fourier neural operators (FNOs) are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Every spectral layer moves several full-resolution tensors through high-bandwidth memory (HBM), and automatic differentiation keeps full-resolution activations of every layer until the backward pass. We observe that the gradient of a truncated spectral layer is itself a truncated spectral computation: the adjoint of the truncated real DFT is the truncated inverse DFT and vice versa, up to a diagonal Hermitian weight on the retained modes. The backward pass can therefore stay in the truncated spectrum and leave it only inside tiles held in on-chip memory. We build DFD on this observation: fused GPU kernels in which the truncated transforms are FP16 matrix products on Tensor Cores, the forward and backward passes share the same tiled transforms, only truncated spectra and layer inputs are stored, and spatial pre-activations are recomputed tile by tile on chip. On the nine 2D datasets of The Well, on A100 and H200 GPUs, DFD is 2.4-3.5x faster than the neuraloperator library. Frequency residency and the fused adjoint backward make the Fourier layers 1.54-1.58x faster than the same transforms under automatic differentiation and cut the memory they keep for the backward pass from 7.1 to 4.2 activation sizes. On four stacked Fourier layers at $1024^2$, a DFD training step is 16x faster with 22x less memory than FP32 PyTorch; fusion accounts for 2.5x of the time and 6x of the memory. With head-only checkpointing, DFD trains the full model 2.3-3.3x faster than neuraloperator in FP32 with 3.5-3.8x less memory, and fits 3.4-3.8x larger batches. On 2D Navier-Stokes, DFD matches the final test error of FP32 training to within 0.2% on three seeds and reaches it 3.7x sooner in wall-clock time.",
    "authors": [
     {
-     "name": "Xiaoxuan Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Yi Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Goran Strbac",
+     "name": "Xinyang Wen",
      "affiliations": []
     }
    ],
-   "type": "journal-article",
-   "date": "2026-12-03",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129401",
-   "matched_terms": [
-    "data centre"
+   "categories": [
+    "cs.LG",
+    "cs.DC",
+    "cs.PF"
    ],
-   "screened_on": "title only",
-   "affiliation_source": "not available yet"
+   "primary_category": "cs.LG",
+   "date": "2026-12-03",
+   "url": "https://arxiv.org/abs/2612.06640",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Differentiation–Fourier Duality: Frequency-Resident Training for Fourier Neural Operators Xinyang Wen Abstract Fourier neural operators (FNOs) and related frequency-domain networks are a standard tool for learning surrogates of partial differential equations, yet training them is limited by GPU memory and memory bandwidth rather than arithmetic. Every spectral layer moves several full-resolution tensors through high-bandwidth memory (HBM), and automatic differentiation keeps full-resolution activations of every layer until the backward pass. We observe that the gradient of a truncated spectral layer is itself a truncated spectral computation: the adjoint of the truncated real DFT is the truncated inverse DFT and vice versa, up to a diagonal Hermitian weight on the retained modes. The backward pass can therefore stay in the truncated spectrum and leave it only inside tiles held in on-chip memory. We build DFD on this observation: a family of fused GPU kernels in which the truncated transforms are FP16 matrix products on Tensor Cores, the forward and the backward pass share the same tiled transforms, only truncated spectra and layer inputs are stored, and spatial pre-activations are recomputed tile by tile on chip. On the nine 2D datasets of The Well, training the benchmark’s own FNO on A100 and H200 GPUs, DFD is 2.4–3.5 × \\times faster than the neuraloperator library. Frequency residency and the fused adjoint backward make the Fourier layers 1.54–1.58 × \\times faster than the same transforms under automatic differentiation and cut the memory they keep for the backward pass from 7.1 to 4.2 activation sizes. On four stacked Fourier layers at 1024 2 1024^{2} , a DFD training step is 16 × \\times faster with 22 × \\times less memory than FP32 PyTorch; fusion accounts for 2.5 × \\times of the time and 6 × \\times of the memory. With head-only checkpointing, DFD trains the full model 2.3–3.3 × \\times faster than neuraloperator in FP32 with 3.5–3.8 × \\times less memory, and fits 3.4–3.8 × \\times larger batches (6 × \\times at 2048 2 2048^{2} on the A100). On 2D Navier–Stokes, DFD matches the final test error of FP32 training to within 0.2% on three seeds and reaches it 3.7 × \\times sooner in wall-clock time."
   }
  ],
- "title_only_final": [],
- "pending_items": [
-  {
-   "source": "Applied Energy",
-   "title": "Economic assessment of seasonal hydropower–solar complementarity at the rural-settlement scale in China",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129315",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Hourly clean-electricity matching and carbon-provenance inventory: Joint optimization of flexible production and battery storage",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129334",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Beyond lithium: sodium-ion, zinc-ion, and aluminum-ion batteries for sustainable energy storage and net-zero transition",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129363",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "City-scale assessment of building thermal resilience under extreme heat and power outages",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129382",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Frequency-informed capacity allocation of multi-timescale hybrid energy storage for grid-connected photovoltaic power delivery",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129322",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Energy-space co-evolutionary planning of regional integrated energy systems considering an off-domain compensation interaction mechanism",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129324",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Degradation-mode-constrained dynamic parameterization with full internal-state inheritance for full-lifecycle Lithium-ion battery aging modeling",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129386",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Analysis of power loss characteristics and dynamic response of a FCEV under high-speed driving charging conditions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129314",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Evaluating available capacity for wind power against cascading failures in transmission networks during high-temperature episodes",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129342",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A universal energy-hub agent framework for boundary-negotiated operation of heterogeneous energy stations in integrated district energy systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129347",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Operating-condition-dependent degradation evolution in cobalt-free hybrid-cathode pouch cells",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129362",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Optimization of urban photovoltaic–green roof layouts with consideration of ecosystem services and their contributions to the water–energy–carbon nexus",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129399",
-   "first_seen": "2026-11-30"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
-   "url": "https://doi.org/10.1038/s41560-026-02167-7",
-   "first_seen": "2026-11-30"
-  },
+ "title_only_final": [
   {
    "source": "TSG",
    "title": "Attack-induced Chaotic Attractors and Limit Cycles in High-voltage Direct-current Power Systems",
-   "url": "https://doi.org/10.1109/tsg.2026.3759352",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1109/tsg.2026.3759352"
   },
   {
    "source": "Applied Energy",
    "title": "Frequency-constrained optimal scheduling method for long-term off-grid green hydrogen-chemical coupling systems based on electromechanical dynamics model transformation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129343",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129343"
   },
   {
    "source": "Applied Energy",
    "title": "Efficient wind speed prediction based on aerodynamically inspired downscaling from meteorological grid to turbine level",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129321",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129321"
   },
   {
    "source": "Applied Energy",
    "title": "Thermocline suppression mechanism and rapid design methodology for the packed-bed heat storage device: Combined theoretical and experimental investigation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129336",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129336"
   },
   {
    "source": "Applied Energy",
    "title": "A high-accuracy integrated framework for clear-sky rooftop radiation assessment using monthly Linke turbidity modeling with an evaluation of cross-site applicability",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129337",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129337"
   },
   {
    "source": "Applied Energy",
    "title": "Coordinated scheduling of a short-route steel industrial park with production flexibility and multi-energy demand response",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129330",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129330"
   },
   {
    "source": "Applied Energy",
    "title": "Unit commitment with source-load-storage coordination for system and nodal frequency security",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129348",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129348"
   },
   {
    "source": "Applied Energy",
    "title": "Decentralized reserve-aware adaptive grid-forming control for dynamic power sharing in photovoltaic microgrids",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129349",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129349"
   },
   {
    "source": "Applied Energy",
    "title": "Electro-thermal feasibility-aware SafeSAC for battery energy storage participation in the imbalance settlement market",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129365",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129365"
   },
   {
    "source": "Applied Energy",
    "title": "Three-dimensional fully coupled multi-physical modeling and dynamic response analysis of proton exchange membrane electrolyzer",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129402",
-   "first_seen": "2026-12-01"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129402"
   },
   {
-   "source": "TSG",
-   "title": "A Tractable Sequential Linear Programming-based Approach to Coordinate TSO and DSO Operations",
-   "url": "https://doi.org/10.1109/tsg.2026.3759749",
-   "first_seen": "2026-12-03"
+   "source": "Applied Energy",
+   "title": "Economic assessment of seasonal hydropower–solar complementarity at the rural-settlement scale in China",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129315"
   },
+  {
+   "source": "Applied Energy",
+   "title": "Hourly clean-electricity matching and carbon-provenance inventory: Joint optimization of flexible production and battery storage",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129334"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Beyond lithium: sodium-ion, zinc-ion, and aluminum-ion batteries for sustainable energy storage and net-zero transition",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129363"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "City-scale assessment of building thermal resilience under extreme heat and power outages",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129382"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Frequency-informed capacity allocation of multi-timescale hybrid energy storage for grid-connected photovoltaic power delivery",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129322"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Energy-space co-evolutionary planning of regional integrated energy systems considering an off-domain compensation interaction mechanism",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129324"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Degradation-mode-constrained dynamic parameterization with full internal-state inheritance for full-lifecycle Lithium-ion battery aging modeling",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129386"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Analysis of power loss characteristics and dynamic response of a FCEV under high-speed driving charging conditions",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129314"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Evaluating available capacity for wind power against cascading failures in transmission networks during high-temperature episodes",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129342"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A universal energy-hub agent framework for boundary-negotiated operation of heterogeneous energy stations in integrated district energy systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129347"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Operating-condition-dependent degradation evolution in cobalt-free hybrid-cathode pouch cells",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129362"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Optimization of urban photovoltaic–green roof layouts with consideration of ecosystem services and their contributions to the water–energy–carbon nexus",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129399"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Ion pinning in kilogram-scale n-type bismuth telluride for efficient and stable thermoelectric power generation",
+   "url": "https://doi.org/10.1038/s41560-026-02167-7"
+  }
+ ],
+ "pending_items": [
   {
    "source": "Applied Energy",
    "title": "Intraday probabilistic forecast of surface solar radiation with satellite-derived data",
@@ -515,36 +460,6 @@
    "first_seen": "2026-12-03"
   },
   {
-   "source": "Nature Communications",
-   "title": "Electron cloud redistribution activates fluorinated diluents for interfacial LiF formation in lithium metal batteries",
-   "url": "https://doi.org/10.1038/s41467-026-79966-9",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Design and discovery of disulfide-stabilized triple β-hairpins for protein recognition",
-   "url": "https://doi.org/10.1038/s41467-026-80129-z",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads",
-   "url": "https://doi.org/10.1038/s41467-026-80011-y",
-   "first_seen": "2026-12-03"
-  },
-  {
-   "source": "TSG",
-   "title": "Reconfiguration of Integrated Electricity and Heating System under Hydraulic Security Constraint: A Generalized Benders Decomposition Approach",
-   "url": "https://doi.org/10.1109/tsg.2026.3759904",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "TSG",
-   "title": "Statistically Feasible Robust Aggregation and Equitable Scheduling of Electric Vehicles with Optimal Uncertainty Set Learning",
-   "url": "https://doi.org/10.1109/tsg.2026.3760101",
-   "first_seen": "2026-12-04"
-  },
-  {
    "source": "Applied Energy",
    "title": "How to enhance distributed photovoltaic accommodation capacity under electricity market volatility—A tripartite evolutionary game analysis",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129415",
@@ -554,12 +469,6 @@
    "source": "Applied Energy",
    "title": "Causality-aware active defense strategy against FDIAs in smart grids",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129328",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "The Fuel Optimizer: A data-driven numerical framework for formulation of aviation turbine fuel",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129345",
    "first_seen": "2026-12-04"
   },
   {
@@ -575,158 +484,356 @@
    "first_seen": "2026-12-04"
   },
   {
+   "source": "TSG",
+   "title": "Hierarchical Economic Operation of Heterogeneous-Battery Hybrid Energy Storage System Based Charging-Swapping Stations with Active Health Management",
+   "url": "https://doi.org/10.1109/tsg.2026.3760406",
+   "first_seen": "2026-12-07"
+  },
+  {
    "source": "Applied Energy",
-   "title": "Artificial intelligence for autonomous industrial energy management: A systematic review, cross-layer framework, and future research roadmap",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129379",
-   "first_seen": "2026-12-04"
+   "title": "Toward sustainable lithium recovery from secondary resources: Progress, key technologies, and emerging trends",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129432",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Energy",
-   "title": "Diagnosing and overcoming performance limits of composite electrodes in all-solid-state batteries through particle-packing theory",
-   "url": "https://doi.org/10.1038/s41560-026-02168-6",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Unlocking long-term flexibility of cascade hydropower for wind and solar integration through bundled flood-control storage allocation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129434",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Precision functional imaging in infants using multi-echo fMRI at 7T",
-   "url": "https://doi.org/10.1038/s41467-026-79367-y",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Recoverability-constrained physics-informed digital twin for mission-aware energy management of an airport electricity-hydrogen microgrid with flight-dependent virtual storage",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129448",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "SUV39H1/2-mediated H3K9me3 restricts ERV-induced immune response in acute myeloid leukemia cells",
-   "url": "https://doi.org/10.1038/s41467-026-80356-4",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Hourly green-attribute compliance and multi-stakeholder coordination in China's green power direct connection",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129414",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Blue-light-excitable NIR-II luminescence in Fe3+-activated sulfide phosphors through tailored d-p orbital hybridization",
-   "url": "https://doi.org/10.1038/s41467-026-79756-3",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Evidence-constrained language-model energy assurance contracts with deterministic multi-agent negotiation for turboshaft-dominant hybrid-electric aircraft",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129400",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Surface energy regulation of perovskite nuclei for efficient and stable BT.2020 red electroluminescence",
-   "url": "https://doi.org/10.1038/s41467-026-80158-8",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Dynamic allocation of sustainable aviation fuel from a life-cycle emissions perspective: A co-optimization framework for route-aircraft operations",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129358",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "COVID-19 Vaccination around ICI initiation and survival in lung, kidney, and melanoma",
-   "url": "https://doi.org/10.1038/s41467-026-79057-9",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Editorial Board",
+   "url": "https://doi.org/10.1016/s0306-2619(26)02108-2",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Systematic profiling of essential fungal transcriptional regulators uncovers Ezt1 as a central pathobiological and morphogenic regulator in Cryptococcus neoformans",
-   "url": "https://doi.org/10.1038/s41467-026-79564-9",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Deciphering and overcoming the CO2 transport bottleneck in low-temperature Li-CO2 batteries for Mars exploration",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129417",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Ambient synthesis of 6.2 nm large-pore 3D covalent organic frameworks",
-   "url": "https://doi.org/10.1038/s41467-026-80245-w",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Adaptive energy interface architecture with station-side energy storage under strong heterogeneity and high stochasticity: Practical engineering realization and systematic validation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129404",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "VAETracer: mutation-guided lineage reconstruction and generational state inference from scRNA-seq",
-   "url": "https://doi.org/10.1038/s41467-026-78962-3",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Low-carbon coordinated operation of residential PV, battery energy storage, and heat-pump water heating using time-varying grid emission factors",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129440",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Persistent morbidity after Mpox: a framework for long Mpox",
-   "url": "https://doi.org/10.1038/s41467-026-80022-9",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Degradation-aware coordinated control of virtual power plants via multi-agent reinforcement learning with dynamic EV aggregation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129433",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Salinity shapes microbial methane potential and methane accumulation in inland lakes",
-   "url": "https://doi.org/10.1038/s41467-026-80350-w",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Resilience assessment of distribution systems under state-dependent incomplete terminal reporting",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129435",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Flag at origin: a modular fault-tolerant preparation for CSS codes",
-   "url": "https://doi.org/10.1038/s41467-026-79483-9",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Climate-based deployment assessment of temperature vacuum swing adsorption cycle for direct air carbon capture in China",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129446",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Iron-depriving hydrogel: dual action in infection control and cell protection",
-   "url": "https://doi.org/10.1038/s41467-026-80119-1",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "The frequency of extreme events determines the value of grid integration: A welfare framework for transmission investment under climate uncertainty",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129391",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Spectral sensing at a glance",
-   "url": "https://doi.org/10.1038/s41467-026-80423-w",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "BGEMS: An end-to-end body grid configuration and control framework for wearable thermal management",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129437",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Genetic analyses of the electrocardiographic QT interval and its components identify additional loci and pathways",
-   "url": "https://doi.org/10.1038/s41467-026-80240-1",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Latest advances in approaches for enhanced geothermal system thermal breakthrough moderation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129488",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Ultraflexible photoelectrical impedance tomography-based imager for 3-axis robotic tactile sensing",
-   "url": "https://doi.org/10.1038/s41467-026-80002-z",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Editorial Board",
+   "url": "https://doi.org/10.1016/s0306-2619(26)02120-3",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "One-shot Pareto-optimal federated unlearning for regulation-aligned medical AI",
-   "url": "https://doi.org/10.1038/s41467-026-78508-7",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Coupled component-level design methodology for PEMFC systems in eVTOL aircraft",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129380",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Rational design of resistance-suppressing phage-antibiotic cocktails via receptor tradeoffs",
-   "url": "https://doi.org/10.1038/s41467-026-80161-z",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Probabilistic power-cost-emission equivalent regions for uncertainty-aware distribution-microgrid coordination",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129320",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Nuclear receptor NR4A1 promotes breast cancer invasion and metastasis by activating TGF-β signalling",
-   "url": "https://doi.org/10.1038/s41467-026-80238-9",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Component-associated thermal-runaway gas evolution in low-temperature-aged NCA/graphite lithium-ion batteries",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129429",
+   "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Hexokinase 2-mediated histone H3K18la promotes PAI-1-dependent thrombosis in acute myeloid leukemia via tumor-endothelial crosstalk",
-   "url": "https://doi.org/10.1038/s41467-026-80180-w",
-   "first_seen": "2026-12-04"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Genome-wide analysis of Cushion willow provides insights into alpine plant divergence in a biodiversity hotspot",
-   "url": "https://doi.org/10.1038/s41467-026-80243-y",
-   "first_seen": "2026-12-04"
+   "source": "Applied Energy",
+   "title": "Design, thermo-electrochemical modeling and energy analysis of an innovative MCFC balance of plant with CO₂ recycling and exhaust-gas ramification for cogeneration services",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129442",
+   "first_seen": "2026-12-07"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Temperature adaptive self-regenerating ionic thermoelectric cycles for time domain thermal energy harvesting",
-   "url": "https://doi.org/10.1038/s41467-026-79732-x",
-   "first_seen": "2026-12-04"
+   "title": "Author Correction: Monitoring and robust induction of nephrogenic intermediate mesoderm from human pluripotent stem cells",
+   "url": "https://doi.org/10.1038/s41467-026-78558-x",
+   "first_seen": "2026-12-07"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
-   "url": "https://doi.org/10.1038/s41467-026-80004-x",
-   "first_seen": "2026-12-04"
+   "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
+   "url": "https://doi.org/10.1038/s41467-026-79618-y",
+   "first_seen": "2026-12-07"
   },
   {
    "source": "Nature Communications",
-   "title": "Author Correction: Targeted and high-throughput gene knockdown in diverse bacteria using synthetic sRNAs",
-   "url": "https://doi.org/10.1038/s41467-026-80293-2",
-   "first_seen": "2026-12-04"
+   "title": "Oxygen passivated grain boundaries enable moisture stable sodium doped PbTe with high thermoelectric performance",
+   "url": "https://doi.org/10.1038/s41467-026-80103-9",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A surfactant cocktail overcomes air–water interface artifacts in single-particle cryoEM",
+   "url": "https://doi.org/10.1038/s41467-026-79772-3",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Tumor-selective mRNA translation of mRNA drugs for targeted tumor therapy",
+   "url": "https://doi.org/10.1038/s41467-026-79859-x",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Nickel-catalyzed enantioselective C(sp3)-C(sp3) cross-coupling of styrenyl aziridines with unactivated olefins",
+   "url": "https://doi.org/10.1038/s41467-026-79897-5",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "In Situ nanoscale visualization of polarization-driven exsolution in solid oxide cells",
+   "url": "https://doi.org/10.1038/s41467-026-80167-7",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Concerted Li–K ternary intercalation in graphite beyond binary limits",
+   "url": "https://doi.org/10.1038/s41467-026-79785-y",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Holocene persistence and variability of bentho-pelagic decoupling in diatom and foraminiferal communities from the Antarctic Peninsula",
+   "url": "https://doi.org/10.1038/s41467-026-80463-2",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Global diversity and biogeography of eukaryotic populations in activated sludge from wastewater treatment plants",
+   "url": "https://doi.org/10.1038/s41467-026-80290-5",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Gear-based 3D-printed micromachines actuated by optical tweezers enabling multi-directional rotations",
+   "url": "https://doi.org/10.1038/s41467-026-79657-5",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Polymorphic topological retrocycloaddition enables controllable solid-state self-healing",
+   "url": "https://doi.org/10.1038/s41467-026-80339-5",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "AI-enabled reasoning bridges the realization gap for computationally designed electrocatalysts",
+   "url": "https://doi.org/10.1038/s41467-026-79906-7",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Sub-seasonal wet-dry transitions mark global wildfire hotspots",
+   "url": "https://doi.org/10.1038/s41467-026-80375-1",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Assembly and conformational dynamics of insect odorant receptors",
+   "url": "https://doi.org/10.1038/s41467-026-80064-z",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Continuous input drives motor cortical dynamics during reaching",
+   "url": "https://doi.org/10.1038/s41467-026-79438-0",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "SMAGP suppresses cancer cell phagocytosis by engaging the macrophage inhibitory receptor PILRα",
+   "url": "https://doi.org/10.1038/s41467-026-79872-0",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Adrenergic signaling orchestrates the recruitment of tumor associated neutrophils to support the progression of clear cell renal cell carcinoma",
+   "url": "https://doi.org/10.1038/s41467-026-75316-x",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "PRMT1 drives α-synuclein aggregate dissolution through a catalysis-independent pathway",
+   "url": "https://doi.org/10.1038/s41467-026-80655-w",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Africa’s water revenue paradox",
+   "url": "https://doi.org/10.1038/s41467-026-79486-6",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Single-chain permuted proteins for oligomerization-based control of protein activity and cellular processes",
+   "url": "https://doi.org/10.1038/s41467-026-79928-1",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Multiple defects in mouse gastruloids lacking all Hox genes",
+   "url": "https://doi.org/10.1038/s41467-026-79951-2",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Continuous control of second-harmonic chirality through lithium niobate nonlocal metasurface",
+   "url": "https://doi.org/10.1038/s41467-026-80096-5",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Visible-light-mediated divergent intramolecular cyclization of indole-bicyclo[1.1.0]butanes",
+   "url": "https://doi.org/10.1038/s41467-026-80610-9",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Divergent Au(I)-catalyzed tandem cyclization for the unified synthesis of akuammiline and sarpagine-macroline alkaloids",
+   "url": "https://doi.org/10.1038/s41467-026-79900-z",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Multilayered specificity of transcription factor binding at cytokine promoters",
+   "url": "https://doi.org/10.1038/s41467-026-79658-4",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Machine learning-driven design of copper alloys for improving strength and conductivity",
+   "url": "https://doi.org/10.1038/s41467-026-80678-3",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Structural basis of translation in transcription-translation coupling",
+   "url": "https://doi.org/10.1038/s41467-026-80040-7",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Enhanced piezo-photocatalytic oxidation through interface-induced ultrafast charge transfer",
+   "url": "https://doi.org/10.1038/s41467-026-80194-4",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A neurobiological signature of childhood maltreatment predicts mental illness in adults",
+   "url": "https://doi.org/10.1038/s41467-026-79845-3",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Low-dose dasatinib induces in vivo kinase inhibition without substantial changes in HIV-1 persistence markers in virologically suppressed individuals (BCN04-Dasa)",
+   "url": "https://doi.org/10.1038/s41467-026-79881-z",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Early warning signals to anticipate critical transitions in high-dimensional systems",
+   "url": "https://doi.org/10.1038/s41467-026-79852-4",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Redox heterogeneity and phosphorus cycling shaped early Mesoproterozoic eukaryote habitats",
+   "url": "https://doi.org/10.1038/s41467-026-79830-w",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Unveiling and suppressing metal migration at oxide-zeolite interface enables stable CO2 hydrogenation to lower olefins",
+   "url": "https://doi.org/10.1038/s41467-026-80427-6",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Microbial evolutionary arms races across glacier-to-river gradients",
+   "url": "https://doi.org/10.1038/s41467-026-79856-0",
+   "first_seen": "2026-12-07"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Phase 2b trial of GI.1/GII.4c norovirus vaccination in infants shows pre-exposure drives GII.4 antibody breadth",
+   "url": "https://doi.org/10.1038/s41467-026-79575-6",
+   "first_seen": "2026-12-07"
   }
  ],
- "pending_abstract": 70,
+ "pending_abstract": 73,
  "runs_utc": [
-  "2026-12-04T05:50:40+00:00"
+  "2026-12-07T16:50:09+00:00"
  ]
 }
