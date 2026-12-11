@@ -1,45 +1,45 @@
 {
- "date": "2026-12-10",
- "generated_utc": "2026-12-10T20:44:14+00:00",
+ "date": "2026-12-11",
+ "generated_utc": "2026-12-11T21:51:43+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-06",
-   "2026-12-10"
+   "2026-12-07",
+   "2026-12-11"
   ],
   "journal_doi_created": [
-   "2026-12-04",
-   "2026-12-10"
+   "2026-12-05",
+   "2026-12-11"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 110,
-   "new": 39,
-   "candidates": 2
+   "in_window": 130,
+   "new": 34,
+   "candidates": 1
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 92,
-   "new": 35,
-   "candidates": 5
+   "in_window": 112,
+   "new": 32,
+   "candidates": 4
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 105,
-   "new": 42,
-   "candidates": 3
+   "in_window": 126,
+   "new": 35,
+   "candidates": 0
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 12,
-   "new": 2,
+   "in_window": 7,
+   "new": 1,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -47,19 +47,19 @@
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 2,
-   "new": 2,
+   "in_window": 5,
+   "new": 3,
    "candidates": 0,
-   "new_with_abstract": 1
+   "new_with_abstract": 2
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 52,
-   "new": 14,
-   "candidates": 0,
-   "new_with_abstract": 0
+   "in_window": 46,
+   "new": 4,
+   "candidates": 1,
+   "new_with_abstract": 1
   },
   {
    "source": "Nature Energy",
@@ -74,17 +74,17 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 262,
+   "in_window": 271,
    "new": 41,
-   "candidates": 1,
-   "new_with_abstract": 17
+   "candidates": 0,
+   "new_with_abstract": 19
   },
   {
    "source": "Nature Rev. EE",
    "journal": "Nature Reviews Electrical Engineering",
    "status": "ok",
    "in_window": 1,
-   "new": 1,
+   "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
   }
@@ -92,58 +92,74 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.15224",
+   "key": "arxiv:2612.16813",
    "source": "arXiv",
-   "id": "2612.15224",
-   "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
-   "abstract": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throughput. Exposed communication stalls computation, while overlapped collectives can contend with computation for streaming multiprocessors (SMs). We present DModel, a distributed training framework that jointly schedules communication and memory transfers across data, expert, and context parallelism. It combines FSDP2 with prefetched SM-free all-gather and low-SM multi-buffered reduce-scatter over a unified memory pool, pipelined and megakernel expert parallelism, dependency-aware asynchronous context parallelism, and contention-aware offloading with selective activation checkpointing. DModel configures parallelism layouts externally and routes custom kernels through a configurable dispatcher, keeping model definitions independent of backend optimizations. On Nex N3-266B, DModel achieves 97.7% weak scaling efficiency and 94.8% strong scaling efficiency from 256 to 1,024 GPUs. It scales models up to 744B parameters to 1M-token sequences on 256 GPUs while retaining 74.9% to 85.6% of their 8K throughput. On 256 to 1,024 GPUs, DModel delivers 2.13 to 2.14 times the throughput of TorchTitan and 2.58 to 2.64 times that of Megatron-LM on Nex N3-266B. In steady-state traces, it sustains 94.2% compute-stream utilization with only 0.79% exposed communication. DModel has powered the pretraining of Nex N3-30B and Nex N3-266B and the post-training of Nex N2.6.",
+   "id": "2612.16813",
+   "title": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud",
+   "abstract": "Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement FuxiElastic, a resource scheduling service for production serverless platforms that integrates adaptive quota management, efficient resource scaling, and proactive SLA guarantees. Specifically, for multi-tenant quota management, FuxiElastic employs a red-black tree based max-min fairness algorithm to allocate resources quickly and fairly, providing adaptive maximum quota recommendations and automatic quota adjustment for users. To enable efficient scaling, FuxiElastic introduces an adaptive scaling mechanism on Elastic Compute Service (ECS), combining image-based fast scaling, minimum lifetime control, and request smoothing to improve responsiveness, enhance resource utilization, and support elastic distributed data processing. FuxiElastic defines quota satisfaction based SLAs and enables SLA-aware overselling to improve cluster utilization, while providing dynamic real-time resource compensation during cluster failures to maintain SLA compliance. Extensive experimental results show that FuxiElastic improves cluster resource utilization and user request fulfillment, reduces costs, provides fast elastic scaling, and meets the expected completion time upon failures.",
    "authors": [
     {
-     "name": "Zhixin Wang",
+     "name": "Yuhao Lin",
      "affiliations": []
     },
     {
-     "name": "Junwei Chen",
+     "name": "Xianyang Zhao",
      "affiliations": []
     },
     {
-     "name": "Lantian Zhang",
+     "name": "Jiawei Shen",
      "affiliations": []
     },
     {
-     "name": "Hanning Wang",
+     "name": "Zhi Li",
      "affiliations": []
     },
     {
-     "name": "Zhaocheng Li",
+     "name": "Mingyan Shao",
      "affiliations": []
     },
     {
-     "name": "Yaling Liang",
+     "name": "Xiduo Tian",
      "affiliations": []
     },
     {
-     "name": "Shun Ye",
+     "name": "Junqing Xiao",
      "affiliations": []
     },
     {
-     "name": "Ruihang Zhang",
+     "name": "Pengyang Hou",
      "affiliations": []
     },
     {
-     "name": "Tianyi Zhou",
+     "name": "Chao Li",
      "affiliations": []
     },
     {
-     "name": "Kang Yu",
+     "name": "Zhiguo Zhang",
      "affiliations": []
     },
     {
-     "name": "Xiaohe Hu",
+     "name": "Junhua Wang",
      "affiliations": []
     },
     {
-     "name": "Siyuan Feng",
+     "name": "Xiaokai Zhou",
+     "affiliations": []
+    },
+    {
+     "name": "James Cheng",
+     "affiliations": []
+    },
+    {
+     "name": "Chuang Hu",
+     "affiliations": []
+    },
+    {
+     "name": "Jiawei Jiang",
+     "affiliations": []
+    },
+    {
+     "name": "Xiao Yan",
      "affiliations": []
     }
    ],
@@ -151,413 +167,246 @@
     "cs.DC"
    ],
    "primary_category": "cs.DC",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15224",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16813",
    "matched_terms": [
-    "gpus"
+    "cloud service"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "(author block not found in HTML)"
+   "affiliation_block": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud Yuhao Lin Xianyang Zhao Jiawei Shen Zhi Li Mingyan Shao Xiduo Tian Junqing Xiao Pengyang Hou Affiliation: Chao Li, Zhiguo Zhang, Junhua Wang, Xiaokai Zhou, James Cheng, Chuang Hu, Jiawei Jiang, Xiao Yan Abstract Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement FuxiElastic, a resource scheduling service for production serverless platforms that integrates adaptive quota management, efficient resource scaling, and proactive SLA guarantees. Specifically, for multi-tenant quota management, FuxiElastic employs a red-black tree based max–min fairness algorithm to allocate resources quickly and fairly, providing adaptive maximum quota recommendations and automatic quota adjustment for users. To enable efficient scaling, FuxiElastic introduces an adaptive scaling mechanism on Elastic Compute Service (ECS), combining image-based fast scaling, minimum lifetime control, and request smoothing to improve responsiveness, enhance resource utilization, and support elastic distributed data processing. FuxiElastic defines quota satisfaction based SLAs and enables SLA-aware overselling to improve cluster utilization, while providing dynamic real-time resource compensation during cluster failures to maintain SLA compliance. Extensive experimental results show that FuxiElastic improves cluster resource utilization and user request fulfillment, reduces costs, provides fast elastic scaling, and meets the expected completion time upon failures."
   },
   {
-   "key": "arxiv:2612.15178",
+   "key": "arxiv:2612.16646",
    "source": "arXiv",
-   "id": "2612.15178",
-   "title": "SHARP: Sparse Hardware for Accurate Recurrent Processing",
-   "abstract": "Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graph- ics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accuracy on temporal tasks but add state to every neu- ron, and, to our knowledge, no FPGA accelerator supports them in recurrent SNNs. We present Sharp, an event-driven FPGA ac- celerator for recurrent SNNs with dendritic neurons. In Sharp, a spike costs one multiply-accumulate per neuron for any number of branches. Its formally verified primitives make it bit-exact with an FP32 reference. On an AMD Alveo U55C, it has up to 19x higher throughput and 45x less energy than a compiled GPU at batch 1, and up to 1.9x and 4.3x at batch 64. Dendrites add 15.1 accuracy points on average, which wider point models do not reach.",
+   "id": "2612.16646",
+   "title": "Incremental Lyapunov Optimization for Queue Dispersion Aware Dynamic Power Allocation in Wireless Networks",
+   "abstract": "The conventional Lyapunov-based drift-plus-penalty (DPP) framework is a standard tool for stabilizing stochastic net- works and optimizing power and resource allocation in wireless networks. It acts on network queue backlogs, but in modern wire- less networks supporting heterogeneous applications, imbalances may persist across user slices, links, or edge servers. We introduce a novel Incremental Drift Plus Penalty (IDPP) framework for optimal power allocation. The method modifies the standard DPP protocol to track both total backlog and queue imbalance. IDPP adds a tunable term that can reweight queue imbalance according to service level, channel quality, traffic class, and other factors, thereby helping the scheduler address both requirements. For a channel-weighted shared-budget network, we prove that the resulting IDPP policy preserves strong queue stability and the usual cost gap while bounding the long-term average variation among normalized queues under an incremental slack condition. We further show that IDPP can be decomposed into equivalent inter-slice and intra-slice variational components for large sliced networks, reducing computational burden. In addition, we extend IDPP to smooth nonlinear separation measures directly related to certain fairness indexes. Simulation results demonstrate the capability of the proposed framework under different scenarios.",
    "authors": [
     {
-     "name": "Riccardo Revalor",
+     "name": "Madan Mohan Rayguru",
      "affiliations": []
     },
     {
-     "name": "Adam H. Ross",
+     "name": "Narges Golmohammadi",
      "affiliations": []
     },
     {
-     "name": "Jalees Rehman",
-     "affiliations": []
-    },
-    {
-     "name": "Debjit Pal",
+     "name": "Sabur Baidya",
      "affiliations": []
     }
    ],
    "categories": [
-    "cs.NE",
-    "cs.AI",
-    "cs.AR",
-    "eess.AS",
+    "cs.NI",
     "eess.SY"
    ],
-   "primary_category": "cs.NE",
+   "primary_category": "cs.NI",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16646",
+   "matched_terms": [
+    "edge servers"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Incremental Lyapunov Optimization for Queue Dispersion Aware Dynamic Power Allocation in Wireless Networks Madan Mohan Rayguru, Narges Golmohammadi, Sabur Baidya Affiliation: LARRI, University of Louisville Louisville, KY, USA Email: {madanmohan.rayguru, narges.golmohammadi, sabur.baidya}@louisville.edu Affiliation: Abstract The conventional Lyapunov-based drift-plus-penalty (DPP) framework is a standard tool for stabilizing stochastic networks and optimizing power and resource allocation in wireless networks. It acts on network queue backlogs, but in modern wireless networks supporting heterogeneous applications, imbalances may persist across user slices, links, or edge servers. We introduce a novel Incremental Drift Plus Penalty (IDPP) framework for optimal power allocation. The method modifies the standard DPP protocol to track both total backlog and queue imbalance. IDPP adds a tunable term that can reweight queue imbalance according to service level, channel quality, traffic class, and other factors, thereby helping the scheduler address both requirements. For a channel-weighted shared-budget network, we prove that the resulting IDPP policy preserves strong queue stability and the usual cost gap while bounding the long-term average variation among normalized queues under an incremental slack condition. We further show that IDPP can be decomposed into equivalent inter-slice and intra-slice variational components for large sliced networks, reducing computational burden. In addition, we extend IDPP to smooth nonlinear separation measures directly related to certain fairness indexes. Simulation results demonstrate the capability of the proposed framework under different scenarios. Index Terms: Stochastic network optimization, Lyapunov drift-plus-penalty, incremental Lyapunov analysis, queue dispersion."
+  },
+  {
+   "key": "arxiv:2612.16000",
+   "source": "arXiv",
+   "id": "2612.16000",
+   "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
+   "abstract": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness.",
+   "authors": [
+    {
+     "name": "Rocky Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Yuetao Jiang",
+     "affiliations": []
+    },
+    {
+     "name": "Bin Liang",
+     "affiliations": []
+    },
+    {
+     "name": "Zijie Zhou",
+     "affiliations": []
+    },
+    {
+     "name": "Hao Yin",
+     "affiliations": []
+    },
+    {
+     "name": "Junping Zhao",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-10",
+   "url": "https://arxiv.org/abs/2612.16000",
+   "matched_terms": [
+    "large language model",
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse Thanks: Corresponding author: zhaojp@siflow.cn Rocky Wang Yuetao Jiang Bin Liang Zijie Zhou Hao Yin Junping Zhao Affiliation: Rank Computing Abstract Restarting a large language model (LLM) serving engine has become a routine part of operating a production service. Engines must restart for model upgrades and for failure recovery, and emerging workflows such as recursive self-improvement make restarts far more frequent, because these workflows repeatedly tune settings that are fixed at engine startup, including KV cache capacity and the attention backend. Each restart repeats most of the initialization work that the previous start already performed, so initialization has become a recurring bottleneck rather than a one-time cost. Existing techniques either accelerate individual initialization steps or reuse resources within a fixed configuration or for a single component. These approaches share one architectural limitation: in today’s engines, resources are bound to the lifetime of the engine process, even when a reconfiguration invalidates only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse . SwiftReboot virtualizes the interfaces through which an engine reaches its resources and externalizes resource ownership, so that resources can outlive individual engine processes and remain available to later engine instances. It manages resources independently according to the configuration attributes each one depends on, which lets it selectively reuse, repair, or rebuild them under reconfiguration. Layered residency preserves data and live execution resources, reuses compilation and tuning results, and keeps memory layout and placement intact where possible. A pre-initialized standby process further reduces host-side overhead during restart. We implement SwiftReboot and integrate it with SGLang. Extensive experiments on modern LLMs show that SwiftReboot achieves up to 7.1–8.3 × \\times restart speedup and returns the first token 6.8–8.3 × \\times sooner under reconfiguration than the best baseline, without compromising serving performance and correctness."
+  },
+  {
+   "key": "arxiv:2612.15798",
+   "source": "arXiv",
+   "id": "2612.15798",
+   "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
+   "abstract": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, examine how these accelerators perform in large, interconnected serving systems. We present QuettaSim, a composable framework for cluster-scale LLM serving simulation that enables system-level evaluation of existing and emerging accelerators. QuettaSim extrapolates from a small set of kernel-level measurements to predict end-to-end latency, throughput, power, and cost for realistic multi-turn workloads. It explores parallelization strategies, hierarchical KV caching, PD/AF/PDAF disaggregation, and speculative decoding. We validate QuettaSim using more than 10,000 profiling runs covering 16 device types from five vendors, measurements from a production-scale 96-GPU cluster, and real human-agent traces spanning six task types and multiple modalities, including language, image, video, and speech generation. We then use published specifications to simulate more than 100 types of commercially available and emerging accelerators. Our simulations identify a performance limit for clusters built from a single hardware type today, which we call the homogeneity wall. Heterogeneous deployments can surpass this limit by assigning different devices to the serving stages they execute most efficiently.",
+   "authors": [
+    {
+     "name": "Haoran Wu",
+     "affiliations": []
+    },
+    {
+     "name": "Can Xiao",
+     "affiliations": []
+    },
+    {
+     "name": "Hanzhang Shen",
+     "affiliations": []
+    },
+    {
+     "name": "Keran Zheng",
+     "affiliations": []
+    },
+    {
+     "name": "Youhe Jiang",
+     "affiliations": []
+    },
+    {
+     "name": "Zeyu Cao",
+     "affiliations": []
+    },
+    {
+     "name": "Kevin Wong",
+     "affiliations": []
+    },
+    {
+     "name": "Cheuk Hang Lau",
+     "affiliations": []
+    },
+    {
+     "name": "Zhiwen Mo",
+     "affiliations": []
+    },
+    {
+     "name": "Yu Gao",
+     "affiliations": []
+    },
+    {
+     "name": "Songqi Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Jiayi Nie",
+     "affiliations": []
+    },
+    {
+     "name": "Jianyi Cheng",
+     "affiliations": []
+    },
+    {
+     "name": "Robert Mullins",
+     "affiliations": []
+    },
+    {
+     "name": "Ilia Shumailov",
+     "affiliations": []
+    },
+    {
+     "name": "Aaron Zhao",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC",
+    "cs.AR"
+   ],
+   "primary_category": "cs.DC",
    "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15178",
+   "url": "https://arxiv.org/abs/2612.15798",
+   "matched_terms": [
+    "ai inference",
+    "gpu",
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters Haoran Wu Can Xiao Hanzhang Shen Keran Zheng Youhe Jiang Zeyu Cao Kevin Wong Cheuk Hang Lau Affiliation: University of Cambridge Affiliation: Imperial College London Affiliation: University of Illinois Urbana-Champaign Zhiwen Mo Yu Gao Songqi Wang Jiayi Nie Jianyi Cheng Robert Mullins Ilia Shumailov Aaron Zhao Affiliation: University of Cambridge Affiliation: Imperial College London Affiliation: University of Edinburgh Affiliation: The University of Hong Kong Affiliation: University of Oxford Affiliation: QuettaFlop AI Abstract Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. 1 1 1 We surveyed architecture and hardware papers and research blogs for academic designs, and vendor blogs, announcements, and chip specifications for industry designs. Few studies, however, examine how these accelerators can provide meaningful returns in large, interconnected serving systems. To this end, we present QuettaSim , a composable framework for cluster-scale LLM serving simulation that enables system-level evaluation of existing and new accelerators. QuettaSim can extrapolate from a small set of kernel-level measurements to predict end-to-end latency, throughput, power, and cost 2 2 2 Hourly cluster cost is the sum of the hourly rates of all deployed accelerators. for realistic multi-turn workloads. Moreover, QuettaSim automatically explores system-level optimizations such as different parallelization strategies, hierarchical KV caching, PD/AF/PDAF disaggregation, and speculative decoding. We validate QuettaSim using real-world measurements in three dimensions: (1) diverse hardware, with 10,000+ profiling runs covering 16 device types from 5 different vendors; (2) large-scale systems, including a production-scale 96-GPU cluster; and (3) real human-agent traces spanning 6 different task types (e.g., coding, personal assistant, etc.) and multiple modalities, including language, image, video, and speech generation. We then scale QuettaSim to simulate more than 100 types of accelerators, including commercially available and emerging hardware, using their official released specifications. Our large-scale simulations yield several surprising insights, most notably the identification of a fundamental performance "
+  },
+  {
+   "key": "arxiv:2612.15731",
+   "source": "arXiv",
+   "id": "2612.15731",
+   "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
+   "abstract": "Long-context techniques in agentic LLM workloads, such as sparse attention, retrieval-augmented generation (RAG), and recurrent models, introduce computational heterogeneity across fine-grained sub-computations, while emerging systems pair dense, compute-centric hardware (e.g., GPUs) with dataflow, SRAM-centric hardware (e.g., FPGAs). This motivates fine-grained disaggregated inference beyond the prefill-decode separation. Prior work demonstrates its potential, but relies on manual deployment that requires a significant amount of device-specific code, making it challenging to integrate into LLM serving frameworks and limiting it to specific heterogeneous systems. We present HeteroLLM, a framework that automates this deployment with (1) a Memory Processing Pipeline (MPP) programming abstraction for development with a Pythonic interface for deployment, (2) a modeling- and profiling-guided explorer that finds the optimal mapping while reducing unnecessary development, and (3) a unified runtime that dynamically schedules across devices. Compared to manual deployment, HeteroLLM requires $3.5\\sim 63\\times$ fewer lines of code while maintaining or improving the performance. It generalizes across three levels of integration, achieving up to $1.66\\times$ speedup and $1.17\\sim2.70\\times$ energy reduction over GPU-centric baselines on a PCIe-connected GPU-FPGA system, up to $2.5\\times$ speedup on Ethernet-connected AWS G6E + F2 instances, and up to $1.14\\times$ speedup on the AWS Trainium heterogeneous ASIC.",
+   "authors": [
+    {
+     "name": "Zifan He",
+     "affiliations": []
+    },
+    {
+     "name": "Rui Ma",
+     "affiliations": []
+    },
+    {
+     "name": "Yang Wang",
+     "affiliations": []
+    },
+    {
+     "name": "David Sun",
+     "affiliations": []
+    },
+    {
+     "name": "Jason Cong",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-09",
+   "url": "https://arxiv.org/abs/2612.15731",
    "matched_terms": [
     "gpu",
-    "gpus"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Sharp : Sparse Hardware for Accurate Recurrent Processing DOI: XXXXXXX.XXXXXXX Conference: Make sure to enter the correct conference title from your rights confirmation email; June 03–05, 2018; Woodstock, NY ISBN: 978-1-4503-XXXX-X/2018/06 CCS: Do Not Use This Code Generate the Correct Terms for Your Paper CCS: Do Not Use This Code Generate the Correct Terms for Your Paper CCS: Do Not Use This Code Generate the Correct Terms for Your Paper CCS: Do Not Use This Code Generate the Correct Terms for Your Paper Riccardo Revalor, Adam H. Ross, Jalees Rehman, Debjit Pal email: {rreva, aross50, jalees, dpal2}@uic.edu Affiliation: University of Illinois Chicago , Chicago , Illinois , USA Received 5 June 2009 Abstract. Spiking neural networks (SNNs) promise energy-efficient inference, since silent neurons trigger no synaptic computation. On Graphics Processing Units (GPUs), however, every neuron in an SNN is updated at every step. Most SNNs use point neurons, which sum all inputs into one membrane potential. Dendritic neurons split their inputs among branches with their own time constants. They improve accuracy on temporal tasks but add state to every neuron, and, to our knowledge, no FPGA accelerator supports them in recurrent SNNs. We present Sharp , an event-driven FPGA accelerator for recurrent SNNs with dendritic neurons. In Sharp , a spike costs one multiply-accumulate per neuron for any number of branches. Its formally verified primitives make it bit-exact with an FP32 reference. On an AMD Alveo U55C, it has up to 19 × \\times higher throughput and 45 × \\times less energy than a compiled GPU at batch 1, and up to 1.9 × \\times and 4.3 × \\times at batch 64. Dendrites add 15.1 accuracy points on average, which wider point models do not reach. Keywords: FPGA Accelerators, Spiking Neural Networks, Event-Driven Acceleration, Brain-Inspired Models"
-  },
-  {
-   "key": "arxiv:2612.15144",
-   "source": "arXiv",
-   "id": "2612.15144",
-   "title": "Stochastic selection and memory-aware decomposition for optimization-based workflow placement in serverless computing",
-   "abstract": "Serverless edge computing has become a powerful cloud framework for executing large workflows, since it removes the need for users to manage the underlying servers and edge devices. One fundamental challenge is the deployment of these workflows on a large number of different servers and edge devices. Previous work has addressed this issue by modeling workflows and devices such that this optimal placement problem is decomposed into regional structures of the serverless architecture, allowing for a scalable solution strategy. Another challenge toward real-world applicability of these approaches is the static workflow selection strategy during the online scheduling, leading to blocking of function executions due to resource constraints. To overcome this challenge, we propose in this work a randomized routing policy that is incorporated in the placement problem and allows for flexible real time scheduling of the deployment of individual workflows on the serverless architecture. To further reduce waiting time during runtime, blocking mechanisms stemming from the decomposition are handled through additional memory aware constraints and normalizations. A 20 percent reduction in waiting time and a vanishing gap with respect to the centralized solution are shown in a simulated scheduling case study. Further improvements result from the combination with state-aware selection rules.",
-   "authors": [
-    {
-     "name": "Moritz Heinlein",
-     "affiliations": []
-    },
-    {
-     "name": "Joshua Adamek",
-     "affiliations": []
-    },
-    {
-     "name": "Natalie Carl",
-     "affiliations": []
-    },
-    {
-     "name": "Trever Schirmer",
-     "affiliations": []
-    },
-    {
-     "name": "David Bermbach",
-     "affiliations": []
-    },
-    {
-     "name": "Sergio Lucia",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15144",
-   "matched_terms": [
-    "edge computing"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Stochastic selection and memory-aware decomposition for optimization-based workflow placement in serverless computing Moritz Heinlein Affiliation: Process Automation Systems TU Dortmund University Dortmund, Germany https://orcid.org/0000-0002-2476-5919 Joshua Adamek Affiliation: Process Automation Systems TU Dortmund University Dortmund, Germany https://orcid.org/0009-0004-5948-6903 Natalie Carl Affiliation: Scalable Software Systems Technische Universität Berlin Berlin, Germany https://orcid.org/0009-0000-5991-9255 Trever Schirmer Affiliation: Scalable Software Systems Technische Universität Berlin Berlin, Germany https://orcid.org/0000-0001-9277-3032 David Bermbach Affiliation: Scalable Software Systems Technische Universität Berlin Berlin, Germany https://orcid.org/0000-0002-7524-3256 Sergio Lucia Affiliation: Process Automation Systems TU Dortmund University Dortmund, Germany https://orcid.org/0000-0002-3347-5593 Abstract Serverless edge computing has become a powerful cloud framework for executing large workflows, since it removes the need for users to manage the underlying servers and edge devices. One fundamental challenge is the deployment of these workflows on a large number of different servers and edge devices. Previous work has addressed this issue by modeling workflows and devices such that this optimal placement problem is decomposed into regional structures of the serverless architecture, allowing for a scalable solution strategy. Another challenge toward real-world applicability of these approaches is the static workflow selection strategy during the online scheduling, leading to blocking of function executions due to resource constraints. To overcome this challenge, we propose in this work a randomized routing policy that is incorporated in the placement problem and allows for flexible real time scheduling of the deployment of individual workflows on the serverless architecture. To further reduce waiting time during runtime, blocking mechanisms stemming from the decomposition are handled through additional memory aware constraints and normalizations. A 20 percent reduction in waiting time and a vanishing gap with respect to the centralized solution are shown in a simulated scheduling case study. Further improvements result from the combination with state-aware selection rules. Index Terms: serverless computing, function-as-a-service, workflow placement, mixed-integer nonlinear programming ©2026 IEEE. Personal use of this material is permit"
-  },
-  {
-   "key": "arxiv:2612.14826",
-   "source": "arXiv",
-   "id": "2612.14826",
-   "title": "A Morton-Freudenthal-Kuhn space-filling curve for hybrid adaptive mesh refinement",
-   "abstract": "Space-filling curves (SFCs) are a powerful tool for scalable adaptive mesh refinement, but existing SFC implementations are often specialized to individual element types. In this paper, we introduce a new SFC for a general class of elements that combines the Morton SFC for hexahedral elements with the Freudenthal-Kuhn triangulation for simplices. By considering subsets of the inequalities $x_i \\leq x_j$, we construct SFCs for all common element shapes in up to three dimensions. The resulting construction can be implemented efficiently in a templated framework using bit operations and a small set of pre-generated lookup tables, allowing a common implementation for different element types. We demonstrate this approach through an implementation in the open-source library t8code and benchmark it on the CARO supercomputer. The new SFC shows performance increases of up to 40%, with a smaller memory footprint per element and a quarter of the lines of code compared to existing implementations.",
-   "authors": [
-    {
-     "name": "Lukas Dreyer",
-     "affiliations": []
-    },
-    {
-     "name": "Johannes Albrecht Holke",
-     "affiliations": []
-    },
-    {
-     "name": "Sven Beuchler",
-     "affiliations": []
-    },
-    {
-     "name": "Chiara Hergl",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "math.NA",
-    "cs.DC",
-    "cs.MS"
-   ],
-   "primary_category": "math.NA",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14826",
-   "matched_terms": [
-    "supercomputer"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "A Morton-Freudenthal-Kuhn Space-Filling Curve for Hybrid Adaptive Mesh Refinement Thanks: Lukas Dreyer † † thanks: Institute of Applied Mathematics (IfAM) and Cluster of Excellence PhoenixD (Photonics, Optics, and Engineering - Innovation Across Disciplines), Leibniz University Hannover, Welfengarten 1, 30167 Hannover, Germany (). Email: dreyer@ifam.uni-hannover.de Johannes Albrecht Holke † † thanks: Institute of Software Technology, DLR, Linder Höhe, 51147 Cologne, Germany Sven Beuchler 2 2 footnotemark: 2 Chiara Hergl 2 2 footnotemark: 2 Abstract Space-filling curves (SFCs) are a powerful tool for scalable adaptive mesh refinement, but existing SFC implementations are often specialized to individual element types. In this paper, we introduce a new SFC for a general class of elements that combines the Morton SFC for hexahedral elements with the Freudenthal–Kuhn triangulation for simplices. By considering subsets of the inequalities x i ≤ x j x_{i}\\leq x_{j} , we construct SFCs for all common element shapes in up to three dimensions. The resulting construction can be implemented efficiently in a templated framework using bit operations and a small set of pre-generated lookup tables, allowing a common implementation for different element types. We demonstrate this approach through an implementation in the open-source library t8code and benchmark it on the CARO supercomputer. The new SFC shows performance increases of up to 40 % 40\\% , with a smaller memory footprint per element and a quarter of the lines of code compared to existing implementations. keywords adaptive mesh refinement, parallel computing and algorithms, finite element method, space-filling curve, graph theory Funding. The authors Dreyer, Beuchler, and Hergl have been supported by the Deutsche Forschungsgemeinschaft (DFG) under Germany’s Excellence Strategy within the Cluster of Excellence PhoenixD (EXC 2122, Project ID 390833453). The authors Dreyer and Albrecht Holke acknowledge funding by the DFG under grant no. 467255783 (“Hybride AMR-Simulationen”). † † runningheads: Morton-Freudenthal-Kuhn Curves for Hybrid AMR / L. Dreyer, J. Albrecht Holke, S. Beuchler, and C. Hergl MSC 65N50, 65M50, 65Y05, 68W10, 65N30, 05C20"
-  },
-  {
-   "key": "arxiv:2612.14635",
-   "source": "arXiv",
-   "id": "2612.14635",
-   "title": "WattDelta: Power-Aware Speedup Prediction for GPU Kernels and Schedules",
-   "abstract": "Operator-level engineering for large-scale machine learning (ML)--custom kernels, epilogue fusions, and fine-grained scheduling--still relies almost entirely on isolated microbenchmarks that treat kernel timings as independent and additive. On modern datacenter GPUs operating against a binding board power limit, however, on-board firmware periodically adjusts core frequency from recent board power, coupling neighboring operators through a single shared power budget. This power wall overturns three core assumptions of isolated benchmarking: a slower locked-clock kernel can run faster end-to-end, a faster kernel can deliver zero system speedup when a layer locks onto the controller's sampling period, and execution order alone changes both runtime and board energy for identical work. We present WattDelta, a power-aware modeling framework that replaces scalar isolated timings with locked-clock runtime and board-power curves. From these curves, WattDelta explains and predicts how candidate kernels, fusions, and schedules interact through the shared power budget before running the target composition. Across two datacenter GPU generations, WattDelta ranks real Transformer kernel designs with 92.2-99.3% direction accuracy, predicts unseen short-window compositions within 0.5% median error, exposes a controller phase-locking plateau missed by static baselines, and predicts 1,392 held-out schedules within 0.4% median error.",
-   "authors": [
-    {
-     "name": "Dongliang Huang",
-     "affiliations": []
-    },
-    {
-     "name": "Junwei Feng",
-     "affiliations": []
-    },
-    {
-     "name": "Jiahao Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Chenyu Liang",
-     "affiliations": []
-    },
-    {
-     "name": "Baowen Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Xiaoling Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "Chengru Song",
-     "affiliations": []
-    },
-    {
-     "name": "Yiqiao Liao",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14635",
-   "matched_terms": [
-    "datacenter"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Dongliang Huang * , Junwei Feng, Jiahao Zhang, Chenyu Liang, Baowen Chen, Xiaoling Zhou, Chengru Song † , Yiqiao Liao † Affiliation: KlingAI Research Abstract Operator-level engineering for large-scale machine learning (ML)—custom kernels, epilogue fusions, and fine-grained scheduling—still relies almost entirely on isolated microbenchmarks that treat kernel timings as independent and additive. On modern datacenter GPUs operating against a binding board power limit, however, on-board firmware periodically adjusts core frequency from recent board power, coupling neighboring operators through a single shared power budget. This power wall overturns three core assumptions of isolated benchmarking: a slower locked-clock kernel can run faster end-to-end , a faster kernel can deliver zero system speedup when a layer locks onto the controller’s sampling period, and execution order alone changes both runtime and board energy for identical work. We present WattDelta, a power-aware modeling framework that replaces scalar isolated timings with locked-clock runtime and board-power curves. From these curves, WattDelta explains and predicts how candidate kernels, fusions, and schedules interact through the shared power budget before running the target composition. Across two datacenter GPU generations, WattDelta ranks real Transformer kernel designs with 92.2–99.3% direction accuracy, predicts unseen short-window compositions within 0.5% median error, exposes a controller phase-locking plateau missed by static baselines, and predicts 1,392 held-out schedules within 0.4% median error."
-  },
-  {
-   "key": "arxiv:2612.14490",
-   "source": "arXiv",
-   "id": "2612.14490",
-   "title": "Explainable Cross-Modal Foundation Model for ISAC Channel Estimation",
-   "abstract": "In integrated sensing and communication systems, the information of targets that also act as scatterers can be utilized to improve the channel estimation accuracy. However, it is difficult to efficiently utilize the information due to the heterogeneity between communication and radar signals and the dependence on prior knowledge of overlapping information and target position information. In this article, a cross-modal channel estimation foundation model (CM-CEFM) is proposed to fuse the heterogeneous communication and radar signals. Via elaborating the preprocessing, embedding, and postprocessing modules, the large language model (LLM) module can be effectively incorporated into the backbone of CM-CEFM. Thus CM-CEFM can directly use the raw radar echo signal as the sensing modality input instead of relying on the prior information. The Shapley value is used to analyze the modality contributions of communication and radar sensing inputs, which helps disclose the enhancement mechanism of sensing-aided channel estimation. Then a gradient-based layer attribution method is developed to determine which layers of the LLM module are suitable to fine-tune, which provides the theoretical guidance for the sustainable design of CM-CEFM. With a tractable analytical approach, the Cramer-Rao lower bound of the sensing-aided channel estimation is derived to demonstrate whether the radar sensing information impacts the theoretical bound and to act as a reference bound to evaluate the performance of CM-CEFM. Simulation results visualize and validate the explainability of CM-CEFM, after which the effectiveness of CM-CEFM is verified in terms of the performance superiority, effects of the key modules and training strategy, and robustness to mismatched scenarios.",
-   "authors": [
-    {
-     "name": "Peihao Dong",
-     "affiliations": []
-    },
-    {
-     "name": "Renbin Li",
-     "affiliations": []
-    },
-    {
-     "name": "Shen Gao",
-     "affiliations": []
-    },
-    {
-     "name": "Qihui Wu",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14490",
-   "matched_terms": [
-    "large language model",
+    "gpus",
     "llm"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Explainable Cross-Modal Foundation Model for ISAC Channel Estimation Peihao Dong Renbin Li Shen Gao Qihui Wu † † thanks: Peihao Dong, Renbin Li, and Qihui Wu are with the College of Electronic and Information Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing 211106, China (e-mail: phdong@nuaa.edu.cn; renbinli@nuaa.edu.cn; wuqihui2014@sina.com). Shen Gao is with the School of Communications and Information Engineering, Nanjing University of Posts and Telecommunications, Nanjing 210003, China, and also with the National Mobile Communications Research Laboratory, Southeast University, Nanjing 211111, China (e-mail: gaoshen@njupt.edu.cn). Abstract In integrated sensing and communication systems, the information of targets that also act as scatterers can be utilized to improve the channel estimation accuracy. However, it is difficult to efficiently utilize the information due to the heterogeneity between communication and radar signals and the dependence on prior knowledge of overlapping information and target position information. In this article, a cross-modal channel estimation foundation model (CM-CEFM) is proposed to fuse the heterogeneous communication and radar signals. Via elaborating the preprocessing, embedding, and postprocessing modules, the large language model (LLM) module can be effectively incorporated into the backbone of CM-CEFM. Thus CM-CEFM can directly use the raw radar echo signal as the sensing modality input instead of relying on the prior information. The Shapley value is used to analyze the modality contributions of communication and radar sensing inputs, which helps disclose the enhancement mechanism of sensing-aided channel estimation. Then a gradient-based layer attribution method is developed to determine which layers of the LLM module are suitable to fine-tune, which provides the theoretical guidance for the sustainable design of CM-CEFM. With a tractable analytical approach, the Cramer-Rao lower bound of the sensing-aided channel estimation is derived to demonstrate whether the radar sensing information impacts the theoretical bound and to act as a reference bound to evaluate the performance of CM-CEFM. Simulation results visualize and validate the explainability of CM-CEFM, after which the effectiveness of CM-CEFM is verified in terms of the performance superiority, effects of the key modules and training strategy, and robustness to mismatched scenarios. Index Terms: ISAC, sensing-aided channel estimation,"
+   "affiliation_block": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference Zifan He 1 , Rui Ma 2 , Yang Wang 2 , David Sun 1 , and Jason Cong 1 Affiliation: 1 University of California, Los Angeles 2 Microsoft Research Email: {zifanhe1202, dsun024}@g.ucla.edu, cong@cs.ucla.edu, {mrui, Yang.Wang92}@microsoft.com Abstract Long-context reasoning in agentic LLM workloads has driven the memory processing techniques such as sparse attention and retrieval-augmented generation (RAG). These advances introduce computational heterogeneity across fine-grained sub-computations. Concurrently, emerging hardware trends promote disaggregation between dense, compute-centric hardware (e.g., GPUs) and dataflow, SRAM-centric hardware (e.g., FPGAs), motivating fine-grained disaggregated inference beyond the prefill-decode separation. Prior work demonstrates the potential of this paradigm, but relies on manual deployment for specific models and devices, which requires thousands of lines of device-specific code, is hard to integrate into LLM serving frameworks, and does not extend to emerging hardware. We present HeteroLLM, a framework that reduces the engineering effort of fine-grained disaggregation and generalizes it across heterogeneous systems while maintaining or improving performance. HeteroLLM introduces (1) a Memory Processing Pipeline (MPP) programming interface to define disaggregation, with three Python APIs for integration into existing frameworks such as vLLM, (2) a modeling- and profiling-guided explorer that reduces unnecessary development while ensuring optimal mapping on real systems, and (3) a unified runtime that dynamically schedules across devices. We evaluate HeteroLLM on platforms with three levels of integration: a PCIe-connected AMD MI210 + U55C FPGA system, ethernet connected AWS EC2 G6E + F2 system, and the AWS Trainium heterogeneous ASIC. Compared to prior manual deployment with limited platform support, HeteroLLM reduces deployment effort with ∼ 63 × 3.5\\!\\sim\\!63\\times fewer lines of code while still maintaining or improving the speed by 3% on average. Over GPU-centric baselines, it achieves up to 1.66 × 1.66\\times speedup and ∼ 2.70 × 1.17\\!\\sim\\!2.70\\times energy reduction on GPU-FPGA system, up to 2.5 × 2.5\\times speedup on G6E+F2, and up to 1.14 × 1.14\\times speedup on the AWS Trainium."
   },
   {
-   "key": "arxiv:2612.14347",
-   "source": "arXiv",
-   "id": "2612.14347",
-   "title": "Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies",
-   "abstract": "Power system dynamic surrogate models that have an accurate dynamic safety prediction under given system topology may fail to generalize to a new topology. We propose a composition framework by using Newton iteration to overcome this gap by considering causality-aware DeepONet and composing via topology. This model is trained with local information to learn the dynamic response of grid-forming IBR and data center load, which does not rely on topology, with the input and output predicted through model and network algebraic equations. Our method is compared with Graph Convolutional Network and Graph Attention Network on IEEE 9-bus and 39-bus systems. Our method shows a higher voltage, current, and rotor angular speed deviation prediction accuracy, as well as a superior generalization capability in unseen topologies.",
-   "authors": [
-    {
-     "name": "Zongqi Hu",
-     "affiliations": []
-    },
-    {
-     "name": "Ahmed Mesfer Alkhudaydi",
-     "affiliations": []
-    },
-    {
-     "name": "Bai Cui",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY",
-    "cs.LG"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14347",
-   "matched_terms": [
-    "data center"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Network Composition of Local Neural Operators for Predicting Power System Dynamics Across Topologies Zongqi Hu Ahmed Mesfer Alkhudaydi Bai Cui † † thanks: Z. Hu, A. M. Alkhudaydi and B. Cui are with the Department of Electrical and Computer Engineering, Iowa State University, Ames, IA, 50011 USA. Email: {zqhu, ahmed92, baicui}@iastate.edu Abstract Power system dynamic surrogate models that have an accurate dynamic safety prediction under given system topology may fail to generalize to a new topology. We propose a composition framework by using Newton iteration to overcome this gap by considering causality-aware DeepONet and composing via topology. This model is trained with local information to learn the dynamic response of grid-forming IBR and data center load, which does not rely on topology, with the input and output predicted through model and network algebraic equations. Our method is compared with Graph Convolutional Network and Graph Attention Network on IEEE 9 9 -bus and 39 39 -bus systems. Our method shows a higher voltage, current, and rotor angular speed deviation prediction accuracy, as well as a superior generalization capability in unseen topologies. Index Terms: Causality-aware DeepONet, differential-algebraic equations, full-horizon trajectories characterization, operators composition."
-  },
-  {
-   "key": "arxiv:2612.14270",
-   "source": "arXiv",
-   "id": "2612.14270",
-   "title": "RMAngle: Physics-Informed Learning for Angular Radio Map Construction and Beam Management",
-   "abstract": "Beam alignment in massive multiple-input multiple-output (MIMO) systems requires transmit and receive beams to follow the same propagation component. Exhaustive training searches the product of the codebook sizes, motivating joint direction prediction before probing. We propose RMAngle to select high-power beam pairs from building geometry and endpoint positions through a joint direction-of-departure (DoD) and direction-of-arrival (DoA) angular radio map (RM). Geometry-derived paths provide paired directional cues, but incomplete candidate sets cannot define the full prediction domain. RMAngle therefore uses these candidates to condition angular components whose paired centers move freely over the periodic domain. Their directions determine which geometric features are relevant, and those features refine the component angles and weights through shared recurrent updates. A periodic nonnegative mixture preserves each component's angular association during RM reconstruction, while dominant-region supervision prioritizes high-power directions and retains weaker responses. The resulting RM supports direct pair selection and ranked shortlists for optional probing. Ray-traced evaluations demonstrate accurate direction selection and transfer to unseen maps. Real-world measurements demonstrate substantial beam-alignment gains over a state-of-the-art generative AI method adapted to the same task, with mean received signal strength and signal-to-noise ratio improvements of 11.49 dB and 11.54 dB, respectively.",
-   "authors": [
-    {
-     "name": "Jiazhen Tan",
-     "affiliations": []
-    },
-    {
-     "name": "Xiucheng Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Xiaoyu Li",
-     "affiliations": []
-    },
-    {
-     "name": "Kailong Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Chen Gong",
-     "affiliations": []
-    },
-    {
-     "name": "Yue Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Nan Cheng",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.14270",
-   "matched_terms": [
-    "generative ai"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "RMAngle: Physics-Informed Learning for Angular Radio Map Construction and Beam Management Jiazhen Tan 1 , Xiucheng Wang 2 , Xiaoyu Li 2 , Kailong Wang 2 , Chen Gong 2 , Yue Zhang 2 , Nan Cheng ⋆ \\star 2 Affiliation: Affiliation: 1 School of Electronic Engineering, Xidian University, Xi’an 710071, China 2 School of Telecommunications Engineering, Xidian University, Xi’an 710071, China Email: dr.nan.cheng@ieee.org Abstract Beam alignment in massive multiple-input multiple-output (MIMO) systems requires transmit and receive beams to follow the same propagation component. Exhaustive training searches the product of the codebook sizes, motivating joint direction prediction before probing. We propose RMAngle to select high-power beam pairs from building geometry and endpoint positions through a joint direction-of-departure (DoD) and direction-of-arrival (DoA) angular radio map (RM). Geometry-derived paths provide paired directional cues, but incomplete candidate sets cannot define the full prediction domain. RMAngle therefore uses these candidates to condition angular components whose paired centers move freely over the periodic domain. Their directions determine which geometric features are relevant, and those features refine the component angles and weights through shared recurrent updates. A periodic nonnegative mixture preserves each component’s angular association during RM reconstruction, while dominant-region supervision prioritizes high-power directions and retains weaker responses. The resulting RM supports direct pair selection and ranked shortlists for optional probing. Ray-traced evaluations demonstrate accurate direction selection and transfer to unseen maps. Real-world measurements demonstrate substantial beam-alignment gains over a state-of-the-art generative AI method adapted to the same task, with mean received signal strength and signal-to-noise ratio improvements of 11.49 dB and 11.54 dB, respectively. Index Terms: Angular radio map, beam management, direction of arrival, direction of departure, environment-aware communication, physics-informed learning."
-  },
-  {
-   "key": "arxiv:2612.13901",
-   "source": "arXiv",
-   "id": "2612.13901",
-   "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
-   "abstract": "Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS (Efficient LLM Inference via Adaptive Speculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines.",
-   "authors": [
-    {
-     "name": "Songyuan Li",
-     "affiliations": []
-    },
-    {
-     "name": "Ahmed M. Abdelmoniem",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.AI",
-    "cs.DC",
-    "cs.NI",
-    "cs.PF"
-   ],
-   "primary_category": "cs.AI",
-   "date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.13901",
-   "matched_terms": [
-    "edge computing",
-    "llm",
-    "llms"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum Songyuan Li 2 1 , Ahmed M. Abdelmoniem 3 † † thanks: * Corresponding author. Work done primarily while the author was with Queen Mary University of London, UK. Affiliation: 2 Department of Software Engineering and Cybersecurity, Aston University , Birmingham, U.K. Affiliation: 3 School of Electronic Engineering and Computer Science, Queen Mary University of London , U.K. Affiliation: s.li71@aston.ac.uk, ahmed.sayed@qmul.ac.uk Abstract Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, impairing end-to-end speculative decoding throughput; (2) it is non-trivial to sustain high-performance speculative decoding in dynamic edge-cloud environments. Therefore, we propose ELIAS ( E fficient L LM I nference via A daptive S peculative Decoding) in collaborative edge-cloud. ELIAS learns the user-query pattern and the speculative decoding behavior on heterogeneous edge devices, based on which edge draft LLM deployment decisions are made by solving a per-edge optimization problem. Furthermore, ELIAS includes a distributed, workload-aware mechanism to tune the edge speculative decoding length at runtime with theoretically-provable close-to-optimal performance guarantees. Experimental results demonstrate that ELIAS improves speculative edge-cloud decoding throughput, reaching 1.48x speedup in different situations over key baselines. Index Terms: Large Language Models, Speculative Decoding, Edge-Cloud Collaboration, Adaptive Optimization."
-  },
-  {
-   "key": "arxiv:2612.13230",
-   "source": "arXiv",
-   "id": "2612.13230",
-   "title": "Evidence-State-Guided LLM Agent for Planetary Gear Fault Diagnosis",
-   "abstract": "Planetary-gear fault diagnosis requires multiple signal-processing tools and physical interpretation to relate complex vibration features to gear kinematics and fault mechanisms. Such investigations typically depend on experts to select analyses and integrate their results into diagnostic judgments. This study develops an evidence-state-guided large language model (LLM) agent to coordinate this process. Following deterministic initialization, the LLM selects further examinations, interprets numerical results, and revises diagnostic hypotheses using accumulated evidence. The framework combines diagnostic context construction, controlled tool execution, and evidence-grounded hypothesis assessment. An evolving evidence state retains physical references, analytical observations, and their links to candidate hypotheses, guiding subsequent decisions and making diagnostic conclusions traceable. A recorded session demonstrates the workflow from initial signal examination to report generation. A process assessment of four LLM configurations across five diagnostic cases shows how the agents extend analyses, inspect frequency components, and adapt actions to tool feedback. Targeted inspections recover weak components omitted from broader summaries, whereas planning and adaptation to tool feedback prove more consistent than the interpretation of method boundaries and the use of counterevidence. These results demonstrate the feasibility of LLM-organized signal analysis and evidence synthesis for planetary-gear fault diagnosis, while highlighting the need for greater consistency between numerical evidence and diagnostic interpretation. Code and representative investigation reports are available at https://github.com/AnziiLuo/PlanetGearDiag-Agent.",
-   "authors": [
-    {
-     "name": "Shunan Luo",
-     "affiliations": []
-    },
-    {
-     "name": "Wanqiang Liu",
-     "affiliations": []
-    },
-    {
-     "name": "Yinbo Wang",
-     "affiliations": []
-    },
-    {
-     "name": "He Dai",
-     "affiliations": []
-    },
-    {
-     "name": "Xinhua Long",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.AI",
-    "eess.SP"
-   ],
-   "primary_category": "cs.AI",
-   "date": "2026-12-08",
-   "url": "https://arxiv.org/abs/2612.13230",
-   "matched_terms": [
-    "large language model",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "doi:10.1038/s41467-026-79665-5",
+   "key": "doi:10.1016/j.apenergy.2026.129487",
    "source": "journal",
-   "journal": "Nature Communications",
-   "journal_short": "Nature Communications",
-   "doi": "10.1038/s41467-026-79665-5",
-   "title": "Workload composition smooths aggregate power demand but leaves short-horizon ramping elevated in AI data centers",
-   "abstract": "",
-   "abstract_source": "",
+   "journal": "Applied Energy",
+   "journal_short": "Applied Energy",
+   "doi": "10.1016/j.apenergy.2026.129487",
+   "title": "The computational dividend: Matching global AI waste heat with domestic heating demand through geographic decoupling",
+   "abstract": "The rapid proliferation of AI-capable personal computers and workstations, expected to ship over 100 million units annually by 2027, creates a timely opportunity to rethink domestic heating. These devices convert nearly all their electricity into heat, which is currently wasted. Meanwhile, home heating accounts for 32% of global building energy use and remains dominated by fossil fuels. This paper bridges these two challenges through the Edge AI Domestic Heating Framework (EADHF), which treats every home AI device as a dual-purpose appliance delivering computation and heating at no additional energy cost. The framework evaluates 20 commercially available or announced edge AI devices (15–1800 W) across 67 cities on six continents using five purpose-built indices. On average across the 67 cities (subarctic to tropical), two desktop-sized workstations (2 × 1100 W) meet 87% of a home’s annual heating need. Two complementary routing strategies exploit geographic decoupling to close the remaining gap. Cross-timezone routing directs daytime AI requests from warmer regions to devices in colder cities where it is night and heating demand peaks; for example, a Sydney afternoon prompt heats a Helsinki pre-dawn home. Cross-hemisphere routing exploits seasonal complementarity: during Southern Hemisphere summer, workloads shift to Northern Hemisphere dwellings deep in winter, and vice versa six months later. Together, these strategies raise thermal coverage to 97%. Six cities already achieve economic break-even, and seven show net carbon savings compared with heat pumps. Scaled to 25 million homes by the mid-2030s, edge AI heating could recover 123 TWh of heat per year and avoid 27 Mt of CO 2 , rivalling the Netherlands’ entire residential heating output from nothing more than a standard plug socket.",
+   "abstract_source": "openalex",
    "authors": [
     {
-     "name": "Subir Majumder",
-     "affiliations": []
-    },
-    {
-     "name": "Minlan Yu",
-     "affiliations": []
-    },
-    {
-     "name": "Le Xie",
-     "affiliations": []
+     "name": "Hu Du",
+     "affiliations": [
+      "Liverpool John Moores University"
+     ]
     }
    ],
    "type": "journal-article",
    "date": "2026-12-10",
-   "url": "https://doi.org/10.1038/s41467-026-79665-5",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129487",
    "matched_terms": [
-    "data centers"
+    "edge ai"
    ],
-   "screened_on": "title only",
-   "affiliation_source": "not available yet"
+   "screened_on": "title+abstract",
+   "affiliation_source": "openalex"
   }
  ],
  "title_only_final": [],
@@ -695,12 +544,6 @@
    "first_seen": "2026-12-07"
   },
   {
-   "source": "Nature Communications",
-   "title": "Voltage-regulated interfacial proton transfer orchestrates tandem nitrate reduction",
-   "url": "https://doi.org/10.1038/s41467-026-79618-y",
-   "first_seen": "2026-12-07"
-  },
-  {
    "source": "TSG",
    "title": "Resilient Cooperative Control of Cyber-physical AC Microgrids Against Cyber Attacks Based on Hybrid Automata and Tube Model Predictive Control",
    "url": "https://doi.org/10.1109/tsg.2026.3761348",
@@ -821,33 +664,9 @@
    "first_seen": "2026-12-09"
   },
   {
-   "source": "TSG",
-   "title": "Look-Ahead Power Allocation Strategy for BESS Based on AGC Feature Forecasting and Data-Driven Degradation Modeling",
-   "url": "https://doi.org/10.1109/tsg.2026.3761741",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "TSG",
-   "title": "FDI Attack Resilient Distributed Control for Grid-forming Inverters in Islanded AC Microgrids",
-   "url": "https://doi.org/10.1109/tsg.2026.3762044",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "TPWRS",
-   "title": "Bound Tightening Method for Integer Variables of Legacy Control Devices for Multi-Period Optimal Power Flow in Radial Distribution Grids",
-   "url": "https://doi.org/10.1109/tpwrs.2026.3761603",
-   "first_seen": "2026-12-10"
-  },
-  {
    "source": "Applied Energy",
    "title": "Spatial evolution and mitigation of lithium plating in rigidly constrained lithium-ion pouch cells with anode overhangs",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129419",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Process-level multi-criteria assessment of Pt-promoted two-stage CO2–O2 FCC regeneration: net process duty, nitrogen emissions, and carbon balance",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129535",
    "first_seen": "2026-12-10"
   },
   {
@@ -870,12 +689,6 @@
   },
   {
    "source": "Applied Energy",
-   "title": "Cooperative contextual MARL for adaptive context selection and uncertainty calibration in station-level EV load forecasting",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129512",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Editorial Board",
    "url": "https://doi.org/10.1016/s0306-2619(26)02153-7",
    "first_seen": "2026-12-10"
@@ -884,12 +697,6 @@
    "source": "Applied Energy",
    "title": "Multi-scale optimization design of non-uniform solar selective absorbing coatings for next-generation concentrating solar power tower receiver",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129490",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Allocated capacity market design and evaluation for flexibility and peak demand management in LV-networks with electrified heat and transport",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129519",
    "first_seen": "2026-12-10"
   },
   {
@@ -906,110 +713,8 @@
   },
   {
    "source": "Applied Energy",
-   "title": "A linear parameter-varying framework for joint parameter and open-circuit voltage identification of lithium-ion batteries in electric vehicles",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129424",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Operating strategy determines storage sizing in green hydrogen plants",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129439",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "The computational dividend: Matching global AI waste heat with domestic heating demand through geographic decoupling",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129487",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Micropillar-confined liquid crystals for real-time mapping of microscale airflow",
-   "url": "https://doi.org/10.1038/s41467-026-79827-5",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "hnRNP H1-Mediated Recruitment of Influenza Virus mRNAs to the Nuclear Export Pathway",
-   "url": "https://doi.org/10.1038/s41467-026-80060-3",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Accelerated investigation of complex reaction cascades via programmable aerosol chemistry coupled to online mass spectrometry",
-   "url": "https://doi.org/10.1038/s41467-026-80262-9",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Scalable hetero-atom substitution strategy enables two-Li cooperative diffusion for high-rate lithium metal batteries",
-   "url": "https://doi.org/10.1038/s41467-026-80312-2",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Engineering charge extraction through two-dimensional overlayers in BiVO4 photoanodes",
-   "url": "https://doi.org/10.1038/s41467-026-80053-2",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Camrelizumab plus triplet chemotherapy as conversion strategy in patients with unresectable locally advanced or limited metastatic gastric or gastroesophageal junction adenocarcinoma: the phase II FDZL-GC001 trial",
-   "url": "https://doi.org/10.1038/s41467-026-80671-w",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Surface nitridation of TiFe-based alloys for improved hydrogen storage under low-purity conditions",
-   "url": "https://doi.org/10.1038/s41467-026-79913-8",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Migratory connectivity and ecological distinctiveness shape local adaptation to nonbreeding environments in migratory birds",
-   "url": "https://doi.org/10.1038/s41467-026-80617-2",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Intrabody-guided synapse proteomics defines pyramidal neuron input architecture and remodeling in disease",
-   "url": "https://doi.org/10.1038/s41467-026-79927-2",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Electron-pool triggering high-dose active Ir-O-Co bridging motifs for low-iridium acidic water electrolysis",
-   "url": "https://doi.org/10.1038/s41467-026-80360-8",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Deep learning enables high-fidelity 3D valency reconstruction of nanomaterials from sparse STEM-EELS tomography data",
-   "url": "https://doi.org/10.1038/s41467-026-79539-w",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "A reconfigurable DNA memory architecture for hierarchical data management via programmable phase transitions",
-   "url": "https://doi.org/10.1038/s41467-026-80089-4",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Stochastic co-assembly of two major pilins expands the structural diversity of archaeal type IV pili",
-   "url": "https://doi.org/10.1038/s41467-026-80225-0",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "A native atomic-photonic interface in silicon nitride circuits",
-   "url": "https://doi.org/10.1038/s41467-026-80153-z",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Dynamic interlayer stretching and angstrom-scale confinement in a 2D Co-MOF for enhanced Fenton-like catalysis",
-   "url": "https://doi.org/10.1038/s41467-026-80107-5",
    "first_seen": "2026-12-10"
   },
   {
@@ -1019,56 +724,176 @@
    "first_seen": "2026-12-10"
   },
   {
-   "source": "Nature Communications",
-   "title": "Triftosylhydrazones derived from α-Ketoesters as alternatives to α-diazo esters for enantioselective [2+1] cycloaddition",
-   "url": "https://doi.org/10.1038/s41467-026-79945-0",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "NMRPeak: a cross-modal learning system for molecular structure elucidation",
-   "url": "https://doi.org/10.1038/s41467-026-79806-w",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Oligoquinane Hydrocarbons Display Dual Fluorescence & Phosphorescence Anti-Kasha Emissions",
-   "url": "https://doi.org/10.1038/s41467-026-79858-y",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Spatial clustering of deep earthquakes controlled by water transport mechanism",
-   "url": "https://doi.org/10.1038/s41467-026-80266-5",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Unsupervised ensemble learning for efficient integration of pre-trained polygenic risk scores",
-   "url": "https://doi.org/10.1038/s41467-026-79681-5",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Listening to disorder: acoustic physical unclonable functions for audio-enabled secure authentication",
-   "url": "https://doi.org/10.1038/s41467-026-80173-9",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "MYC-induced hypertranscription drives pathological vascular remodeling in sporadic arteriovenous malformations",
-   "url": "https://doi.org/10.1038/s41467-026-80773-5",
-   "first_seen": "2026-12-10"
-  },
-  {
    "source": "Nature Rev. EE",
    "title": "Batteries from system engineering to system science",
    "url": "https://doi.org/10.1038/s44287-026-00358-8",
    "first_seen": "2026-12-10"
+  },
+  {
+   "source": "TSG",
+   "title": "Dynamic Microgrid Formation for Resilient Active Distribution Networks: A Bi-Level Reinforcement Learning Approach",
+   "url": "https://doi.org/10.1109/tsg.2026.3762504",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Carbon-Constrained Loadability Margin: Modeling and Analytical Sensitivity Analysis",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3762385",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Editorial Board",
+   "url": "https://doi.org/10.1016/s0306-2619(26)02135-5",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A novel optimal dynamic charging strategy for lithium-ion batteries based on artificial intelligence and digital twin",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129509",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Distributed acoustic sensing for next-generation enhanced geothermal systems: from passive monitoring to operational decision support",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129538",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization",
+   "url": "https://doi.org/10.1038/s41467-026-79762-5",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "ER fusogens maintain membrane reservoir to ensure brain function",
+   "url": "https://doi.org/10.1038/s41467-026-80142-2",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "HTLV-1c infection and pulmonary disease is defined by chronic T-cell activation and high expression of TIM-3",
+   "url": "https://doi.org/10.1038/s41467-026-80373-3",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Catalytic degradation of circulating targets with FcRn-mediated cycling LYTACs",
+   "url": "https://doi.org/10.1038/s41467-026-80287-0",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A flexible coordination network that separates the methanol-toluene azeotrope by cooperative pore-opening and sieving",
+   "url": "https://doi.org/10.1038/s41467-026-80018-5",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation",
+   "url": "https://doi.org/10.1038/s41467-026-80286-1",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response",
+   "url": "https://doi.org/10.1038/s41467-026-79684-2",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Divergent co-option of Bcl11 paralogs controls progression through cell fate conversions",
+   "url": "https://doi.org/10.1038/s41467-026-79976-7",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Enabling high-turnover methanol-to-syngas reforming",
+   "url": "https://doi.org/10.1038/s41467-026-80269-2",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress",
+   "url": "https://doi.org/10.1038/s41467-026-80446-3",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Scalable intensification of CO2-to-methanol conversion in polymeric membrane reactors",
+   "url": "https://doi.org/10.1038/s41467-026-80449-0",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation",
+   "url": "https://doi.org/10.1038/s41467-026-79974-9",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Human iPSC models reveal APOE4-induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis",
+   "url": "https://doi.org/10.1038/s41467-026-80651-0",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Volcanic pulses control the rise and fall of early complex life",
+   "url": "https://doi.org/10.1038/s41467-026-80021-w",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
+   "url": "https://doi.org/10.1038/s41467-026-80032-7",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "High-order tensor neural network for iteration-free structure relaxation",
+   "url": "https://doi.org/10.1038/s41467-026-79929-0",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "De novo peptide sequencing rescoring and false discovery rate estimation with Winnow",
+   "url": "https://doi.org/10.1038/s41467-026-80056-z",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Enhancing posterior parietal cortex activity improves exploratory learning in aged mice",
+   "url": "https://doi.org/10.1038/s41467-026-80028-3",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Capacitive hysteresis in (Bi0.5Na0.5)TiO3-based relaxor ferroelectric ceramics",
+   "url": "https://doi.org/10.1038/s41467-026-80149-9",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Weight gain and muscle strength trends in Chinese children and young adults through 2035",
+   "url": "https://doi.org/10.1038/s41467-026-80435-6",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "The non-inflammatory SASP component PLOD3 drives vascular ageing via collagen stabilization",
+   "url": "https://doi.org/10.1038/s41467-026-80063-0",
+   "first_seen": "2026-12-11"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Bio-inspired molecular design enables high-stability perovskite quantum dots",
+   "url": "https://doi.org/10.1038/s41467-026-80208-1",
+   "first_seen": "2026-12-11"
   }
  ],
- "pending_abstract": 84,
+ "pending_abstract": 80,
  "runs_utc": [
-  "2026-12-10T20:44:14+00:00"
+  "2026-12-11T21:51:43+00:00"
  ]
 }
