@@ -1,45 +1,36 @@
 {
- "date": "2026-12-11",
- "generated_utc": "2026-12-11T21:51:43+00:00",
+ "date": "2026-12-14",
+ "generated_utc": "2026-12-14T22:14:54+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-07",
-   "2026-12-11"
+   "2026-12-10",
+   "2026-12-14"
   ],
   "journal_doi_created": [
-   "2026-12-05",
-   "2026-12-11"
+   "2026-12-08",
+   "2026-12-14"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
-   "status": "ok",
-   "in_window": 130,
-   "new": 34,
-   "candidates": 1
+   "status": "error: <HTTPError 406: 'Not Acceptable'>"
   },
   {
    "source": "arXiv cs.DC",
-   "status": "ok",
-   "in_window": 112,
-   "new": 32,
-   "candidates": 4
+   "status": "error: <HTTPError 406: 'Not Acceptable'>"
   },
   {
    "source": "arXiv eess.SP",
-   "status": "ok",
-   "in_window": 126,
-   "new": 35,
-   "candidates": 0
+   "status": "error: <HTTPError 406: 'Not Acceptable'>"
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 7,
-   "new": 1,
+   "in_window": 5,
+   "new": 2,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -48,25 +39,25 @@
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
    "in_window": 5,
-   "new": 3,
+   "new": 0,
    "candidates": 0,
-   "new_with_abstract": 2
+   "new_with_abstract": 0
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 46,
-   "new": 4,
+   "in_window": 60,
+   "new": 33,
    "candidates": 1,
-   "new_with_abstract": 1
+   "new_with_abstract": 4
   },
   {
    "source": "Nature Energy",
    "journal": "Nature Energy",
    "status": "ok",
-   "in_window": 1,
-   "new": 0,
+   "in_window": 3,
+   "new": 2,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -74,10 +65,10 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 271,
-   "new": 41,
+   "in_window": 272,
+   "new": 116,
    "candidates": 0,
-   "new_with_abstract": 19
+   "new_with_abstract": 83
   },
   {
    "source": "Nature Rev. EE",
@@ -89,327 +80,126 @@
    "new_with_abstract": 0
   }
  ],
- "errors": [],
+ "errors": [
+  "arXiv: <HTTPError 406: 'Not Acceptable'>"
+ ],
  "candidates": [
   {
-   "key": "arxiv:2612.16813",
-   "source": "arXiv",
-   "id": "2612.16813",
-   "title": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud",
-   "abstract": "Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement FuxiElastic, a resource scheduling service for production serverless platforms that integrates adaptive quota management, efficient resource scaling, and proactive SLA guarantees. Specifically, for multi-tenant quota management, FuxiElastic employs a red-black tree based max-min fairness algorithm to allocate resources quickly and fairly, providing adaptive maximum quota recommendations and automatic quota adjustment for users. To enable efficient scaling, FuxiElastic introduces an adaptive scaling mechanism on Elastic Compute Service (ECS), combining image-based fast scaling, minimum lifetime control, and request smoothing to improve responsiveness, enhance resource utilization, and support elastic distributed data processing. FuxiElastic defines quota satisfaction based SLAs and enables SLA-aware overselling to improve cluster utilization, while providing dynamic real-time resource compensation during cluster failures to maintain SLA compliance. Extensive experimental results show that FuxiElastic improves cluster resource utilization and user request fulfillment, reduces costs, provides fast elastic scaling, and meets the expected completion time upon failures.",
-   "authors": [
-    {
-     "name": "Yuhao Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Xianyang Zhao",
-     "affiliations": []
-    },
-    {
-     "name": "Jiawei Shen",
-     "affiliations": []
-    },
-    {
-     "name": "Zhi Li",
-     "affiliations": []
-    },
-    {
-     "name": "Mingyan Shao",
-     "affiliations": []
-    },
-    {
-     "name": "Xiduo Tian",
-     "affiliations": []
-    },
-    {
-     "name": "Junqing Xiao",
-     "affiliations": []
-    },
-    {
-     "name": "Pengyang Hou",
-     "affiliations": []
-    },
-    {
-     "name": "Chao Li",
-     "affiliations": []
-    },
-    {
-     "name": "Zhiguo Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Junhua Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Xiaokai Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "James Cheng",
-     "affiliations": []
-    },
-    {
-     "name": "Chuang Hu",
-     "affiliations": []
-    },
-    {
-     "name": "Jiawei Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Xiao Yan",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16813",
-   "matched_terms": [
-    "cloud service"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "FuxiElastic: Elastic Resource Management for Large-Scale Multi-Tenant Serverless Computing in Alibaba Cloud Yuhao Lin Xianyang Zhao Jiawei Shen Zhi Li Mingyan Shao Xiduo Tian Junqing Xiao Pengyang Hou Affiliation: Chao Li, Zhiguo Zhang, Junhua Wang, Xiaokai Zhou, James Cheng, Chuang Hu, Jiawei Jiang, Xiao Yan Abstract Serverless computing has become a major cloud service due to its good usability and high flexibility. However, our long-term operational experience with Alibaba Cloud MaxCompute shows that managing resources for serverless clusters is challenging due to dynamic user workloads, high scaling overheads, and unexpected failures that violate SLAs. To tackle these challenges, we design and implement FuxiElastic, a resource scheduling service for production serverless platforms that integrates adaptive quota management, efficient resource scaling, and proactive SLA guarantees. Specifically, for multi-tenant quota management, FuxiElastic employs a red-black tree based max–min fairness algorithm to allocate resources quickly and fairly, providing adaptive maximum quota recommendations and automatic quota adjustment for users. To enable efficient scaling, FuxiElastic introduces an adaptive scaling mechanism on Elastic Compute Service (ECS), combining image-based fast scaling, minimum lifetime control, and request smoothing to improve responsiveness, enhance resource utilization, and support elastic distributed data processing. FuxiElastic defines quota satisfaction based SLAs and enables SLA-aware overselling to improve cluster utilization, while providing dynamic real-time resource compensation during cluster failures to maintain SLA compliance. Extensive experimental results show that FuxiElastic improves cluster resource utilization and user request fulfillment, reduces costs, provides fast elastic scaling, and meets the expected completion time upon failures."
-  },
-  {
-   "key": "arxiv:2612.16646",
-   "source": "arXiv",
-   "id": "2612.16646",
-   "title": "Incremental Lyapunov Optimization for Queue Dispersion Aware Dynamic Power Allocation in Wireless Networks",
-   "abstract": "The conventional Lyapunov-based drift-plus-penalty (DPP) framework is a standard tool for stabilizing stochastic net- works and optimizing power and resource allocation in wireless networks. It acts on network queue backlogs, but in modern wire- less networks supporting heterogeneous applications, imbalances may persist across user slices, links, or edge servers. We introduce a novel Incremental Drift Plus Penalty (IDPP) framework for optimal power allocation. The method modifies the standard DPP protocol to track both total backlog and queue imbalance. IDPP adds a tunable term that can reweight queue imbalance according to service level, channel quality, traffic class, and other factors, thereby helping the scheduler address both requirements. For a channel-weighted shared-budget network, we prove that the resulting IDPP policy preserves strong queue stability and the usual cost gap while bounding the long-term average variation among normalized queues under an incremental slack condition. We further show that IDPP can be decomposed into equivalent inter-slice and intra-slice variational components for large sliced networks, reducing computational burden. In addition, we extend IDPP to smooth nonlinear separation measures directly related to certain fairness indexes. Simulation results demonstrate the capability of the proposed framework under different scenarios.",
-   "authors": [
-    {
-     "name": "Madan Mohan Rayguru",
-     "affiliations": []
-    },
-    {
-     "name": "Narges Golmohammadi",
-     "affiliations": []
-    },
-    {
-     "name": "Sabur Baidya",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.NI",
-    "eess.SY"
-   ],
-   "primary_category": "cs.NI",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16646",
-   "matched_terms": [
-    "edge servers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Incremental Lyapunov Optimization for Queue Dispersion Aware Dynamic Power Allocation in Wireless Networks Madan Mohan Rayguru, Narges Golmohammadi, Sabur Baidya Affiliation: LARRI, University of Louisville Louisville, KY, USA Email: {madanmohan.rayguru, narges.golmohammadi, sabur.baidya}@louisville.edu Affiliation: Abstract The conventional Lyapunov-based drift-plus-penalty (DPP) framework is a standard tool for stabilizing stochastic networks and optimizing power and resource allocation in wireless networks. It acts on network queue backlogs, but in modern wireless networks supporting heterogeneous applications, imbalances may persist across user slices, links, or edge servers. We introduce a novel Incremental Drift Plus Penalty (IDPP) framework for optimal power allocation. The method modifies the standard DPP protocol to track both total backlog and queue imbalance. IDPP adds a tunable term that can reweight queue imbalance according to service level, channel quality, traffic class, and other factors, thereby helping the scheduler address both requirements. For a channel-weighted shared-budget network, we prove that the resulting IDPP policy preserves strong queue stability and the usual cost gap while bounding the long-term average variation among normalized queues under an incremental slack condition. We further show that IDPP can be decomposed into equivalent inter-slice and intra-slice variational components for large sliced networks, reducing computational burden. In addition, we extend IDPP to smooth nonlinear separation measures directly related to certain fairness indexes. Simulation results demonstrate the capability of the proposed framework under different scenarios. Index Terms: Stochastic network optimization, Lyapunov drift-plus-penalty, incremental Lyapunov analysis, queue dispersion."
-  },
-  {
-   "key": "arxiv:2612.16000",
-   "source": "arXiv",
-   "id": "2612.16000",
-   "title": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse",
-   "abstract": "Emerging workflows such as recursive self-improvement are driving increasingly frequent restarts of large language model (LLM) serving engines, making initialization a recurring performance bottleneck. Existing techniques accelerate initialization or offer reuse confined to specific configurations or resources. At the root of these limitations is an architectural mismatch: resources are tied to the lifetime of the engine, even though reconfiguration affect only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse. By virtualizing resource interfaces, SwiftReboot externalizes resource ownership, allowing resources to outlive individual engine processes. SwiftReboot manages resources independently according to their attribute-level dependencies, selectively reusing, repairing, and rebuilding them under reconfiguration. Through layered residency, SwiftReboot preserves data and live execution resources and reuses compilation and tuning results. A pre-initialized standby process further reduces host-side overhead during restart. Integrated with SGLang, SwiftReboot achieves up to 7.1-8.3$\\times$ restart speedup, and 6.8-8.3$\\times$ sooner first token response under reconfiguration compared with the best baseline, without compromising serving performance and correctness.",
-   "authors": [
-    {
-     "name": "Rocky Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Yuetao Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Bin Liang",
-     "affiliations": []
-    },
-    {
-     "name": "Zijie Zhou",
-     "affiliations": []
-    },
-    {
-     "name": "Hao Yin",
-     "affiliations": []
-    },
-    {
-     "name": "Junping Zhao",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-10",
-   "url": "https://arxiv.org/abs/2612.16000",
-   "matched_terms": [
-    "large language model",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse Thanks: Corresponding author: zhaojp@siflow.cn Rocky Wang Yuetao Jiang Bin Liang Zijie Zhou Hao Yin Junping Zhao Affiliation: Rank Computing Abstract Restarting a large language model (LLM) serving engine has become a routine part of operating a production service. Engines must restart for model upgrades and for failure recovery, and emerging workflows such as recursive self-improvement make restarts far more frequent, because these workflows repeatedly tune settings that are fixed at engine startup, including KV cache capacity and the attention backend. Each restart repeats most of the initialization work that the previous start already performed, so initialization has become a recurring bottleneck rather than a one-time cost. Existing techniques either accelerate individual initialization steps or reuse resources within a fixed configuration or for a single component. These approaches share one architectural limitation: in today’s engines, resources are bound to the lifetime of the engine process, even when a reconfiguration invalidates only a subset of them. We present SwiftReboot, a system for fast and flexible LLM serving engine restarts through fine-grained resource reuse . SwiftReboot virtualizes the interfaces through which an engine reaches its resources and externalizes resource ownership, so that resources can outlive individual engine processes and remain available to later engine instances. It manages resources independently according to the configuration attributes each one depends on, which lets it selectively reuse, repair, or rebuild them under reconfiguration. Layered residency preserves data and live execution resources, reuses compilation and tuning results, and keeps memory layout and placement intact where possible. A pre-initialized standby process further reduces host-side overhead during restart. We implement SwiftReboot and integrate it with SGLang. Extensive experiments on modern LLMs show that SwiftReboot achieves up to 7.1–8.3 × \\times restart speedup and returns the first token 6.8–8.3 × \\times sooner under reconfiguration than the best baseline, without compromising serving performance and correctness."
-  },
-  {
-   "key": "arxiv:2612.15798",
-   "source": "arXiv",
-   "id": "2612.15798",
-   "title": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters",
-   "abstract": "Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. Few studies, however, examine how these accelerators perform in large, interconnected serving systems. We present QuettaSim, a composable framework for cluster-scale LLM serving simulation that enables system-level evaluation of existing and emerging accelerators. QuettaSim extrapolates from a small set of kernel-level measurements to predict end-to-end latency, throughput, power, and cost for realistic multi-turn workloads. It explores parallelization strategies, hierarchical KV caching, PD/AF/PDAF disaggregation, and speculative decoding. We validate QuettaSim using more than 10,000 profiling runs covering 16 device types from five vendors, measurements from a production-scale 96-GPU cluster, and real human-agent traces spanning six task types and multiple modalities, including language, image, video, and speech generation. We then use published specifications to simulate more than 100 types of commercially available and emerging accelerators. Our simulations identify a performance limit for clusters built from a single hardware type today, which we call the homogeneity wall. Heterogeneous deployments can surpass this limit by assigning different devices to the serving stages they execute most efficiently.",
-   "authors": [
-    {
-     "name": "Haoran Wu",
-     "affiliations": []
-    },
-    {
-     "name": "Can Xiao",
-     "affiliations": []
-    },
-    {
-     "name": "Hanzhang Shen",
-     "affiliations": []
-    },
-    {
-     "name": "Keran Zheng",
-     "affiliations": []
-    },
-    {
-     "name": "Youhe Jiang",
-     "affiliations": []
-    },
-    {
-     "name": "Zeyu Cao",
-     "affiliations": []
-    },
-    {
-     "name": "Kevin Wong",
-     "affiliations": []
-    },
-    {
-     "name": "Cheuk Hang Lau",
-     "affiliations": []
-    },
-    {
-     "name": "Zhiwen Mo",
-     "affiliations": []
-    },
-    {
-     "name": "Yu Gao",
-     "affiliations": []
-    },
-    {
-     "name": "Songqi Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Jiayi Nie",
-     "affiliations": []
-    },
-    {
-     "name": "Jianyi Cheng",
-     "affiliations": []
-    },
-    {
-     "name": "Robert Mullins",
-     "affiliations": []
-    },
-    {
-     "name": "Ilia Shumailov",
-     "affiliations": []
-    },
-    {
-     "name": "Aaron Zhao",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.AR"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15798",
-   "matched_terms": [
-    "ai inference",
-    "gpu",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters Haoran Wu Can Xiao Hanzhang Shen Keran Zheng Youhe Jiang Zeyu Cao Kevin Wong Cheuk Hang Lau Affiliation: University of Cambridge Affiliation: Imperial College London Affiliation: University of Illinois Urbana-Champaign Zhiwen Mo Yu Gao Songqi Wang Jiayi Nie Jianyi Cheng Robert Mullins Ilia Shumailov Aaron Zhao Affiliation: University of Cambridge Affiliation: Imperial College London Affiliation: University of Edinburgh Affiliation: The University of Hong Kong Affiliation: University of Oxford Affiliation: QuettaFlop AI Abstract Over the past three years, academic researchers have proposed more than 150 accelerator designs for AI inference, and 48 hardware vendors and startups have announced approximately 500 accelerators. 1 1 1 We surveyed architecture and hardware papers and research blogs for academic designs, and vendor blogs, announcements, and chip specifications for industry designs. Few studies, however, examine how these accelerators can provide meaningful returns in large, interconnected serving systems. To this end, we present QuettaSim , a composable framework for cluster-scale LLM serving simulation that enables system-level evaluation of existing and new accelerators. QuettaSim can extrapolate from a small set of kernel-level measurements to predict end-to-end latency, throughput, power, and cost 2 2 2 Hourly cluster cost is the sum of the hourly rates of all deployed accelerators. for realistic multi-turn workloads. Moreover, QuettaSim automatically explores system-level optimizations such as different parallelization strategies, hierarchical KV caching, PD/AF/PDAF disaggregation, and speculative decoding. We validate QuettaSim using real-world measurements in three dimensions: (1) diverse hardware, with 10,000+ profiling runs covering 16 device types from 5 different vendors; (2) large-scale systems, including a production-scale 96-GPU cluster; and (3) real human-agent traces spanning 6 different task types (e.g., coding, personal assistant, etc.) and multiple modalities, including language, image, video, and speech generation. We then scale QuettaSim to simulate more than 100 types of accelerators, including commercially available and emerging hardware, using their official released specifications. Our large-scale simulations yield several surprising insights, most notably the identification of a fundamental performance "
-  },
-  {
-   "key": "arxiv:2612.15731",
-   "source": "arXiv",
-   "id": "2612.15731",
-   "title": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference",
-   "abstract": "Long-context techniques in agentic LLM workloads, such as sparse attention, retrieval-augmented generation (RAG), and recurrent models, introduce computational heterogeneity across fine-grained sub-computations, while emerging systems pair dense, compute-centric hardware (e.g., GPUs) with dataflow, SRAM-centric hardware (e.g., FPGAs). This motivates fine-grained disaggregated inference beyond the prefill-decode separation. Prior work demonstrates its potential, but relies on manual deployment that requires a significant amount of device-specific code, making it challenging to integrate into LLM serving frameworks and limiting it to specific heterogeneous systems. We present HeteroLLM, a framework that automates this deployment with (1) a Memory Processing Pipeline (MPP) programming abstraction for development with a Pythonic interface for deployment, (2) a modeling- and profiling-guided explorer that finds the optimal mapping while reducing unnecessary development, and (3) a unified runtime that dynamically schedules across devices. Compared to manual deployment, HeteroLLM requires $3.5\\sim 63\\times$ fewer lines of code while maintaining or improving the performance. It generalizes across three levels of integration, achieving up to $1.66\\times$ speedup and $1.17\\sim2.70\\times$ energy reduction over GPU-centric baselines on a PCIe-connected GPU-FPGA system, up to $2.5\\times$ speedup on Ethernet-connected AWS G6E + F2 instances, and up to $1.14\\times$ speedup on the AWS Trainium heterogeneous ASIC.",
-   "authors": [
-    {
-     "name": "Zifan He",
-     "affiliations": []
-    },
-    {
-     "name": "Rui Ma",
-     "affiliations": []
-    },
-    {
-     "name": "Yang Wang",
-     "affiliations": []
-    },
-    {
-     "name": "David Sun",
-     "affiliations": []
-    },
-    {
-     "name": "Jason Cong",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-09",
-   "url": "https://arxiv.org/abs/2612.15731",
-   "matched_terms": [
-    "gpu",
-    "gpus",
-    "llm"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference Zifan He 1 , Rui Ma 2 , Yang Wang 2 , David Sun 1 , and Jason Cong 1 Affiliation: 1 University of California, Los Angeles 2 Microsoft Research Email: {zifanhe1202, dsun024}@g.ucla.edu, cong@cs.ucla.edu, {mrui, Yang.Wang92}@microsoft.com Abstract Long-context reasoning in agentic LLM workloads has driven the memory processing techniques such as sparse attention and retrieval-augmented generation (RAG). These advances introduce computational heterogeneity across fine-grained sub-computations. Concurrently, emerging hardware trends promote disaggregation between dense, compute-centric hardware (e.g., GPUs) and dataflow, SRAM-centric hardware (e.g., FPGAs), motivating fine-grained disaggregated inference beyond the prefill-decode separation. Prior work demonstrates the potential of this paradigm, but relies on manual deployment for specific models and devices, which requires thousands of lines of device-specific code, is hard to integrate into LLM serving frameworks, and does not extend to emerging hardware. We present HeteroLLM, a framework that reduces the engineering effort of fine-grained disaggregation and generalizes it across heterogeneous systems while maintaining or improving performance. HeteroLLM introduces (1) a Memory Processing Pipeline (MPP) programming interface to define disaggregation, with three Python APIs for integration into existing frameworks such as vLLM, (2) a modeling- and profiling-guided explorer that reduces unnecessary development while ensuring optimal mapping on real systems, and (3) a unified runtime that dynamically schedules across devices. We evaluate HeteroLLM on platforms with three levels of integration: a PCIe-connected AMD MI210 + U55C FPGA system, ethernet connected AWS EC2 G6E + F2 system, and the AWS Trainium heterogeneous ASIC. Compared to prior manual deployment with limited platform support, HeteroLLM reduces deployment effort with ∼ 63 × 3.5\\!\\sim\\!63\\times fewer lines of code while still maintaining or improving the speed by 3% on average. Over GPU-centric baselines, it achieves up to 1.66 × 1.66\\times speedup and ∼ 2.70 × 1.17\\!\\sim\\!2.70\\times energy reduction on GPU-FPGA system, up to 2.5 × 2.5\\times speedup on G6E+F2, and up to 1.14 × 1.14\\times speedup on the AWS Trainium."
-  },
-  {
-   "key": "doi:10.1016/j.apenergy.2026.129487",
+   "key": "doi:10.1016/j.apenergy.2026.129486",
    "source": "journal",
    "journal": "Applied Energy",
    "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129487",
-   "title": "The computational dividend: Matching global AI waste heat with domestic heating demand through geographic decoupling",
-   "abstract": "The rapid proliferation of AI-capable personal computers and workstations, expected to ship over 100 million units annually by 2027, creates a timely opportunity to rethink domestic heating. These devices convert nearly all their electricity into heat, which is currently wasted. Meanwhile, home heating accounts for 32% of global building energy use and remains dominated by fossil fuels. This paper bridges these two challenges through the Edge AI Domestic Heating Framework (EADHF), which treats every home AI device as a dual-purpose appliance delivering computation and heating at no additional energy cost. The framework evaluates 20 commercially available or announced edge AI devices (15–1800 W) across 67 cities on six continents using five purpose-built indices. On average across the 67 cities (subarctic to tropical), two desktop-sized workstations (2 × 1100 W) meet 87% of a home’s annual heating need. Two complementary routing strategies exploit geographic decoupling to close the remaining gap. Cross-timezone routing directs daytime AI requests from warmer regions to devices in colder cities where it is night and heating demand peaks; for example, a Sydney afternoon prompt heats a Helsinki pre-dawn home. Cross-hemisphere routing exploits seasonal complementarity: during Southern Hemisphere summer, workloads shift to Northern Hemisphere dwellings deep in winter, and vice versa six months later. Together, these strategies raise thermal coverage to 97%. Six cities already achieve economic break-even, and seven show net carbon savings compared with heat pumps. Scaled to 25 million homes by the mid-2030s, edge AI heating could recover 123 TWh of heat per year and avoid 27 Mt of CO 2 , rivalling the Netherlands’ entire residential heating output from nothing more than a standard plug socket.",
-   "abstract_source": "openalex",
+   "doi": "10.1016/j.apenergy.2026.129486",
+   "title": "Large language model enhanced carbon-aware reinforcement learning for low-carbon frequency control of integrated energy systems",
+   "abstract": "",
+   "abstract_source": "",
    "authors": [
     {
-     "name": "Hu Du",
+     "name": "Kai Yang",
      "affiliations": [
-      "Liverpool John Moores University"
+      "Hunan University"
+     ]
+    },
+    {
+     "name": "Yunfeng Wen",
+     "affiliations": [
+      "Hunan University"
+     ]
+    },
+    {
+     "name": "Jiaqian Chang",
+     "affiliations": [
+      "Hunan University"
      ]
     }
    ],
    "type": "journal-article",
-   "date": "2026-12-10",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129487",
+   "date": "2026-12-11",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129486",
    "matched_terms": [
-    "edge ai"
+    "large language model"
    ],
-   "screened_on": "title+abstract",
+   "screened_on": "title only",
    "affiliation_source": "openalex"
   }
  ],
- "title_only_final": [],
+ "title_only_final": [
+  {
+   "source": "Applied Energy",
+   "title": "Carbon mitigation under renewable deployment and extreme weather shocks: a near-optimal control study",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129443"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129383"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Decoding data value in learning: An optimizer-aware framework for safety and health diagnosis",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129403"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Satellite-derived global photovoltaic surface temperature reveals the energy, economic, and carbon penalties of thermal stress",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129436"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "System-level performance of hybrid PV–TEG integration: A novel MPP-oriented strict Nelder–Mead source-model identification framework with adaptive MPPT and DC bus regulation under dynamic environmental conditions",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129475"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Early-stage potential assessment and multi-objective design optimization of building hybrid energy systems based on 3D built-environment recognition",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129489"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129384"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "100% renewable energy-driven power-to-liquid e-kerosene for deep aviation decarbonization: Techno-economic and life cycle assessment",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129431"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
+   "url": "https://doi.org/10.1038/s41560-026-02166-8"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Publisher Correction: Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk",
+   "url": "https://doi.org/10.1038/s41467-026-80396-w"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
+   "url": "https://doi.org/10.1038/s41467-026-80636-z"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities",
+   "url": "https://doi.org/10.1038/s41467-026-80183-7"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense",
+   "url": "https://doi.org/10.1038/s41467-026-79195-0"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB",
+   "url": "https://doi.org/10.1038/s41467-026-80501-z"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Narrowing urban heat disparities alongside faster greening in low-income neighborhoods across cities in the United States",
+   "url": "https://doi.org/10.1038/s41467-026-80602-9"
+  }
+ ],
  "pending_items": [
   {
    "source": "Applied Energy",
@@ -575,96 +365,6 @@
   },
   {
    "source": "Applied Energy",
-   "title": "Carbon mitigation under renewable deployment and extreme weather shocks: a near-optimal control study",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129443",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Fleet-scale estimation of effective equivalent circuit descriptors from field slow-charging data: Hierarchical Bayesian uncertainty quantification and end-to-end differentiable bilevel calibration",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129383",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Decoding data value in learning: An optimizer-aware framework for safety and health diagnosis",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129403",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Satellite-derived global photovoltaic surface temperature reveals the energy, economic, and carbon penalties of thermal stress",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129436",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "System-level performance of hybrid PV–TEG integration: A novel MPP-oriented strict Nelder–Mead source-model identification framework with adaptive MPPT and DC bus regulation under dynamic environmental conditions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129475",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Early-stage potential assessment and multi-objective design optimization of building hybrid energy systems based on 3D built-environment recognition",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129489",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Stabilizing interstitial silver enables scalable bismuth telluride power generation",
-   "url": "https://doi.org/10.1038/s41560-026-02166-8",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Publisher Correction: Spatial isotope deep tracing deciphers inter-tissue metabolic crosstalk",
-   "url": "https://doi.org/10.1038/s41467-026-80396-w",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: The conserved human astrovirus-receptor interface reveals a targetable vulnerability for antiviral development",
-   "url": "https://doi.org/10.1038/s41467-026-80636-z",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Hydrogen bond mediated oxidation enables sustained oxygen evolution at industrial current densities",
-   "url": "https://doi.org/10.1038/s41467-026-80183-7",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Viruses hijack FPN1 to disrupt iron withholding and suppress host defense",
-   "url": "https://doi.org/10.1038/s41467-026-79195-0",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Publisher Correction: Baseline radiographic and microbiologic predictors of treatment outcomes in a shortened all-oral regimen for MDR/RR-TB",
-   "url": "https://doi.org/10.1038/s41467-026-80501-z",
-   "first_seen": "2026-12-08"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Capacity-based state of health cannot resolve a failing cell in series-connected battery packs: an outcome-validated comparison of per-cell indicators from production BMS measurements",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129384",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "100% renewable energy-driven power-to-liquid e-kerosene for deep aviation decarbonization: Techno-economic and life cycle assessment",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129431",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Narrowing urban heat disparities alongside faster greening in low-income neighborhoods across cities in the United States",
-   "url": "https://doi.org/10.1038/s41467-026-80602-9",
-   "first_seen": "2026-12-09"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Spatial evolution and mitigation of lithium plating in rigidly constrained lithium-ion pouch cells with anode overhangs",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129419",
    "first_seen": "2026-12-10"
@@ -718,28 +418,10 @@
    "first_seen": "2026-12-10"
   },
   {
-   "source": "Nature Communications",
-   "title": "Author Correction: Bone protection by inhibition of microRNA-182",
-   "url": "https://doi.org/10.1038/s41467-026-80244-x",
-   "first_seen": "2026-12-10"
-  },
-  {
    "source": "Nature Rev. EE",
    "title": "Batteries from system engineering to system science",
    "url": "https://doi.org/10.1038/s44287-026-00358-8",
    "first_seen": "2026-12-10"
-  },
-  {
-   "source": "TSG",
-   "title": "Dynamic Microgrid Formation for Resilient Active Distribution Networks: A Bi-Level Reinforcement Learning Approach",
-   "url": "https://doi.org/10.1109/tsg.2026.3762504",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "TPWRS",
-   "title": "Carbon-Constrained Loadability Margin: Modeling and Analytical Sensitivity Analysis",
-   "url": "https://doi.org/10.1109/tpwrs.2026.3762385",
-   "first_seen": "2026-12-11"
   },
   {
    "source": "Applied Energy",
@@ -761,139 +443,403 @@
   },
   {
    "source": "Nature Communications",
-   "title": "Hepatocyte SERPINE2 attenuates hepatic ischemia-reperfusion injury through E2F1-TRIM28-mediated NRF2 stabilization",
-   "url": "https://doi.org/10.1038/s41467-026-79762-5",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "ER fusogens maintain membrane reservoir to ensure brain function",
-   "url": "https://doi.org/10.1038/s41467-026-80142-2",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "HTLV-1c infection and pulmonary disease is defined by chronic T-cell activation and high expression of TIM-3",
-   "url": "https://doi.org/10.1038/s41467-026-80373-3",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Catalytic degradation of circulating targets with FcRn-mediated cycling LYTACs",
-   "url": "https://doi.org/10.1038/s41467-026-80287-0",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "A flexible coordination network that separates the methanol-toluene azeotrope by cooperative pore-opening and sieving",
-   "url": "https://doi.org/10.1038/s41467-026-80018-5",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "A full life cycle-regulated PROTAC for reducing off-tissue toxicity through dual-stimuli regulation",
-   "url": "https://doi.org/10.1038/s41467-026-80286-1",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Genetic determinants of idiopathic nephrotic syndrome and its complications across diverse ancestries and therapy response",
-   "url": "https://doi.org/10.1038/s41467-026-79684-2",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Divergent co-option of Bcl11 paralogs controls progression through cell fate conversions",
-   "url": "https://doi.org/10.1038/s41467-026-79976-7",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Enabling high-turnover methanol-to-syngas reforming",
-   "url": "https://doi.org/10.1038/s41467-026-80269-2",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Reciprocal dependence between heterochromatic silencing factors promotes pollen germination under heat stress",
-   "url": "https://doi.org/10.1038/s41467-026-80446-3",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Scalable intensification of CO2-to-methanol conversion in polymeric membrane reactors",
-   "url": "https://doi.org/10.1038/s41467-026-80449-0",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Non-perturbative THz nonlinearities unlock symmetry-forbidden harmonic generation",
-   "url": "https://doi.org/10.1038/s41467-026-79974-9",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Human iPSC models reveal APOE4-induced microglial remodeling and extracellular vesicle dysregulation in AD pathogenesis",
-   "url": "https://doi.org/10.1038/s41467-026-80651-0",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Volcanic pulses control the rise and fall of early complex life",
-   "url": "https://doi.org/10.1038/s41467-026-80021-w",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
-   "url": "https://doi.org/10.1038/s41467-026-80032-7",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "High-order tensor neural network for iteration-free structure relaxation",
-   "url": "https://doi.org/10.1038/s41467-026-79929-0",
-   "first_seen": "2026-12-11"
-  },
-  {
-   "source": "Nature Communications",
    "title": "De novo peptide sequencing rescoring and false discovery rate estimation with Winnow",
    "url": "https://doi.org/10.1038/s41467-026-80056-z",
    "first_seen": "2026-12-11"
   },
   {
-   "source": "Nature Communications",
-   "title": "Enhancing posterior parietal cortex activity improves exploratory learning in aged mice",
-   "url": "https://doi.org/10.1038/s41467-026-80028-3",
-   "first_seen": "2026-12-11"
+   "source": "TSG",
+   "title": "State-Transition-Constrained Generative Model for NILM Dataset Generation",
+   "url": "https://doi.org/10.1109/tsg.2026.3763441",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "TSG",
+   "title": "A Modular DSO-ISO Coordination Framework via Demand-Response Flexibility",
+   "url": "https://doi.org/10.1109/tsg.2026.3763847",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Integrated design and verification of a dual-stack air-cooling PEMFC power system for a blended-wing-body UAV",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129460",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Value-anchored thermochemical biorefinery for affordable clean hydrogen production from woody biomass",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129482",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Adaptive modular transfer learning for model predictive control in robust building operations",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129493",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "An integrated framework for forecasting-based optimization and multi-order interaction assessment of flexible energy resources in resilient microgrids: A multi-scenario case study",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129516",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Residual-oriented spatio-temporal diffusion method for multi-wind farm scenario generation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129525",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A capability-margin-aware power control method for DFIG-based wind farms with energy storage systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129501",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Electric e-hailing fleets for urban power shortage mitigation via edge-intelligence-enabled predictive dispatch",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129506",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Coordinated energy management of integrated energy microgrid clusters based on improved federated reinforcement learning",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129524",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Microenvironment engineering of direct glycerol fuel cells for the co-generation of electricity and selective chemicals: A critical review from purified to crude glycerol",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129556",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A three-dimensional multiphase model of proton exchange membrane electrolysis cell based on self-developed simulation platform",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129500",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Adaptive zoom-in for local heterogeneity: A dynamically segmented modeling framework for PEMFCs",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129514",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Fair and grid-aware energy sharing of community energy storage in local energy communities",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129520",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Dynamic assessment of the cost competitiveness of liquid metal batteries relative to lithium iron phosphate and vanadium redox flow batteries for stationary medium- and long-duration energy storage in China",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129562",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Day-ahead carbon reduction for regional power grids under limited operational controllability: a quantification method for uncertainty-induced carbon impacts",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129416",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Driving tasks-crossing energy management strategy with battery multistate optimization for electric vehicles: A meta-based adversarial deep reinforcement learning",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129515",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Harnessing thermal memory for thermal persistence in next-generation solar water harvesting: From fundamental mechanisms to water–energy–resource nexus systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129539",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Design and performance evaluation of underground in-situ combined heat and power system based on associated gas-fueled solid oxide fuel cell",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129418",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multi-agent based stochastic game equilibrium model and comprehensive synergistic effect evaluation method for inter-provincial entities toward national unified electricity, carbon and green certificate coupling market",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129457",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A method for characterizing the aggregate flexible operation region of electric vehicles considering dynamic power-transportation coupling",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129560",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Learning transferable spatiotemporal representations for state of charge estimation from Lithium-ion to sodium-ion batteries",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129593",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multi-timescale hierarchical reinforcement learning scheduling with shutdown and discrete production level decisions under demand and price uncertainty",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129532",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Editorial Board",
+   "url": "https://doi.org/10.1016/s0306-2619(26)02199-9",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Hierarchical operation of commercial virtual power plants with coordinated incentives for strict Pareto improvement",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129513",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multimarket optimization of biogas plant networks",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129504",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Integrated source-load hosting capacity assessment and energy storage optimization in distribution networks",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129536",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Full cycle-life state of charge estimation for lithium-ion batteries based on an interpretable time RGB-to-gray image mapping network",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129572",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Sulfur redox chemistry-based batteries: materials design, electrochemical mechanisms, and prospects for automotive energy storage",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129571",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "3E benefits of electricity-gas-liquid multi-energy networks",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129580",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Resilience implications of consumer control of energy resources",
+   "url": "https://doi.org/10.1038/s41560-026-02176-6",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Trimodal particle packing preserves ion transport in high-loading solid-state cathodes",
+   "url": "https://doi.org/10.1038/s41560-026-02169-5",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "Nature Communications",
-   "title": "Capacitive hysteresis in (Bi0.5Na0.5)TiO3-based relaxor ferroelectric ceramics",
-   "url": "https://doi.org/10.1038/s41467-026-80149-9",
-   "first_seen": "2026-12-11"
+   "title": "Author Correction: Hierarchical regulation of oxygen-sensing through coupled transducers in Arabidopsis thaliana",
+   "url": "https://doi.org/10.1038/s41467-026-81062-x",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "Nature Communications",
-   "title": "Weight gain and muscle strength trends in Chinese children and young adults through 2035",
-   "url": "https://doi.org/10.1038/s41467-026-80435-6",
-   "first_seen": "2026-12-11"
+   "title": "Wafer-scale complementary integrated LiNbO3/Bi2Se3 heterostructures for intelligent optoelectronics",
+   "url": "https://doi.org/10.1038/s41467-026-80842-9",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "Nature Communications",
-   "title": "The non-inflammatory SASP component PLOD3 drives vascular ageing via collagen stabilization",
-   "url": "https://doi.org/10.1038/s41467-026-80063-0",
-   "first_seen": "2026-12-11"
+   "title": "Interface-directed charge regulation enables efficient quantum dots/organic hybrid tandem LEDs",
+   "url": "https://doi.org/10.1038/s41467-026-80665-8",
+   "first_seen": "2026-12-14"
   },
   {
    "source": "Nature Communications",
-   "title": "Bio-inspired molecular design enables high-stability perovskite quantum dots",
-   "url": "https://doi.org/10.1038/s41467-026-80208-1",
-   "first_seen": "2026-12-11"
+   "title": "Bio-inspired compound eyes for autonomous multimodal endoscopic palpation",
+   "url": "https://doi.org/10.1038/s41467-026-80909-7",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Strain-Engineered highly lattice-mismatched epitaxial halide perovskite core-shell heterostructures",
+   "url": "https://doi.org/10.1038/s41467-026-80234-z",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "ERK governs the fundamental differences of muscle stem cell potency in axolotl limb and tail",
+   "url": "https://doi.org/10.1038/s41467-026-79854-2",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Proximity dominated synergy between Cu1 sites and Pd nanoclusters enables efficient CO2-to-C2H4 photoconversion",
+   "url": "https://doi.org/10.1038/s41467-026-79895-7",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Increased deforestation and forest degradation counteract Brazil’s REDD+ results in 2022",
+   "url": "https://doi.org/10.1038/s41467-026-81135-x",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Missing steps of mitochondrial translation initiation involving mtIF3 interaction with initiator tRNA identified in plants",
+   "url": "https://doi.org/10.1038/s41467-026-80288-z",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "The mammalian rapid tRNA decay pathway is critical for N7-methylguanosine-hypomodified tRNA degradation under physiological conditions",
+   "url": "https://doi.org/10.1038/s41467-026-79939-y",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Retinoid signaling promotes frontonasal identity while repressing maxillary identity during craniofacial development",
+   "url": "https://doi.org/10.1038/s41467-026-79920-9",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Natural temporal variation drives biodiversity and coupled ecosystem shifts in abyssal benthos targeted for mining",
+   "url": "https://doi.org/10.1038/s41467-026-79807-9",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Systematic characterization of the ovarian landscape across mouse menopause models",
+   "url": "https://doi.org/10.1038/s41467-026-80513-9",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A complete modification atlas of mitochondrial tRNAs reveals stress-adaptive regulation in Saccharomyces cerevisiae",
+   "url": "https://doi.org/10.1038/s41467-026-79711-2",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Estrogen receptor α modulates T cell-mediated alloimmune responses in murine cardiac transplantation",
+   "url": "https://doi.org/10.1038/s41467-026-80155-x",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "An automated microfluidic platform for rapid drug screening with patient derived microtumour clusters",
+   "url": "https://doi.org/10.1038/s41467-026-80359-1",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Dynamical observation of exciton-phason coupling and intralayer biexcitons in moiré heterostructures",
+   "url": "https://doi.org/10.1038/s41467-026-80143-1",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "SOX2-GLI3A reprogramming generates circuit-integrated neurons and promotes motor recovery after spinal cord injury",
+   "url": "https://doi.org/10.1038/s41467-026-80038-1",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Single-cell multiomics reveals key nodes and cis-regulatory elements specifying zebrafish eye domains",
+   "url": "https://doi.org/10.1038/s41467-026-80101-x",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals",
+   "url": "https://doi.org/10.1038/s41467-026-80374-2",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Protonic thermoelectric effect of superionic H2O and magnetic field generation in Uranus and Neptune",
+   "url": "https://doi.org/10.1038/s41467-026-80712-4",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Design principles for methane valorization catalysts from zeolite topology and aluminum siting",
+   "url": "https://doi.org/10.1038/s41467-026-80358-2",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Integrative multi-omics identifies gut microbiome and branched-chain amino acid associations with menstrual irregularity in Asian women",
+   "url": "https://doi.org/10.1038/s41467-026-80036-3",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Emergent directedness in social contagion",
+   "url": "https://doi.org/10.1038/s41467-026-79967-8",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Discovery and validation of dairy biomarkers using untargeted metabolomics across feeding trials and observational cohorts",
+   "url": "https://doi.org/10.1038/s41467-026-80941-7",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Experimental evolution of bacterial rhizosphere adaptation depends on in vivo plant-bacteria interaction",
+   "url": "https://doi.org/10.1038/s41467-026-80729-9",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Nitrate reduction to ammonia catalyzed by GaN/Si photoelectrodes with metal clusters",
+   "url": "https://doi.org/10.1038/s41467-026-80606-5",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: A second yearly booster dose of the VLA15 Lyme borreliosis vaccine candidate in healthy individuals",
+   "url": "https://doi.org/10.1038/s41467-026-81058-7",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+   "url": "https://doi.org/10.1038/s41467-026-81059-6",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Spatially resolved multicompartmental responses in a sebocyte spheroid-integrated skin microphysiological system",
+   "url": "https://doi.org/10.1038/s41467-026-80845-6",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Warming over 2 °C reduces plant sexual reproductive success in water-limited regions: a meta-analysis",
+   "url": "https://doi.org/10.1038/s41467-026-80081-y",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A multifunctional integrated conical nanomotor platform based on metal-phenolic networks for plant disease management",
+   "url": "https://doi.org/10.1038/s41467-026-80057-y",
+   "first_seen": "2026-12-14"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "ANT2 serotonylation acts as a modulator of mitochondrial permeability to enhance macrophage antitumor immunity",
+   "url": "https://doi.org/10.1038/s41467-026-81053-y",
+   "first_seen": "2026-12-14"
   }
  ],
- "pending_abstract": 80,
+ "pending_abstract": 106,
  "runs_utc": [
-  "2026-12-11T21:51:43+00:00"
+  "2026-12-14T22:14:54+00:00"
  ]
 }
