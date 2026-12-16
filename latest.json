@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_utc": "2026-12-16T00:59:57+00:00",
+ "generated_utc": "2026-12-16T15:53:55+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
@@ -16,22 +16,22 @@
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 74,
-   "new": 74,
-   "candidates": 8
+   "in_window": 110,
+   "new": 110,
+   "candidates": 9
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 60,
-   "new": 60,
-   "candidates": 7
+   "in_window": 85,
+   "new": 85,
+   "candidates": 11
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 63,
-   "new": 63,
+   "in_window": 85,
+   "new": 85,
    "candidates": 1
   },
   {
@@ -56,9 +56,9 @@
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 59,
-   "new": 14,
-   "candidates": 1,
+   "in_window": 62,
+   "new": 17,
+   "candidates": 2,
    "new_with_abstract": 0
   },
   {
@@ -74,10 +74,10 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 249,
-   "new": 53,
+   "in_window": 301,
+   "new": 105,
    "candidates": 0,
-   "new_with_abstract": 22
+   "new_with_abstract": 42
   },
   {
    "source": "Nature Rev. EE",
@@ -769,6 +769,186 @@
    ],
    "screened_on": "title only",
    "affiliation_source": "not available yet"
+  },
+  {
+   "key": "arxiv:2612.24686",
+   "source": "arXiv",
+   "id": "2612.24686",
+   "title": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill",
+   "abstract": "An Optical Broadcast Memory (OBM) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked over many passes or spread over many accelerators with context parallelism (CP). We show that prefill on OBM wants a slower fiber. At the compute knee, prefill throughput does not depend on the fiber rate, so lighting k times fewer wavelengths per prefill accelerator raises the tokens per pass k-fold for free. We call an OBM whose prefill lines run slower than its decode line asymmetric. The larger batch hides CP's key-value exchange behind attention, gives the routed experts of mixture-of-experts models enough tokens to use much more of their compute, and frees wavelengths for independent lockstep sublines. Its price is on-chip capacity: the stationary activations grow with k, from 8 MB at full rate to 130 MB at k = 16. On 80,000 accelerators serving Llama-3.1-405B, Llama-4-Maverick and DeepSeek-V4-Pro on ShareChat, asymmetric OBM with CP delivers 0.94 times, 0.71 times and 0.88 times the prefill throughput of an HBM baseline at 1.01 times, 1.08 times and 0.99 times its energy per token, prefills a 32k-token prompt in 0.06-0.34 seconds, and removes 4.00-8.44 PB of HBM. Chunking alone loses 2-9% more throughput to attention slack and takes 2.3-3.8 seconds for the same prompt. With prefix caching, chat prefill shrinks to one new token per ten output tokens; running it inside the decode line then cuts the median TTFT by up to 11 times and avoids moving cached KV, but it does not raise throughput and needs a fallback pool sized for peaks.",
+   "authors": [
+    {
+     "name": "Hannah Atmer",
+     "affiliations": []
+    },
+    {
+     "name": "Stefanos Kaxiras",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.AR",
+    "cs.DC"
+   ],
+   "primary_category": "cs.AR",
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24686",
+   "matched_terms": [
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill Hannah Atmer Affiliation: Uppsala University , Uppsala , Sweden and Stefanos Kaxiras Affiliation: Uppsala University , Uppsala , Sweden © none Abstract. An Optical Broadcast Memory ( OBM ) removes model weights from accelerator HBM by broadcasting them over fiber to activation-stationary accelerators, and it serves LLM decode at the throughput of an HBM baseline or better. Prefill is the harder half. A prompt brings thousands of tokens, but a pass can apply a streamed weight to only as many tokens as the accelerator keeps up with at the fiber rate: 262 at 3.2 TB/s. Long prompts must be chunked over many passes or spread over many accelerators with context parallelism (CP). We show that prefill on OBM wants a slower fiber. At the compute knee, prefill throughput does not depend on the fiber rate, so lighting k k times fewer wavelengths per prefill accelerator raises the tokens per pass k k -fold for free. We call an OBM whose prefill lines run slower than its decode line asymmetric . The larger batch hides CP’s key–value exchange behind attention, gives the routed experts of mixture-of-experts models enough tokens to use much more of their compute, and frees wavelengths for independent lockstep sublines. Its price is on-chip capacity: the stationary activations grow with k k , from 8 MB at full rate to 130 MB at k = 16 k=16 . On 80,000 accelerators serving Llama-3.1-405B, Llama-4-Maverick and DeepSeek-V4-Pro on ShareChat, asymmetric OBM with CP delivers 0.94 × \\times , 0.71 × \\times and 0.88 × \\times the prefill throughput of an HBM baseline at 1.01 × \\times , 1.08 × \\times and 0.99 × \\times its energy per token, prefills a 32k-token prompt in 0.06–0.34 s, and removes 4.00–8.44 PB of HBM. Chunking alone loses 2–9% more throughput to attention slack and takes 2.3–3.8 s for the same prompt. With prefix caching, chat prefill shrinks to one new token per ten output tokens; running it inside the decode line then cuts the median TTFT by up to 11 × \\times and avoids moving cached KV, but it does not raise throughput and needs a fallback pool sized for peaks."
+  },
+  {
+   "key": "arxiv:2612.24154",
+   "source": "arXiv",
+   "id": "2612.24154",
+   "title": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction",
+   "abstract": "The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation, this compile-time optimization is made available at runtime, unlocking a further level of performance tuning. Several kernels may run concurrently on the GPU, sharing resources and thus making these parameters interdependent. This makes manual tuning extremely time-consuming and complex. To effectively exploit this enhanced runtime optimization, an automated tool for tuning GPU kernels has been developed. The tuning is steered by Bayesian Optimization and, through the GPU profiler, it transparently extracts the kernels' performance metrics. In this way, precise evaluations are possible for an ensemble of concurrent kernels, without modifying the target application code. The tuner has been successfully employed to optimize ALICE TPC reconstruction software, achieving gains from 7\\% to 17\\% across different GPU models when reconstructing real Pb--Pb data, with a stable $\\approx$7\\% on the production EPN GPUs. Since GPU TPC reconstruction dominates processing time during data taking, this results in significant time and energy savings. In addition, ALICE can dynamically load optimal parameters for different beam types, interaction rates, and GPU models. Finally, the tuner will be exploited by ALICE to fairly compare different GPU models and vendors for future hardware purchases.",
+   "authors": [
+    {
+     "name": "Gabriele Cimador",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "hep-ex",
+    "cs.DC"
+   ],
+   "primary_category": "hep-ex",
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.24154",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online reconstruction \\firstname Gabriele \\lastname Cimador \\fnsep † † thanks: Email: gabriele.cimador@unito.it Affiliation: Università and INFN Torino Affiliation: CERN Abstract The ALICE GPU TPC reconstruction is implemented by many GPU functions (kernels). Each kernel requires a block and a grid size to control GPU thread spawning, and may also need additional parameters like memory buffer sizes or pre-processing flags. Moreover, ALICE undertakes an aggressive GPU optimization by mapping grid and block sizes to launch bounds, optional compiler hints affecting hardware resource usage. By exploiting RunTime Compilation, this compile-time optimization is made available at runtime, unlocking a further level of performance tuning. Several kernels may run concurrently on the GPU, sharing resources and thus making these parameters interdependent. This makes manual tuning extremely time-consuming and complex. To effectively exploit this enhanced runtime optimization, an automated tool for tuning GPU kernels has been developed. The tuning is steered by Bayesian Optimization and, through the GPU profiler, it transparently extracts the kernels’ performance metrics. In this way, precise evaluations are possible for an ensemble of concurrent kernels, without modifying the target application code. The tuner has been successfully employed to optimize ALICE TPC reconstruction software, achieving gains from 7% to 17% across different GPU models when reconstructing real Pb–Pb data, with a stable ≈ \\approx 7% on the production EPN GPUs. Since GPU TPC reconstruction dominates processing time during data taking, this results in significant time and energy savings. In addition, ALICE can dynamically load optimal parameters for different beam types, interaction rates, and GPU models. Finally, the tuner will be exploited by ALICE to fairly compare different GPU models and vendors for future hardware purchases."
+  },
+  {
+   "key": "arxiv:2612.23532",
+   "source": "arXiv",
+   "id": "2612.23532",
+   "title": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership",
+   "abstract": "Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: prefix loading from host memory or storage to GPU memory is limited to a single PCIe link, and cross-rank loading often leads to cache misses and goes through a slower memory tier. With all ranks executing in lockstep, KVCache loading delays stall the whole instance and force the scheduler to trade cache affinity against computation load balance. We present CoKV, cooperative KVCache, in which all data-parallel ranks of a serving instance jointly manage the KVCache. It decouples prefix directory lookup from page storage: every rank maintains the consistent prefix directory, while each KV page is assigned one owner that stores it across memory tiers and loads it to the GPU scale-up domain (e.g., NVLink) for fast redistribution. This pools the PCIe bandwidth of all GPUs, stores each shared prefix once, thus enabling flexible request load balancing without KVCache-affinity constraints. On eight NVIDIA B200 GPUs serving GLM-5.3 with real coding-agent traces, it achieves up to 37\\% higher prefill throughput and 5x lower 95th-percentile Time-To-First-Token (TTFT) than SGLang HiCache and emulated LMCache.",
+   "authors": [
+    {
+     "name": "Zezhou Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Chenxingyu Zhao",
+     "affiliations": []
+    },
+    {
+     "name": "Xiangyu Gao",
+     "affiliations": []
+    },
+    {
+     "name": "Arvind Krishnamurthy",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC",
+    "cs.AI"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-15",
+   "url": "https://arxiv.org/abs/2612.23532",
+   "matched_terms": [
+    "gpu",
+    "gpus",
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "CoKV: Accelerating Multi-Agent Serving with KV Page Ownership Zezhou Wang Chenxingyu Zhao Xiangyu Gao Arvind Krishnamurthy Affiliation: University of Washington Abstract Coding agents are a fast-growing LLM serving workload. Each agent repeatedly invokes model calls over an accumulating context reusing much of the KVCache state. Serving instances typically scale throughput through data-parallel attention. However, each data-parallel rank manages private KVCache, making KVCache access expensive and non-uniform: prefix loading from host memory or storage to GPU memory is limited to a single PCIe link, and cross-rank loading often leads to cache misses and goes through a slower memory tier. With all ranks executing in lockstep, KVCache loading delays stall the whole instance and force the scheduler to trade cache affinity against computation load balance. We present CoKV , cooperative KVCache, in which all data-parallel ranks of a serving instance jointly manage the KVCache. It decouples prefix directory lookup from page storage: every rank maintains the consistent prefix directory, while each KV page is assigned one owner that stores it across memory tiers and loads it to the GPU scale-up domain (e.g., NVLink) for fast redistribution. This pools the PCIe bandwidth of all GPUs, stores each shared prefix once, thus enabling flexible request load balancing without KVCache-affinity constraints. On eight NVIDIA B200 GPUs serving GLM-5.3 with real coding-agent traces, it achieves up to 37% higher prefill throughput and 5x lower 95th-percentile Time-To-First-Token (TTFT) than SGLang HiCache and emulated LMCache."
+  },
+  {
+   "key": "arxiv:2612.23294",
+   "source": "arXiv",
+   "id": "2612.23294",
+   "title": "Impact of Measurement-Calibrated Periodic Large Language Model Training Loads on System Frequency and Inter-Area Oscillations",
+   "abstract": "Campuses that train large language models draw power that rises and falls with every training step, whereas grid studies assume synthetic waveforms that step about once per second. We derive the load from measured multi-node training jobs. The measured load is a nearly periodic step waveform at 0.09-0.10 Hz, a tenth of the assumed frequency, with a fundamental amplitude of 5.5-15% of mean power, in the band of primary frequency control. In single-bus models of the three North American interconnections, the campus size at which the frequency swing reaches the governor deadband is 4 to 7 times smaller than for the same waveform at 0.5-1 Hz, and 0.4-0.7 GW for a Texas-sized system; a closed-form screening rule gives this size from the cadence, amplitude, system inertia and deadband. On the WECC 179-bus system with deadbanded governors and voltage-dependent loads, the frequency swing scales with the reach, the share of the campus swing that reaches the generators (0.35-0.94), and at least 97% of the power swing between areas lies below 0.6 Hz. Inside the deadband, the lowest inter-area mode, next to the third harmonic of the cadence, falls from 0.31 Hz to 0.25 Hz and loses more than half of its damping.",
+   "authors": [
+    {
+     "name": "Muhammad Haseeb Arshad",
+     "affiliations": []
+    },
+    {
+     "name": "Mohammed A. Abido",
+     "affiliations": []
+    },
+    {
+     "name": "Qing Zhao",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY",
+    "cs.DC"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-14",
+   "url": "https://arxiv.org/abs/2612.23294",
+   "matched_terms": [
+    "large language model",
+    "large language models"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Impact of Measurement-Calibrated Periodic Large Language Model Training Loads on System Frequency and Inter-Area Oscillations Muhammad Haseeb Arshad Mohammed A. Abido Qing Zhao † † thanks: This work was supported by the Interdisciplinary Research Center for Sustainable Energy Systems (IRC-SES) at KFUPM, Saudi Arabia. This work was also supported by the Natural Sciences and Engineering Research Council (NSERC), Canada. (Corresponding author: Muhammad Haseeb Arshad.) † † thanks: M. H. Arshad and Q. Zhao are with the Department of Electrical and Computer Engineering, University of Alberta, Edmonton, AB T6G 2R3, Canada (e-mail: marshad4@ualberta.ca; qingz@ualberta.ca). † † thanks: M. A. Abido is with the Department of Electrical Engineering and the Interdisciplinary Research Center for Sustainable Energy Systems (IRC-SES), King Fahd University of Petroleum & Minerals, Dhahran 31261, Saudi Arabia (e-mail: mabido@kfupm.edu.sa). Abstract Campuses that train large language models draw power that rises and falls with every training step, whereas grid studies assume synthetic waveforms that step about once per second. We derive the load from measured multi-node training jobs. The measured load is a nearly periodic step waveform at 0.09 – 0.10 Hz 0.090.10\\text{\\,}\\mathrm{Hz} , a tenth of the assumed frequency, with a fundamental amplitude of 5.5–15 % of mean power, in the band of primary frequency control. In single-bus models of the three North American interconnections, the campus size at which the frequency swing reaches the governor deadband is 4 to 7 times smaller than for the same waveform at 0.5 – 1 Hz 0.51\\text{\\,}\\mathrm{Hz} , and 0.4 – 0.7 GW 0.40.7\\text{\\,}\\mathrm{GW} for a Texas-sized system; a closed-form screening rule gives this size from the cadence, amplitude, system inertia and deadband. On the WECC 179-bus system with deadbanded governors and voltage-dependent loads, the frequency swing scales with the reach, the share of the campus swing that reaches the generators (0.35–0.94), and at least 97 % of the power swing between areas lies below 0.6 Hz 0.6\\text{\\,}\\mathrm{Hz} . Inside the deadband, the lowest inter-area mode, next to the third harmonic of the cadence, falls from 0.31 Hz 0.31\\text{\\,}\\mathrm{Hz} to 0.25 Hz 0.25\\text{\\,}\\mathrm{Hz} and loses more than half of its damping. Index Terms: AI data centers, forced oscillations, governor deadband, inter-area oscillations, load modeling, primary frequency control."
+  },
+  {
+   "key": "doi:10.1016/j.apenergy.2026.129522",
+   "source": "journal",
+   "journal": "Applied Energy",
+   "journal_short": "Applied Energy",
+   "doi": "10.1016/j.apenergy.2026.129522",
+   "title": "An energy-computing synergistic optimization framework for data centers: System design, hierarchical workload scheduling, and full-year multi-objective optimization",
+   "abstract": "",
+   "abstract_source": "",
+   "authors": [
+    {
+     "name": "Xiaojing Shi",
+     "affiliations": []
+    },
+    {
+     "name": "Shiying Yang",
+     "affiliations": []
+    },
+    {
+     "name": "Caiwei Yu",
+     "affiliations": []
+    },
+    {
+     "name": "Lixinyu Mei",
+     "affiliations": []
+    },
+    {
+     "name": "Xiaojing Wu",
+     "affiliations": []
+    },
+    {
+     "name": "Fan Jiao",
+     "affiliations": []
+    },
+    {
+     "name": "Wei Han",
+     "affiliations": []
+    },
+    {
+     "name": "Qibin Liu",
+     "affiliations": []
+    }
+   ],
+   "type": "journal-article",
+   "date": "2026-12-16",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129522",
+   "matched_terms": [
+    "data centers"
+   ],
+   "screened_on": "title only",
+   "affiliation_source": "not available yet"
   }
  ],
  "title_only_final": [
@@ -980,18 +1160,6 @@
  ],
  "pending_items": [
   {
-   "source": "TSG",
-   "title": "State-Transition-Constrained Generative Model for NILM Dataset Generation",
-   "url": "https://doi.org/10.1109/tsg.2026.3763441",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "TSG",
-   "title": "A Modular DSO-ISO Coordination Framework via Demand-Response Flexibility",
-   "url": "https://doi.org/10.1109/tsg.2026.3763847",
-   "first_seen": "2026-12-14"
-  },
-  {
    "source": "Applied Energy",
    "title": "Integrated design and verification of a dual-stack air-cooling PEMFC power system for a blended-wing-body UAV",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129460",
@@ -1184,18 +1352,6 @@
    "first_seen": "2026-12-14"
   },
   {
-   "source": "Nature Communications",
-   "title": "ANT2 serotonylation acts as a modulator of mitochondrial permeability to enhance macrophage antitumor immunity",
-   "url": "https://doi.org/10.1038/s41467-026-81053-y",
-   "first_seen": "2026-12-14"
-  },
-  {
-   "source": "TSG",
-   "title": "Power Converter DC Link Ripple and Network Unbalance as Active Constraints in Distribution System Optimal Power Flow",
-   "url": "https://doi.org/10.1109/tsg.2026.3764387",
-   "first_seen": "2026-12-16"
-  },
-  {
    "source": "TPWRS",
    "title": "Enhanced Local Capacity Market Design for Non-Wires Alternatives",
    "url": "https://doi.org/10.1109/tpwrs.2026.3762825",
@@ -1251,12 +1407,6 @@
   },
   {
    "source": "Applied Energy",
-   "title": "Optimal scheduling of hybrid battery-hydrogen energy storage systems: A case study on effects of predictive information on MPC performance",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129503",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Secondary feeder model identification using automatic differentiation and its application in voltage regulation",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129441",
    "first_seen": "2026-12-16"
@@ -1281,56 +1431,8 @@
   },
   {
    "source": "Nature Communications",
-   "title": "Subregional somatostatin-expressing neurons in thalamic reticular nucleus differentially modulate propofol anesthesia in adult male mice",
-   "url": "https://doi.org/10.1038/s41467-026-80968-w",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Revisiting the evolution of utility-scale photovoltaic plants in China based on panel-level mapping",
-   "url": "https://doi.org/10.1038/s41467-026-80392-0",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Suppressing tyrosine hydroxylase enhances CAR T-cell efficacy in solid tumor mouse models",
-   "url": "https://doi.org/10.1038/s41467-026-80666-7",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Natural killer cells suppress alveolar bone regeneration by directing fibroblast fate via IFN-γ and FasL",
-   "url": "https://doi.org/10.1038/s41467-026-80242-z",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "First detected incursions of avian influenza H5N1 clade 2.3.4.4b into mainland Australia from the Southern Ocean",
-   "url": "https://doi.org/10.1038/s41467-026-80521-9",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Phage-mediated horizontal transfer of multidrug resistance islands in the human gut microbiome",
-   "url": "https://doi.org/10.1038/s41467-026-80484-x",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
    "title": "Author Correction: Activation mechanism of human soluble guanylate cyclase by stimulators and activators",
    "url": "https://doi.org/10.1038/s41467-026-80725-z",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Nucleolar stress generates ribosomal DNA–derived RNA–DNA hybrids that prime innate immunity",
-   "url": "https://doi.org/10.1038/s41467-026-80462-3",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "EZH2 variant-specific phosphorylation at Ser76 triggers epigenetic reprogramming in cardiac hypertrophy",
-   "url": "https://doi.org/10.1038/s41467-026-80480-1",
    "first_seen": "2026-12-16"
   },
   {
@@ -1341,133 +1443,218 @@
   },
   {
    "source": "Nature Communications",
-   "title": "Freezing guides crystallographic orientation",
-   "url": "https://doi.org/10.1038/s41467-026-80413-y",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Task-evoked multimodal wearable sensing for community-based cognitive impairment assessment",
-   "url": "https://doi.org/10.1038/s41467-026-80120-8",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Neural reconstruction of an event’s prior temporal context",
-   "url": "https://doi.org/10.1038/s41467-026-81121-3",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Addendum: IL1R1+ cancer-associated fibroblasts drive tumor development and immunosuppression in colorectal cancer",
-   "url": "https://doi.org/10.1038/s41467-026-79138-9",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Interfacial water heterogeneity governs hydrogen evolution",
-   "url": "https://doi.org/10.1038/s41467-026-81093-4",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "The molecular bases underpinning activating KIR2DS receptor reactivity towards peptide-HLA-C ligands",
-   "url": "https://doi.org/10.1038/s41467-026-80385-z",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Ultrasonic amygdala modulation promotes calmer responses and adaptive decisions under threat",
-   "url": "https://doi.org/10.1038/s41467-026-80657-8",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Intrinsically waterproof high resolution bioinspired magnetic cilium sensor for underwater flow perception",
-   "url": "https://doi.org/10.1038/s41467-026-80572-y",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "A framework for predictable degradation and mechanical property loss in 3D-printed networks",
-   "url": "https://doi.org/10.1038/s41467-026-81048-9",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Single atom palladium mediated relayed electron transfer for high-efficiency photocatalytic hydrogen evolution",
-   "url": "https://doi.org/10.1038/s41467-026-81111-5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Engineering phase transitions with photoredox-driven nonequilibrium interactions for direct laser writing of biomolecular materials",
-   "url": "https://doi.org/10.1038/s41467-026-81153-9",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Toward a unified theory of vault function",
-   "url": "https://doi.org/10.1038/s41467-026-81176-2",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Spring green-up in northern ecosystems is delayed under milder drought conditions when frost and drought co-occur",
-   "url": "https://doi.org/10.1038/s41467-026-79709-w",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Iron spin crossover in ferropericlase and its effect on lower-mantle thermal conductivity",
-   "url": "https://doi.org/10.1038/s41467-026-80037-2",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Sunlight-driven closed-loop platform for simultaneous water remediation and microplastic management",
-   "url": "https://doi.org/10.1038/s41467-026-81092-5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Fermi gas of polar molecules in the Pauli-blocked regime",
-   "url": "https://doi.org/10.1038/s41467-026-80017-6",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Stage-specific regulation of the Plasmodium falciparum proteasome activity reveals adaptive rewiring in artemisinin resistance",
-   "url": "https://doi.org/10.1038/s41467-026-81112-4",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Martian molten silicate layer with low thermal conductivity reshapes core and mantle dynamics",
-   "url": "https://doi.org/10.1038/s41467-026-81146-8",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Room-temperature synthesis of B,N-multi-resonance emitters enabling high-performance, BT.2020-green narrowband electroluminescence",
-   "url": "https://doi.org/10.1038/s41467-026-80344-8",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Mechanism for the initiation of pre-60S assembly",
-   "url": "https://doi.org/10.1038/s41467-026-81200-5",
-   "first_seen": "2026-12-16"
-  },
-  {
-   "source": "Nature Communications",
    "title": "Geometry-entropy-interaction coupling enables halide homogenization of bromide-rich wide-bandgap perovskites for high-performance tandem solar cells",
    "url": "https://doi.org/10.1038/s41467-026-80470-3",
    "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "How space-based solar power reshapes land-constrained renewable electricity systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129533",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Editorial Board",
+   "url": "https://doi.org/10.1016/s0306-2619(26)02261-0",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Rational architecture of multilayer phage immunity in Escherichia coli for broad-spectrum phage resistance in production chassis",
+   "url": "https://doi.org/10.1038/s41467-026-80397-9",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Synthesis of molecular 3-ravel and Solomon cage",
+   "url": "https://doi.org/10.1038/s41467-026-80625-2",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Microbial iron metabolism couples abiotic oxidation to plastic biodegradation",
+   "url": "https://doi.org/10.1038/s41467-026-81071-w",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Stimulus-driven thermodynamic shifts and geometric reorganization in mouse primary visual cortex",
+   "url": "https://doi.org/10.1038/s41467-026-80341-x",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "PRX65-dependent ROS homeostasis promotes VGD1 secretion to maintain pollen tube integrity and heat resilience in Arabidopsis",
+   "url": "https://doi.org/10.1038/s41467-026-80489-6",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Long-term expandable fish adipocytic cell line enables production of cultivated fat with customizable omega-3 lipids",
+   "url": "https://doi.org/10.1038/s41467-026-80432-9",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Alternative splicing in a coral during heat stress acclimation and recovery",
+   "url": "https://doi.org/10.1038/s41467-026-80515-7",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Improved UsnRNP assembly compensates for Spinal Muscular Atrophy-causing SMNE134K loss-of-function",
+   "url": "https://doi.org/10.1038/s41467-026-80755-7",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Data-driven bioinspired design of energy-efficient membrane modules",
+   "url": "https://doi.org/10.1038/s41467-026-80403-0",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "AXL-dependent phase separation of UPF1 promotes G3BP1 condensation to suppress the viral immune response in mice",
+   "url": "https://doi.org/10.1038/s41467-026-81186-0",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Endogenous cell competition kills pathogenic de novo mutant cells but declines under pH stress",
+   "url": "https://doi.org/10.1038/s41467-026-80065-y",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Generalized saddle-node ghosts and their composite structures in dynamical systems",
+   "url": "https://doi.org/10.1038/s41467-026-79676-2",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Geographic alignment of biodiversity impacts and dependencies in global equity portfolios",
+   "url": "https://doi.org/10.1038/s41467-026-80168-6",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Biological pacemaker enables device-free rhythm restoration and rescue of syncope-like episodes",
+   "url": "https://doi.org/10.1038/s41467-026-79370-3",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Potential-induced in situ restructuring of high-entropy single atoms into multimetallic clusters boosts nitrate reduction",
+   "url": "https://doi.org/10.1038/s41467-026-81192-2",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Rethinking nanofiltration membrane design for lithium extraction from aqueous sources",
+   "url": "https://doi.org/10.1038/s41467-026-80434-7",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Time-resolved spectroscopic observation of energy transfer from chlorophyll Soret to carotenoid S2 state in photosystem-I",
+   "url": "https://doi.org/10.1038/s41467-026-79892-w",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Global Response of the Magnetosphere to an extreme Hot Flow Anomaly",
+   "url": "https://doi.org/10.1038/s41467-026-81109-z",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Global expansion of reclamation-based aquaculture pond clusters over the past four decades",
+   "url": "https://doi.org/10.1038/s41467-026-80483-y",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "CD9 identifies and regulates a functional subset of T follicular helper cells, optimizing antibody responses during murine infection",
+   "url": "https://doi.org/10.1038/s41467-026-80192-6",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Hadal trenches as tectonic bioreactors: linking microbial ecosystems to Earth-system cycling",
+   "url": "https://doi.org/10.1038/s41467-026-81182-4",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Noise in the analog programmable-photonic computation model",
+   "url": "https://doi.org/10.1038/s41467-026-80548-y",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A late cytoplasmic surveillance pathway ensures ribosome integrity",
+   "url": "https://doi.org/10.1038/s41467-026-80495-8",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Shielding anode with dense hydrogen-bond network for stable seawater electrolysis",
+   "url": "https://doi.org/10.1038/s41467-026-80731-1",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Infrastructure reach and capacity pressure in sub-Saharan Africa’s future urban expansion",
+   "url": "https://doi.org/10.1038/s41467-026-80696-1",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Interlocked Ru–Si glass heterointerface enables ampere-level acidic nitrate-to-ammonia electroreduction with unity Faradaic efficiency",
+   "url": "https://doi.org/10.1038/s41467-026-80174-8",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "I wonder: apical or basolateral? Differential pre-invasion tropism of generalist and human-adapted Salmonella serovars",
+   "url": "https://doi.org/10.1038/s41467-026-81189-x",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
+   "url": "https://doi.org/10.1038/s41467-026-80713-3",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: A lung-selective delivery of mRNA encoding broadly neutralizing antibody against SARS-CoV-2 infection",
+   "url": "https://doi.org/10.1038/s41467-026-80451-6",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Mesoporous ruthenium titanium oxide solid solution with efficient three phase reaction interface for water electrolysis",
+   "url": "https://doi.org/10.1038/s41467-026-79626-y",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Rapid hydrogen generation from undiluted hydrous hydrazine using PtNi-decorated rhenium catalysts for on-demand supply",
+   "url": "https://doi.org/10.1038/s41467-026-81172-6",
+   "first_seen": "2026-12-16"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Flash annealing boosts piezoelectricity of PVDF-TrFE",
+   "url": "https://doi.org/10.1038/s41467-026-81063-w",
+   "first_seen": "2026-12-16"
   }
  ],
- "pending_abstract": 81,
+ "pending_abstract": 82,
  "runs_utc": [
-  "2026-12-16T00:59:57+00:00"
+  "2026-12-16T00:59:57+00:00",
+  "2026-12-16T15:53:55+00:00"
  ]
 }
