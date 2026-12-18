@@ -1,45 +1,45 @@
 {
- "date": "2026-12-17",
- "generated_utc": "2026-12-17T11:33:06+00:00",
+ "date": "2026-12-18",
+ "generated_utc": "2026-12-18T11:05:56+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-13",
-   "2026-12-17"
+   "2026-12-14",
+   "2026-12-18"
   ],
   "journal_doi_created": [
-   "2026-12-11",
-   "2026-12-17"
+   "2026-12-12",
+   "2026-12-18"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 123,
+   "in_window": 136,
    "new": 34,
    "candidates": 2
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 95,
-   "new": 26,
-   "candidates": 2
+   "in_window": 102,
+   "new": 25,
+   "candidates": 1
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 95,
-   "new": 26,
-   "candidates": 1
+   "in_window": 101,
+   "new": 21,
+   "candidates": 0
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
    "in_window": 4,
-   "new": 1,
+   "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -47,8 +47,8 @@
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 1,
-   "new": 0,
+   "in_window": 3,
+   "new": 2,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -56,8 +56,8 @@
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 60,
-   "new": 8,
+   "in_window": 52,
+   "new": 4,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -74,10 +74,10 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 294,
-   "new": 32,
+   "in_window": 322,
+   "new": 71,
    "candidates": 0,
-   "new_with_abstract": 25
+   "new_with_abstract": 37
   },
   {
    "source": "Nature Rev. EE",
@@ -92,180 +92,117 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.27225",
+   "key": "arxiv:2612.29390",
    "source": "arXiv",
-   "id": "2612.27225",
-   "title": "Co-Design Games: Strategic Interaction in Compositional, Multi-Objective, Multi-Stakeholder Design",
-   "abstract": "Engineered systems such as mobility networks, power systems, ports and data centers are designed by several companies or teams, each choosing some components and pursuing its own goals. Monotone co-design models such a system as an interconnection of design problems, with a single designer interested only in system-level performance. We introduce co-design games, which add to a co-design diagram the players who design its components, the functionalities and resources that interest each player, and a requirement of the environment. The players must meet the requirement together while their interests may conflict. An auxiliary player fixes the values that the players leave open, such as the total cost of a contract, by an auxiliary strategy that is part of the game. The resulting design game has outcomes in partially ordered sets, and its Nash equilibria under a given auxiliary strategy are the designs on which the players can settle. These equilibria differ in general from the best designs for the system. Deciding whether an equilibrium exists is NP-hard, yet a co-design query returns equilibria when a single player sets each value of interest. Co-design games compose in series, in parallel and in feedback. We give sufficient conditions, each needed, under which their equilibria restrict to the components and compose from them. On an unmanned aerial vehicle for deliveries that four parties design for a customer, in 81 games that differ in what the parties want, the cheapest design is an equilibrium in only 3 when the auxiliary strategy pays each part at cost, and in 9 when it passes the whole surplus of the customer to a supplier. A design whose parts cost twice as much is an equilibrium in all 81 under both auxiliary strategies. The results indicate that the design that a system reaches depends on who designs each component, on what the parties want and on the auxiliary strategy.",
+   "id": "2612.29390",
+   "title": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+   "abstract": "Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill. Above an engine's cache-disabled (all-miss) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under FCFS scheduling above this rate, a 1-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30/30 initial 7B/8B runs; 8/8 on a 48 GB A40), multiplying median session latency by at least $20.8$-$35.4\\times$ where reached and uncached prefill tokens by $9.5$-$25.9\\times$. Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput across A100 and A40 runs, and on 4-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits cease and queues grow linearly. Fine post-surge cuts on SGLang localize the received-load recovery boundary to $1.0055\\times$ the all-miss rate ($[0.9709, 1.0371]$), matching $1.019$ from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30/30 runs) or shedding, and a mid-overload pausing cap restored hits across A100, A40, and 4/4 TP4 32B runs, while shedding and parking yielded higher on-time goodput. Under processor sharing in the model, a pool-sized non-pausing cap $n^*$ eliminates collapse at all rates and stabilizes queues below a closed-form rate. Across four A100 replicas, load-aware escape routing cascaded a 400-session surge to all 4 replicas (3/3), inflating median latency $13.7\\times$ and uncached prefill $7.8\\times$ over per-replica caps that kept hits cluster-wide (3/3); in our $R$-replica model, pooled per-replica $n^*$ gating eliminates collapse at all rates.",
    "authors": [
     {
-     "name": "Yujun Huang",
+     "name": "Akshat Valse",
      "affiliations": []
     },
     {
-     "name": "Meshal Alharbi",
+     "name": "Mahdi Samani",
      "affiliations": []
     },
     {
-     "name": "Gioele Zardini",
+     "name": "Ali Jannesari",
      "affiliations": []
     }
    ],
    "categories": [
-    "cs.GT",
-    "eess.SY"
-   ],
-   "primary_category": "cs.GT",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.27225",
-   "matched_terms": [
-    "data centers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Co-Design Games: Strategic Interaction in Compositional, Multi-Objective, Multi-Stakeholder Design Yujun Huang Meshal Alharbi Gioele Zardini † † thanks: The authors are with the Laboratory for Information & Decision Systems, Massachusetts Institute of Technology, Cambridge, MA 02139 USA, {yujun233,meshal,gzardini}@mit.edu. The theory of co-design games was formalized in Lean 4, which we also used to verify the main numerical results of the case study. Abstract Engineered systems such as mobility networks, power systems, ports and data centers are designed by several companies or teams, each choosing some components and pursuing its own goals. Monotone co-design models such a system as an interconnection of design problems, with a single designer interested only in system-level performance. We introduce co-design games, which add to a co-design diagram the players who design its components, the functionalities and resources that interest each player, and a requirement of the environment. The players must meet the requirement together while their interests may conflict. An auxiliary player fixes the values that the players leave open, such as the total cost of a contract, by an auxiliary strategy that is part of the game. The resulting design game has outcomes in partially ordered sets, and its Nash equilibria under a given auxiliary strategy are the designs on which the players can settle. These equilibria differ in general from the best designs for the system. Deciding whether an equilibrium exists is NP-hard, yet a co-design query returns equilibria when a single player sets each value of interest. Co-design games compose in series, in parallel and in feedback. We give sufficient conditions, each needed, under which their equilibria restrict to the components and compose from them. On an unmanned aerial vehicle for deliveries that four parties design for a customer, in 81 81 games that differ in what the parties want, the cheapest design is an equilibrium in only 3 3 when the auxiliary strategy pays each part at cost, and in 9 9 when it passes the whole surplus of the customer to a supplier. A design whose parts cost twice as much is an equilibrium in all 81 81 under both auxiliary strategies. The results indicate that the design that a system reaches depends on who designs each component, on what the parties want and on the auxiliary strategy. Contents 1 Introduction 1.1 Related work 1.1.1 Monotone co-design 1.1.2 Games with partially ordered outcomes an"
-  },
-  {
-   "key": "arxiv:2612.26067",
-   "source": "arXiv",
-   "id": "2612.26067",
-   "title": "Equilibrium-Aware Orchestration of Shared XR State over Programmable In-Network and Edge Computing",
-   "abstract": "Multi-user extended reality (XR) generates partially redundant shared-state updates that can be aggregated through programmable in-network computing (INC). The benefit of aggregation depends on where updates converge, the processing overhead, and the availability of programmable resources. INC execution also affects the edge workload and residual downlink (DL) deadline. We consider the joint orchestration of INC and edge resources under these constraints. We derive the conditions under which aggregation reduces network-stage latency and formulate contention among shared entities as an exact-potential game. We establish finite convergence of strict better responses and a sufficient condition for context feasibility. Our approach combines equilibrium coordination and closed-form edge allocation with asynchronous multi-agent reinforcement learning for uplink (UL) and DL decisions. Our numerical results show that equilibrium coordination avoids context overload where uncoordinated execution exceeds capacity in $59.96\\%$ of slots. Asynchronous control reduces observed nominal costs, although the improvement under equilibrium coordination is not statistically significant after Holm adjustment. Equilibrium coordination provides unilateral stability but no statistically established cost advantage over capacity-feasible greedy coordination. Compared with MEC-only, our approach reduces mean DL energy by $41.6\\%$ while increasing mean end-to-end latency by $10.4\\%$, without a statistically significant cost difference.",
-   "authors": [
-    {
-     "name": "Ibrahim Aliyu",
-     "affiliations": []
-    },
-    {
-     "name": "Abubakar Isah",
-     "affiliations": []
-    },
-    {
-     "name": "Seungmin Oh",
-     "affiliations": []
-    },
-    {
-     "name": "Sangwon Oh",
-     "affiliations": []
-    },
-    {
-     "name": "Jinsul Kim",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.NI",
+    "cs.LG",
     "cs.DC",
-    "cs.GT"
+    "cs.PF"
    ],
-   "primary_category": "cs.NI",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.26067",
+   "primary_category": "cs.LG",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.29390",
    "matched_terms": [
-    "edge computing"
+    "gpu",
+    "llm"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Equilibrium-Aware Orchestration of Shared XR State over Programmable In-Network and Edge Computing Ibrahim Aliyu Abubakar Isah Seungmin Oh Sangwon Oh Jinsul Kim † † thanks: This work was supported in part by the Institute of Information & Communications Technology Planning & Evaluation (IITP)–ITRC (Information Technology Research Center) grant funded by the Korea government (MSIT) (IITP-2026-RS-2024-00437718, 50%) and in part by the IITP grant funded by the Korea government (MSIT) (RS-2025-00345030, Development of digital twin-based network failure prevention and operation management automation technology, 50%). Corresponding author: Jinsul Kim (email: jsworld@jnu.ac.kr). † † thanks: Ibrahim Aliyu, Abubakar Isah, Sangwon Oh, Seungmin Oh and Jinsul Kim are with the Intelligent Innovation G5-AICT Research Center, Department of Intelligent Electronics and Computer Engineering, Chonnam National University, Gwangju 61186, Republic of Korea. Abstract Multi-user extended reality (XR) generates partially redundant shared-state updates that can be aggregated through programmable in-network computing (INC). The benefit of aggregation depends on where updates converge, the processing overhead, and the availability of programmable resources. INC execution also affects the edge workload and residual downlink (DL) deadline. We consider the joint orchestration of INC and edge resources under these constraints. We derive the conditions under which aggregation reduces network-stage latency and formulate contention among shared entities as an exact-potential game. We establish finite convergence of strict better responses and a sufficient condition for context feasibility. Our approach combines equilibrium coordination and closed-form edge allocation with asynchronous multi-agent reinforcement learning for uplink (UL) and DL decisions. Our numerical results show that equilibrium coordination avoids context overload where uncoordinated execution exceeds capacity in 59.96 % 59.96\\% of slots. Asynchronous control reduces observed nominal costs, although the improvement under equilibrium coordination is not statistically significant after Holm adjustment. Equilibrium coordination provides unilateral stability but no statistically established cost advantage over capacity-feasible greedy coordination. Compared with MEC-only, our approach reduces mean DL energy by 41.6 % 41.6\\% while increasing mean end-to-end latency by 10.4 % 10.4\\% , without a statistically significant cost dif"
+   "affiliation_block": "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving Abstract Multi-turn LLM agents resend growing contexts each turn, relying on GPU prefix caches to bypass redundant prefill compute. Above an engine’s cache-disabled ( all-miss ) throughput, steady-state service requires high KV-cache hit rates. On SGLang and vLLM under first-come-first-served (FCFS) scheduling above this rate, a one-minute surge of 200 sessions triggered persistent KV-cache thrashing almost devoid of hits to run end (30 of 30 initial 7B/8B runs; 8 of 8 on a 48 GB A40), multiplying median session latency by at least 20.8–35.4 × \\times where reached and uncached prefill tokens by 9.5–25.9 × \\times . Spreading those 200 sessions over 10 or 30 minutes still collapsed throughput (8 of 8, 8 of 8 on A100; 8 of 8, 8 of 8 on A40), and on four-GPU TP4 32B all 8 surge runs lost hits (5 meeting its queue-growth rule), whereas baselines kept hits. In an FCFS/LRU queueing model, we prove the stability threshold equals all-miss capacity regardless of hit cost: below it follow-ups hit; above it hits eventually cease and queues grow linearly. Fine post-surge cuts on default SGLang localize the received-load recovery boundary to 1.0055 times the all-miss rate ([0.9709, 1.0371]), matching 1.019 from measured deep-queue speed. Bounding concurrent sessions prevented thrashing via lossless queuing (30 of 30 runs) or shedding, and a mid-overload pausing cap restored hits (9 of 9 on A100; 7 of 7 valid runs of 8 and 8 of 8 on A40; 4 of 4 on TP4 32B), while shedding and parking achieved higher on-time goodput. Under processor sharing in the model, a pool-sized non-pausing cap n ∗ n^{*} eliminates collapse at all rates and stabilizes queues below a closed-form rate (keeping hits at 1.15 times the all-miss rate and bounding queues in 2 of 4 A100 and 8 of 8 A40 runs). Across four A100 replicas, load-aware escape routing cascaded a 400-session surge to all 4 of 4 replicas (3 of 3), inflating median latency 13.7 × 13.7\\times and uncached prefill 7.8 × 7.8\\times over per-replica caps that kept hits cluster-wide (3 of 3); in our R R -replica model, pooled per-replica n ∗ n^{*} gating eliminates collapse at every rate. Akshat Valse Mahdi Samani Ali Jannesari Department of Computer Science Department of Computer Science Department of Computer Science Iowa State University Iowa State University Iowa State University avalse@iastate.edu msamani@iastate.edu jannesar@iastate.edu \\icml@noticeprint"
   },
   {
-   "key": "arxiv:2612.25954",
+   "key": "arxiv:2612.28933",
    "source": "arXiv",
-   "id": "2612.25954",
-   "title": "Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion",
-   "abstract": "One approach to verifying how AI compute is used is compute accounting: evidence that a datacenter's accelerators (e.g., GPUs) do only what their operator declares. Cloud customers, decentralised compute networks and parties who sign agreements on AI compute may all want such evidence. Two software-only checks have been proposed. Memory exhaustion times random challenges that an honest accelerator answers by reading its memory, to show that the memory holds only the declared workload. Link exhaustion fills the link into the accelerator with data from the auditor, to leave little bandwidth for bringing in hidden work. The original proposals come without an analysis of their false-positive and false-negative rates. We give a general model of timed memory challenges covering both checks. For each way an adversary may hold the memory, such as in slower storage, compressed, or recomputed on demand, the model lets a challenge state a lower bound on how long a correct answer takes. We show that, when delays have known bounds, a simple deadline test never rejects an honest operator and is optimal against the worst-case adversary, and that challenges at unpredictable times extend detection to part-time cheating. We then analyse concrete challenges for memory and link exhaustion, giving conditions under which they detect missing memory. On an H100 server, timing on the GPU detected offloading of as little as 1% of the data to host memory; timing from another machine was less reliable. An adversary that recomputed cheaply computable data could sometimes evade detection, so guarantees must depend on the hardware's limits and on stored data that is costly to recompute.",
+   "id": "2612.28933",
+   "title": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework",
+   "abstract": "The rapid expansion of hyperscale artificial intelligence (AI) data centers is creating coupled challenges across facility operation, electric-grid interaction, environmental sustainability, and cyber-physical security. This paper presents a systematic review of this coupled problem using a documented search and screening protocol. The evidence is organized into four domains: operational infrastructure, grid and energy interaction, environmental sustainability, and cyber-physical security. Across these domains, the review identifies recurring constraints associated with high rack power density and cooling, reliability and infrastructure scaling, fast and concentrated electrical demand, interconnection and renewable-energy mismatch, water and lifecycle carbon impacts, hardware turnover, and the convergence of information technology and operational technology. To address this coordination problem, an Integrated Multi-Domain Data Center framework (IMD-DC) is proposed. IMD-DC combines multi-domain monitoring, domain-specific candidate interventions, cross-domain admissibility screening, external policy and operational constraints, and post-action performance verification within a closed-loop supervisory structure. The framework is intended to support facility-level decisions without assuming that improvement in one domain produces a system-level benefit. The review further examines future developments that may reshape these interactions, including advances in accelerator and semiconductor efficiency, lower-cost computing, large-scale renewable-energy deployment, energy-storage technologies, cooling systems, grid-interactive operation, and emerging infrastructure and security technologies.",
    "authors": [
     {
-     "name": "Luca Zanolini",
+     "name": "Md Fazley Rafy",
      "affiliations": []
     },
     {
-     "name": "Pascal Berrang",
+     "name": "Muhammad Imran Hossain",
      "affiliations": []
     },
     {
-     "name": "Wayne Tee",
+     "name": "Md. Salehin Seyam",
      "affiliations": []
     },
     {
-     "name": "Davide Crapis",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.CR",
-    "cs.CY",
-    "cs.DC"
-   ],
-   "primary_category": "cs.CR",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.25954",
-   "matched_terms": [
-    "datacenter"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Resource Accounting for AI Verification: A Model of Memory and Link Exhaustion Luca Zanolini Affiliation: Independent researcher Email: lucazanolini1992@gmail.com Pascal Berrang Affiliation: Singapore AI Safety Hub (SASH) Email: pascal@aisafety.sg Wayne Tee Affiliation: Singapore AI Safety Hub (SASH) Email: wayne@aisafety.sg Davide Crapis Affiliation: dAI Team, Ethereum Foundation Email: davide.crapis@ethereum.org Abstract One approach to verifying how AI compute is used is compute accounting: evidence that a datacenter’s accelerators (e.g., GPUs) do only what their operator declares. Cloud customers, decentralised compute networks and parties who sign agreements on AI compute may all want such evidence. Two software-only checks have been proposed. Memory exhaustion times random challenges that an honest accelerator answers by reading its memory, to show that the memory holds only the declared workload. Link exhaustion fills the link into the accelerator with data from the auditor, to leave little bandwidth for bringing in hidden work. The original proposals come without an analysis of their false-positive and false-negative rates. We give a general model of timed memory challenges covering both checks. For each way an adversary may hold the memory, such as in slower storage, compressed, or recomputed on demand, the model lets a challenge state a lower bound on how long a correct answer takes. We show that, when delays have known bounds, a simple deadline test never rejects an honest operator and is optimal against the worst-case adversary, and that challenges at unpredictable times extend detection to part-time cheating. We then analyse concrete challenges for memory and link exhaustion, giving conditions under which they detect missing memory. On an H100 server, timing on the GPU detected offloading of as little as 1% of the data to host memory; timing from another machine was less reliable. An adversary that recomputed cheaply computable data could sometimes evade detection, so guarantees must depend on the hardware’s limits and on stored data that is costly to recompute."
-  },
-  {
-   "key": "arxiv:2612.25679",
-   "source": "arXiv",
-   "id": "2612.25679",
-   "title": "DiffCoSAR: Forward-Consistent Multi-Bounce Discrete Adjoints for Wideband Coherent SAR Electromagnetic Parameter Inversion",
-   "abstract": "Recovering spatially varying electromagnetic (EM) material parameters of complex 3-D targets directly from coherent synthetic aperture radar (SAR) imagery supports radar target characterization, signature prediction, and material-aware scene modeling. However, existing differentiable EM solvers typically stop at scattered fields or near-field channels, whereas differentiable SAR renderers rely on intensity approximations or neural surrogates instead of differentiating the full wideband coherent imaging chain. We present \\textit{DiffCoSAR}, a self-contained differentiable shooting-and-bouncing-ray physical optics (SBR--PO) framework that couples 1- and 2-bounce layered scattering, wideband optical-path echo synthesis, range compression, and time-domain backprojection with exact, forward-consistent discrete adjoints and material Jacobian--vector products. Using shared quadrature moments on a GPU-resident path tape, a 3-frequency broadband dispersion expansion, and a matrix-free Robust Truncated Gauss--Newton (RS-TGN) solver, DiffCoSAR achieves double-precision adjoint consistency ($\\le 4.14\\times 10^{-15}$) and a $6.28\\times$ runtime speedup. Validation against independent 2-D method-of-moments and 3-D Aden--Kerker Mie full-wave references, three complex armored vehicles, and multi-view cluttered benchmarks yields sub-millimeter coating thickness recovery ($1.22\\%$ on a 3-D coated sphere; $2.04\\%$ global and $0.09\\%$ on thick turret absorbers), $51.48/49.85$\\,dB withheld HH/VV PSNR, and quantifies X-band identifiability, pose-accuracy, and measured-SAR operating boundaries.",
-   "authors": [
-    {
-     "name": "Shuo Wang",
+     "name": "Whashak Faeid",
      "affiliations": []
     },
     {
-     "name": "Dayong Tian",
-     "affiliations": []
-    },
-    {
-     "name": "Xiaoyang Li",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-16",
-   "url": "https://arxiv.org/abs/2612.25679",
-   "matched_terms": [
-    "gpu"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "DiffCoSAR: Forward-Consistent Multi-Bounce Discrete Adjoints for Wideband Coherent SAR Electromagnetic Parameter Inversion Shuo Wang Dayong Tian and Xiaoyang Li † † thanks: (Corresponding author: Dayong Tian.) † † thanks: Shuo Wang, Dayong Tian, and Xiaoyang Li are with the School of Electronics and Information, Northwestern Polytechnical University, Xi’an 710129, China (e-mail: wshuo@mail.nwpu.edu.cn; dayong.tian@nwpu.edu.cn; lixiaoyang@nwpu.edu.cn). Abstract Recovering spatially varying electromagnetic (EM) material parameters of complex 3-D targets directly from coherent synthetic aperture radar (SAR) imagery supports radar target characterization, signature prediction, and material-aware scene modeling. However, existing differentiable EM solvers typically stop at scattered fields or near-field channels, whereas differentiable SAR renderers rely on intensity approximations or neural surrogates instead of differentiating the full wideband coherent imaging chain. We present DiffCoSAR , a self-contained differentiable shooting-and-bouncing-ray physical optics (SBR–PO) framework that couples 1- and 2-bounce layered scattering, wideband optical-path echo synthesis, range compression, and time-domain backprojection with exact, forward-consistent discrete adjoints and material Jacobian–vector products. Using shared quadrature moments on a GPU-resident path tape, a 3-frequency broadband dispersion expansion, and a matrix-free Robust Truncated Gauss–Newton (RS-TGN) solver, DiffCoSAR achieves double-precision adjoint consistency ( ≤ 4.14 × 10 − 15 \\leq 4.14\\times 10^{-15} ) and a 6.28 × 6.28\\times runtime speedup. Validation against independent 2-D method-of-moments and 3-D Aden–Kerker Mie full-wave references, three complex armored vehicles, and multi-view cluttered benchmarks yields sub-millimeter coating thickness recovery ( 1.22 % 1.22\\% on a 3-D coated sphere; 2.04 % 2.04\\% global and 0.09 % 0.09\\% on thick turret absorbers), 51.48 / 49.85 51.48/49.85 dB withheld HH/VV PSNR, and quantifies X-band identifiability, pose-accuracy, and measured-SAR operating boundaries. Index Terms: Backprojection, coherent ray tracing, differentiable SAR, discrete adjoint, electromagnetic parameter inversion, shooting and bouncing rays (SBR)."
-  },
-  {
-   "key": "arxiv:2612.25639",
-   "source": "arXiv",
-   "id": "2612.25639",
-   "title": "Automated Space Mission Design via Agentic Loops",
-   "abstract": "Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a failure, engineers must decide where it comes from and what to revise, spanning from the adopted dynamics model to algorithms and associated parameters. This paper presents a framework in which a large language model (LLM)-based coding agent proposes these revisions, orchestrates the existing design tools, and revises the planner or writes its own analysis code when they fall short, while an independent verification module evaluates every nominal trajectory candidate against unchanged acceptance criteria. The framework is demonstrated on three challenging problems: an elliptic-orbit rendezvous, an Earth--Moon low-energy transfer, and a segment of Europa Clipper's multi-flyby moon tour. For all three cases, the proposed framework reproducibly reaches a trajectory that satisfies the mission requirements without the intervention of human decision-making. By turning labor-intensive mission design revision into a closed-loop agentic workflow, this framework opens a path toward space mission design at scale.",
-   "authors": [
-    {
-     "name": "Yuji Takubo",
-     "affiliations": []
-    },
-    {
-     "name": "Simone D'Amico",
+     "name": "Syed Mithun Ali",
      "affiliations": []
     }
    ],
    "categories": [
     "eess.SY",
-    "cs.AI",
-    "math.OC"
+    "cs.CY"
    ],
    "primary_category": "eess.SY",
-   "date": "2026-12-15",
-   "url": "https://arxiv.org/abs/2612.25639",
+   "date": "2026-12-17",
+   "url": "https://arxiv.org/abs/2612.28933",
    "matched_terms": [
-    "large language model",
-    "llm"
+    "data center",
+    "data centers",
+    "hyperscale"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Automated Space Mission Design via Agentic Loops Yuji Takubo † † thanks: Ph.D. Candidate, Dept. of Aeronautics and Astronautics, Stanford University, Stanford, CA 94305 Simone D’Amico † † thanks: Associate Professor, Dept. of Aeronautics and Astronautics, Stanford University, Stanford, CA 94305. AAS Fellow, AIAA Fellow Abstract Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a failure, engineers must decide where it comes from and what to revise, spanning from the adopted dynamics model to algorithms and associated parameters. This paper presents a framework in which a large language model (LLM)-based coding agent proposes these revisions, orchestrates the existing design tools, and revises the planner or writes its own analysis code when they fall short, while an independent verification module evaluates every nominal trajectory candidate against unchanged acceptance criteria. The framework is demonstrated on three challenging problems: an elliptic-orbit rendezvous, an Earth–Moon low-energy transfer, and a segment of Europa Clipper’s multi-flyby moon tour. For all three cases, the proposed framework reproducibly reaches a trajectory that satisfies the mission requirements without the intervention of human decision-making. By turning labor-intensive mission design revision into a closed-loop agentic workflow, this framework opens a path toward space mission design at scale."
+   "affiliation_block": "Sustainable and Resilient Hyperscale AI Data Centers: A Systematic Review and Integrated Multi-Domain Framework Md Fazley Rafy Affiliation: Department of Computer Science, West Virginia University, Morgantown, 26506, WV, USA Muhammad Imran Hossain Affiliation: Lane Department of Computer Science and Electrical Engineering, West Virginia University, Morgantown, 26506, WV, USA Md. Salehin Seyam Affiliation: Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology, Dhaka, 1000, Bangladesh Whashak Faeid Affiliation: Department of Industrial and Systems Engineering, North Carolina State University, Raleigh, 27695, NC, USA Syed Mithun Ali Email: mithun@ipe.buet.ac.bd Corresponding author: Corresponding author. Affiliation: Department of Industrial and Production Engineering, Bangladesh University of Engineering and Technology, Dhaka, 1000, Bangladesh Abstract The rapid expansion of hyperscale artificial intelligence (AI) data centers is creating coupled challenges across facility operation, electric-grid interaction, environmental sustainability, and cyber-physical security. These challenges are often studied independently even though the underlying infrastructure is shared and an intervention in one domain can alter conditions in another. This paper presents a systematic review of this coupled problem using a documented search and screening protocol. A total of 1,509 records published between January 2015 and June 2026 were screened, from which 155 sources spanning peer-reviewed literature, national laboratory and agency reports, standards, and regulatory instruments were retained and appraised. The evidence is organized into four domains: operational infrastructure, grid and energy interaction, environmental sustainability, and cyber-physical security. Across these domains, the review identifies recurring constraints associated with high rack power density and cooling, reliability and infrastructure scaling, fast and concentrated electrical demand, interconnection and renewable-energy mismatch, water and lifecycle carbon impacts, hardware turnover, and the convergence of information technology and operational technology. The synthesis shows that these constraints are interdependent; actions that improve cooling, workload utilization, grid flexibility, environmental performance, or centralized control can create secondary effects outside their initiating domain. To address this coordination problem, an Integrated "
+  },
+  {
+   "key": "arxiv:2612.27644",
+   "source": "arXiv",
+   "id": "2612.27644",
+   "title": "Digital Twins for Chemical Engineering Research, Education, and Outreach",
+   "abstract": "We present a perspective on what digital twins are and how they can serve chemical engineering research, education, and outreach. We view a digital twin as a virtual replica of a physical system that provides an immersive experience of its behavior, as a flight simulator does for an aircraft, and that can be used offline or connected to online data. We outline the key interconnected elements of a digital twin: data, physics, decisions, visualization, and inference. We argue that visualization is a central element of a digital twin that enables a realistic, interactive, 3D rendering of the system that is driven by a physical model and by data; inference is also a key element, as this extends visualization to variables that cannot be observed (e.g., internal states). Because a twin integrates these elements in a single object that can be examined at several scales (e.g., from molecular to equipment and to process scales), it also fosters systems thinking and multi-scale thinking. We emphasize that the creation of digital twins has been greatly facilitated by the emergence of large language models, which make it easier to generate, orchestrate, and validate visual renderings, physical models, algorithms, and interfaces that a twin requires. This allows practitioners and students to build twins, but we highlight that verification via engineering judgment and data is key to enable realism and consistency. We also highlight the synergy between digital twins and video games, in order to emphasize how twins are powerful tools that enable education and outreach. We describe the concept, philosophy, and workflow that we used to design a collection of twins with a state-of-the-art language model that connect different chemical engineering concepts and that target different uses and audiences.",
+   "authors": [
+    {
+     "name": "Victor M. Zavala",
+     "affiliations": []
+    },
+    {
+     "name": "Angan Mukherjee",
+     "affiliations": []
+    },
+    {
+     "name": "Joseph C. Flory",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY",
+    "cs.CY",
+    "cs.ET",
+    "cs.HC"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-16",
+   "url": "https://arxiv.org/abs/2612.27644",
+   "matched_terms": [
+    "large language models"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Victor M. Zavala † † thanks: Corresponding Author: victor.zavala@wisc.edu. Angan Mukherjee Joseph C. Flory Affiliation: Department of Chemical and Biological Engineering Affiliation: University of Wisconsin - Madison, 1415 Engineering Dr, Madison, WI 53706, USA Abstract We present a perspective on what digital twins are and how they can serve chemical engineering research, education, and outreach. We view a digital twin as a virtual replica of a physical system that provides an immersive experience of its behavior, as a flight simulator does for an aircraft, and that can be used off-line or connected to on-line data. We outline the key interconnected elements of a digital twin: data, physics, decisions, visualization, and inference. We argue that visualization is a central element of a digital twin that enables a realistic, interactive, 3D rendering of the system that is driven by a physical model and by data; inference is also a key element, as this extends visualization to variables that cannot be observed (e.g., internal states). Because a twin integrates these elements in a single object that can be examined at several scales (e.g., from molecular to equipment and to process scales), it also fosters systems thinking and multi-scale thinking. We emphasize that the creation of digital twins has been greatly facilitated by the emergence of large language models, which make it easier to generate, orchestrate, and validate visual renderings, physical models, algorithms, and interfaces that a twin requires. This allows practitioners and students to build twins, but we highlight that verification via engineering judgment and data is key to enable realism and consistency. We also highlight the synergy between digital twins and video games, in order to emphasize how twins are powerful tools that enable education and outreach. We describe the concept, philosophy, and workflow that we used to design a collection of twins with a state-of-the-art language model that connect different chemical engineering concepts and that target different uses and audiences. Keywords : digital twins; visualization; inference; systems thinking; large language models"
   }
  ],
  "title_only_final": [],
@@ -428,7 +365,7 @@
   },
   {
    "source": "Nature Energy",
-   "title": "Resilience implications of consumer control of energy resources",
+   "title": "Resilience implications of consumer energy resources control",
    "url": "https://doi.org/10.1038/s41560-026-02176-6",
    "first_seen": "2026-12-14"
   },
@@ -583,12 +520,6 @@
    "first_seen": "2026-12-16"
   },
   {
-   "source": "TSG",
-   "title": "Per-Phase Phasor Modeling of a Grid-Forming Hybrid Control Inverter for Dynamic Simulation of Distribution Systems",
-   "url": "https://doi.org/10.1109/tsg.2026.3763789",
-   "first_seen": "2026-12-17"
-  },
-  {
    "source": "Applied Energy",
    "title": "Safety-constrained temperature-flexible biogas digestion enabled scheduling for typhoon-resilient rural integrated energy systems",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129548",
@@ -620,12 +551,6 @@
   },
   {
    "source": "Applied Energy",
-   "title": "How multi-criteria aggregation methods shape green hydrogen site selection: A Brazilian case study",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129568",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Unlocking balcony photovoltaics: National-scale assessment of urban energy and carbon mitigation potential across 354 Chinese cities",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129596",
    "first_seen": "2026-12-17"
@@ -637,50 +562,248 @@
    "first_seen": "2026-12-17"
   },
   {
-   "source": "Nature Communications",
-   "title": "Cryo-EM structures of apo-actin:CARP complexes reveal a C-terminal insertion mechanism for rapid nucleotide exchange",
-   "url": "https://doi.org/10.1038/s41467-026-81143-x",
-   "first_seen": "2026-12-17"
+   "source": "TPWRS",
+   "title": "Toward Chance Constrained Deep Learning for Nonparametric Prediction Intervals in Renewable Power Systems",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3764731",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "TPWRS",
+   "title": "A Hybrid Preconditioner Design for the Biconjugate Gradient Stabilized Method in Solving Large-Scale Ill-Conditioned Power Flow Problems",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3764567",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "BEACON: Information-aware neural-physical battery modeling under low-rate sampling via compensation-aware parameter decoupling",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129577",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Conditional ordinal-risk portfolio screening for low-emission hydrogen integrating life-cycle performance, stakeholder priorities and deployment constraints",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129609",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Decision consistency enhancement for off-grid photovoltaic-hydrogen systems with multi-stack electrolyzers: An ensemble-based decision-focused learning approach",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129573",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Distribution system operator dispatch of competing virtual power plants for green hydrogen from surplus wind power",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129597",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
-   "url": "https://doi.org/10.1038/s41467-026-80715-1",
-   "first_seen": "2026-12-17"
+   "title": "Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films",
+   "url": "https://doi.org/10.1038/s41467-026-79814-w",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "Early-life losses under cleaner air scenarios: a multi-stage micro-simulation projection across 48 LMICs",
-   "url": "https://doi.org/10.1038/s41467-026-81098-z",
-   "first_seen": "2026-12-17"
+   "title": "Author Correction: Regulating adsorption selectivity by charge-polarized Auδ−-Cuδ+ site for stable glucose electrooxidation",
+   "url": "https://doi.org/10.1038/s41467-026-80455-2",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "Polyols regulate colloidal electrolytes to enhance high temperature performance of aqueous zinc metal batteries",
-   "url": "https://doi.org/10.1038/s41467-026-79955-y",
-   "first_seen": "2026-12-17"
+   "title": "The structure-function of Best4 and its regulation by glutamate dehydrogenase",
+   "url": "https://doi.org/10.1038/s41467-026-80324-y",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "Acetylsalicylic acid and ibuprofen as host-directed therapy for pulmonary tuberculosis: the SMA-TB phase 2 randomized trial",
-   "url": "https://doi.org/10.1038/s41467-026-79899-3",
-   "first_seen": "2026-12-17"
+   "title": "RBM15-dependent SBNO1 condensates regulate transcription during the mitosis-to-meiosis transition in spermatogenesis",
+   "url": "https://doi.org/10.1038/s41467-026-80333-x",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "Pembrolizumab and lenvatinib in aggressive variant or neuroendocrine prostate cancer: a phase II trial",
-   "url": "https://doi.org/10.1038/s41467-026-79956-x",
-   "first_seen": "2026-12-17"
+   "title": "Interfacial Distortion of Nanoprecipitates Enables Cryogenic Strength-Ductility Synergy in Complex Concentrated Alloy",
+   "url": "https://doi.org/10.1038/s41467-026-80673-8",
+   "first_seen": "2026-12-18"
   },
   {
    "source": "Nature Communications",
-   "title": "SorCS2 controls Wnt signaling homeostasis during neurodevelopment by regulating Ror2 activity and trafficking",
-   "url": "https://doi.org/10.1038/s41467-026-79938-z",
-   "first_seen": "2026-12-17"
+   "title": "The mountain blind spot in global land cover products",
+   "url": "https://doi.org/10.1038/s41467-026-81242-9",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Targeting of diazepam binding inhibitor reduces seizure in epilepsy and increases survival in glioma",
+   "url": "https://doi.org/10.1038/s41467-026-80406-x",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Targeting STK39 ameliorates cardiac remodeling by improving mitochondrial function through degradation of IFIT3",
+   "url": "https://doi.org/10.1038/s41467-026-80214-3",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Repeated marine heatwaves reorganize coral reefs for thermal resilience at the cost of diversity",
+   "url": "https://doi.org/10.1038/s41467-026-81180-6",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Trap-stabilized SnO2/MXene heterostructure for low-cost, durable and industrial-scale formate electrosynthesis",
+   "url": "https://doi.org/10.1038/s41467-026-80106-6",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "All-solution-processed tandem quantum-dot light-emitting diodes with exceptional efficiency and stability",
+   "url": "https://doi.org/10.1038/s41467-026-81151-x",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Photoredox-catalyzed 18F/19F-arene deoxyfluorination via traceless nucleofuges",
+   "url": "https://doi.org/10.1038/s41467-026-80611-8",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport",
+   "url": "https://doi.org/10.1038/s41467-026-81253-6",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Electroencephalographic activity patterns distinguish interdigitated default and frontoparietal networks",
+   "url": "https://doi.org/10.1038/s41467-026-81133-z",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "History-aware text representations for polymer property prediction from literature-derived records",
+   "url": "https://doi.org/10.1038/s41467-026-81103-5",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "EvoPlantMeth reveals DNA methylation patterns and functional relevance in plants through interpretable deep learning",
+   "url": "https://doi.org/10.1038/s41467-026-81150-y",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "A Shiga toxin-encoding prophage interferes with the induction of co-hosted prophages",
+   "url": "https://doi.org/10.1038/s41467-026-80418-7",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Dynamic hydration shell gating for precision separation of associated metal ion pairs",
+   "url": "https://doi.org/10.1038/s41467-026-80317-x",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Data-efficient and interpretable nanopore signal prediction via nucleobase-level mapping of atomic-level spatio-temporal translocation dynamics",
+   "url": "https://doi.org/10.1038/s41467-026-81234-9",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Polytetrafluoroethylene-inspired intrinsically moisture-resistant semiconductor for gas sensing",
+   "url": "https://doi.org/10.1038/s41467-026-80656-9",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+   "url": "https://doi.org/10.1038/s41467-026-80271-8",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Anthropogenic emissions amplify global soil moisture seasonality",
+   "url": "https://doi.org/10.1038/s41467-026-80370-6",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Adaptive restructuring of Plasmodium falciparum populations associated with malaria resurgence in Rwanda",
+   "url": "https://doi.org/10.1038/s41467-026-80698-z",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "3D genome remodeling during in vitro human hematopoietic development is linked to disease trait genetics",
+   "url": "https://doi.org/10.1038/s41467-026-80088-5",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Time-ordered impact stiffening and energy dissipation enable superior impact-resistant elastomers",
+   "url": "https://doi.org/10.1038/s41467-026-81231-y",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Engineered probiotic-mediated retinoic acid delivery for acne vulgaris treatment",
+   "url": "https://doi.org/10.1038/s41467-026-81139-7",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Extrinsic cues unlock cross-germ layer differentiation potential of CNS stem cells during regeneration",
+   "url": "https://doi.org/10.1038/s41467-026-80497-6",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Engineered nanobodies target endogenous digitalis-like substances to enhance antitumour immunity and inhibit metastasis in mice",
+   "url": "https://doi.org/10.1038/s41467-026-80072-z",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Marine silica cycle perturbations reflecting vigorous and variable ocean overturning during the early Paleogene Hothouse",
+   "url": "https://doi.org/10.1038/s41467-026-79930-7",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Room-temperature in situ phase transformation enables inorganic tin-based perovskite nanocrystals with enhanced photophysical properties",
+   "url": "https://doi.org/10.1038/s41467-026-79914-7",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "CD62L enrichment generates an early-memory CAR-T product with superior persistence and antimyeloma activity",
+   "url": "https://doi.org/10.1038/s41467-026-80574-w",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "The BRCA1- RAD51 axis regulates SCAI/REV3 dependent replication fork maintenance",
+   "url": "https://doi.org/10.1038/s41467-026-79912-9",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "4’-fluorouridine is a potent inhibitor of Oropouche virus in vitro and in animal infection models",
+   "url": "https://doi.org/10.1038/s41467-026-80529-1",
+   "first_seen": "2026-12-18"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Multi omics characterization of CDK4 and hTERT immortalized ovine satellite cells for cultivated meat",
+   "url": "https://doi.org/10.1038/s41467-026-80013-w",
+   "first_seen": "2026-12-18"
   }
  ],
- "pending_abstract": 68,
+ "pending_abstract": 99,
  "runs_utc": [
-  "2026-12-17T11:33:06+00:00"
+  "2026-12-18T11:05:56+00:00"
  ]
 }
