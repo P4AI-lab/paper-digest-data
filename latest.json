@@ -1,71 +1,71 @@
 {
- "date": "2026-12-25",
- "generated_utc": "2026-12-25T12:01:34+00:00",
+ "date": "2026-12-28",
+ "generated_utc": "2026-12-28T14:01:50+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-21",
-   "2026-12-25"
+   "2026-12-24",
+   "2026-12-28"
   ],
   "journal_doi_created": [
-   "2026-12-19",
-   "2026-12-25"
+   "2026-12-22",
+   "2026-12-28"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 106,
-   "new": 28,
-   "candidates": 3
+   "in_window": 23,
+   "new": 0,
+   "candidates": 0
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 111,
-   "new": 23,
-   "candidates": 4
+   "in_window": 15,
+   "new": 0,
+   "candidates": 0
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 93,
-   "new": 22,
-   "candidates": 1
+   "in_window": 18,
+   "new": 0,
+   "candidates": 0
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
    "in_window": 11,
-   "new": 8,
-   "candidates": 2,
-   "new_with_abstract": 1
+   "new": 3,
+   "candidates": 0,
+   "new_with_abstract": 2
   },
   {
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 9,
-   "new": 0,
+   "in_window": 7,
+   "new": 1,
    "candidates": 0,
-   "new_with_abstract": 0
+   "new_with_abstract": 1
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 44,
-   "new": 1,
-   "candidates": 0,
-   "new_with_abstract": 0
+   "in_window": 31,
+   "new": 11,
+   "candidates": 1,
+   "new_with_abstract": 2
   },
   {
    "source": "Nature Energy",
    "journal": "Nature Energy",
    "status": "ok",
-   "in_window": 2,
+   "in_window": 1,
    "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
@@ -74,7 +74,7 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 172,
+   "in_window": 51,
    "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
@@ -92,613 +92,238 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.40344",
-   "source": "arXiv",
-   "id": "2612.40344",
-   "title": "Mission-Time-Constrained SC3 Co-Design for the Internet of Embodied AI Agents",
-   "abstract": "In future emergency-response scenarios, embodied artificial intelligence (AI) agents are envisioned to perform rescue tasks. Given their limited individual capabilities, these agents need to form an Internet of Embodied AI Agents (IoA) to exchange information and cooperate. To establish such an IoA, an edge information hub (EIH) integrating communication and computing modules can connect the agents and perform mission-oriented inference, with an autonomous aerial vehicle (AAV) serving as a viable deployment platform in disaster areas. The agents and the EIH work synergistically to accomplish complex tasks, which can typically be modeled as the orchestration of multiple coupled sensing-communication-computing-control (SC3) closed loops. In practice, the limited time available for rescue imposes a finite control horizon, while the loops must share limited communication and computing resources. We therefore propose a mission-time-constrained SC3 co-design framework for the IoA. Specifically, we jointly optimize the cycle-time allocation, bandwidth allocation, EIH transmit power, computing frequency, and control estimation error covariances to minimize the mean finite-horizon linear quadratic regulator (LQR) cost. For fixed resource allocations, we derive a closed-form expression for the optimal cycle-time allocation and adopt a deterministic approximation of the ergodic rate. The resulting problem admits an equivalent inequality-based reformulation, which we solve using successive convex approximation (SCA). Simulation results under resource constraints demonstrate that the proposed co-design reduces the mean LQR cost by 24% on average compared with four benchmarks.",
-   "authors": [
-    {
-     "name": "Yueshan Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Jia Zhang",
-     "affiliations": []
-    },
-    {
-     "name": "Wei Feng",
-     "affiliations": []
-    },
-    {
-     "name": "Yongxu Zhu",
-     "affiliations": []
-    },
-    {
-     "name": "Yunfei Chen",
-     "affiliations": []
-    },
-    {
-     "name": "Ning Ge",
-     "affiliations": []
-    },
-    {
-     "name": "Tony Q. S. Quek",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.IT",
-    "eess.SY"
-   ],
-   "primary_category": "cs.IT",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40344",
-   "matched_terms": [
-    "computing resources"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Mission-Time-Constrained 𝐒𝐂 𝟑 {\\bf SC^{3}} Co-Design for the Internet of Embodied AI Agents Thanks: Yueshan Lin, Jia Zhang, Wei Feng, and Ning Ge are with the Department of Electronic Engineering, State Key Laboratory of Space Network and Communications, Tsinghua University, Beijing 100084, China (e-mail: lin-ys17@tsinghua.org.cn ; jia-zhang@tsinghua.edu.cn ; fengwei@tsinghua.edu.cn ; gening@tsinghua.edu.cn ). Thanks: Yongxu Zhu is with the National Mobile Communications Research Laboratory, Southeast University, Nanjing 210096, China, and also with Purple Mountain Laboratories, Nanjing 211111, China (e-mail: yongxu.zhu@seu.edu.cn ). Thanks: Yunfei Chen is with the Department of Engineering, Durham University, Durham DH1 3LE, U.K. (e-mail: yunfei.chen@durham.ac.uk ). Thanks: Tony Q. S. Quek is with the Singapore University of Technology and Design, Singapore 487372, and also with the Department of Electronic Engineering, Kyung Hee University, Yongin-si 17104, South Korea (e-mail: tonyquek@sutd.edu.sg ). Yueshan Lin Jia Zhang Wei Feng Yongxu Zhu Affiliation: Yunfei Chen, , Ning Ge, , and Tony Q. S. Quek, Abstract In future emergency-response scenarios, embodied artificial intelligence (AI) agents are envisioned to perform rescue tasks. Given their limited individual capabilities, these agents need to form an Internet of Embodied AI Agents (IoA) to exchange information and cooperate. To establish such an IoA, an edge information hub (EIH) integrating communication and computing modules can connect the agents and perform mission-oriented inference, with an autonomous aerial vehicle (AAV) serving as a viable deployment platform in disaster areas. The agents and the EIH work synergistically to accomplish complex tasks, which can typically be modeled as the orchestration of multiple coupled sensing-communication-computing-control ( 𝐒𝐂 𝟑 {\\bf SC^{3}} ) closed loops. In practice, the limited time available for rescue imposes a finite control horizon, while the loops must share limited communication and computing resources. We therefore propose a mission-time-constrained 𝐒𝐂 𝟑 {\\bf SC^{3}} co-design framework for the IoA. Specifically, we jointly optimize the cycle-time allocation, bandwidth allocation, EIH transmit power, computing frequency, and control estimation error covariances to minimize the mean finite-horizon linear quadratic regulator (LQR) cost. For fixed resource allocations, we derive a closed-form expression for the optimal cycle-time allocation and a"
-  },
-  {
-   "key": "arxiv:2612.40329",
-   "source": "arXiv",
-   "id": "2612.40329",
-   "title": "Dynamic Modeling of Bursty AI Training Workload of Data Centers for Grid Simulations",
-   "abstract": "Bursty power consumption during AI training poses emerging challenges to grid stability. This letter develops a mechanistic dynamic model linking AI model architecture, training hyperparameters, hardware, and parallelization strategies to IT power load trajectories through computation, communication, and resource contention. Complementing existing electrical-component-focused data center models, it is validated against real-world AI training datasets and demonstrated in electromagnetic transient (EMT) simulation.",
-   "authors": [
-    {
-     "name": "Jiaqi Ma",
-     "affiliations": []
-    },
-    {
-     "name": "Yuzhang Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Jiansheng Wang",
-     "affiliations": []
-    },
-    {
-     "name": "Wenqi Cui",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40329",
-   "matched_terms": [
-    "data center",
-    "data centers"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Dynamic Modeling of Bursty AI Training Workload of Data Centers for Grid Simulations Jiaqi Ma Yuzhang Lin Jiansheng Wang and Wenqi Cui Abstract Bursty power consumption during AI training poses emerging challenges to grid stability. This letter develops a mechanistic dynamic model linking AI model architecture, training hyperparameters, hardware, and parallelization strategies to IT power load trajectories through computation, communication, and resource contention. Complementing existing electrical-component-focused data center models, it is validated against real-world AI training datasets and demonstrated in electromagnetic transient (EMT) simulation. Index Terms: AI, data center, GPU power, dynamic modeling."
-  },
-  {
-   "key": "arxiv:2612.40118",
-   "source": "arXiv",
-   "id": "2612.40118",
-   "title": "Exploring the Patent Landscape of Data Center Power Technologies Using LLMs",
-   "abstract": "In this article, we look at why searching US patent databases is a daunting task for a university researcher, industry engineer, expert witness, investor or patent attorney, and how an AI tool can make it simple. Furthermore, in emerging areas such as data center power requirements/architectures, conference and journal publications seem to be a lagging indicator. The real frontier is in Patent filings by large scale data center developers. There seems to be real speed mismatch, the AI data center buildout is moving faster than any published review cycle. By the time a paper clears months of peer review, the architecture it describes is already two generations old and patents file in weeks. Furthermore, a single patent family can cover several topologies / control strategies, and packaging approaches in multiple independent claims. A paper usually gets one contribution, and this does not seem to work in academia in favor. It is therefore imperative that an easy-to-use patent search tool can be a real asset to many researchers and industry engineers alike. Our LLM-assisted Patent Search Pipeline (PSP) meets this need. It connects live to the USPTO, finds the right CPC code from plain words, downloads an entire technology area and answers any question about it in plain English, citing every patent it uses. It also separates independent from dependent claims and maps the companies and inventors behind them, so engineers without legal training can read the patent frontier as it forms.",
-   "authors": [
-    {
-     "name": "Jaiwin Mehta",
-     "affiliations": []
-    },
-    {
-     "name": "Prasad Enjeti",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SY",
-    "cs.DL",
-    "cs.IR"
-   ],
-   "primary_category": "eess.SY",
-   "date": "2026-12-24",
-   "url": "https://arxiv.org/abs/2612.40118",
-   "matched_terms": [
-    "data center"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(HTML version not available: HTTPError)"
-  },
-  {
-   "key": "arxiv:2612.40039",
-   "source": "arXiv",
-   "id": "2612.40039",
-   "title": "Marrying Delay-Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs",
-   "abstract": "Orthogonal time frequency space (OTFS) modulation has attracted significant interest as a waveform candidate for high-mobility wireless communications, owing to its ability to exploit the delay-Doppler channel structure for robust signal detection. As next-generation systems push toward virtualized radio access networks (vRAN) with stringent real-time processing constraints, the computational feasibility of OTFS receiver processing becomes as critical as its spectral performance. In this article, we examine the OTFS receiver pipeline from a computational perspective and compare it with conventional orthogonal frequency-division multiplexing (OFDM) under aligned time-frequency resources. We show that waveform structure fundamentally governs computation pattern: OFDM enables decoupled, symbol-level processing with low arithmetic intensity, while OTFS induces coupled, frame-level computation with high arithmetic intensity and inherent batching. Through complexity analysis and benchmarking across CPU and GPU platforms, we map waveform-induced computation patterns to hardware affinity and offer concrete guidelines for implementing real-time OTFS baseband processing in vRAN deployments.",
-   "authors": [
-    {
-     "name": "Chung-Hsuan Tung",
-     "affiliations": []
-    },
-    {
-     "name": "Junyao Zheng",
-     "affiliations": []
-    },
-    {
-     "name": "Shachar Kons",
-     "affiliations": []
-    },
-    {
-     "name": "Anton Monk",
-     "affiliations": []
-    },
-    {
-     "name": "Robert Calderbank",
-     "affiliations": []
-    },
-    {
-     "name": "Tingjun Chen",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "eess.SP",
-    "cs.DC"
-   ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.40039",
-   "matched_terms": [
-    "gpu",
-    "gpus"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Marrying Delay–Doppler Waveforms and Parallel Computing: Zak-OTFS on GPUs Chung-Hsuan Tung, Junyao Zheng, Shachar Kons, Anton Monk, Robert Calderbank, Tingjun Chen † † thanks: This work was supported in part by NSF under grants CNS-2211944, CCF-2342690, ECCS-2434131, CNS-2443137, CNS-2450567, and OAC-2503010, AFOSR under grants FA 8750-20-2-0504 and FA 9550-23-1-0249, ARO under Awards No.˜W911NF-26-2-A158 and W911NF-26-2-A165, and NVIDIA Academic Grants. C.-H.˜Tung, J.˜Zheng, R.˜Calderbank, and T.˜Chen are with the Department of Electrical and Computer Engineering, Duke University, Durham, NC 27708, USA (e-mail: {chunghsuan.tung, junyao.zheng, robert.calderbank, tingjun.chen}@duke.edu). S.˜Kons and A.˜Monk are with Cohere Technologies, San Jose, CA 95131, USA (e-mail: {shachar.kons, anton.monk}@cohere-tech.com). Abstract Orthogonal time frequency space (OTFS) modulation has attracted significant interest as a waveform candidate for high-mobility wireless communications, owing to its ability to exploit the delay-Doppler channel structure for robust signal detection. As next-generation systems push toward virtualized radio access networks (vRAN) with stringent real-time processing constraints, the computational feasibility of OTFS receiver processing becomes as critical as its spectral performance. In this article, we examine the OTFS receiver pipeline from a computational perspective and compare it with conventional orthogonal frequency-division multiplexing (OFDM) under aligned time–frequency resources. We show that waveform structure fundamentally governs computation pattern: OFDM enables decoupled, symbol-level processing with low arithmetic intensity, while OTFS induces coupled, frame-level computation with high arithmetic intensity and inherent batching. Through complexity analysis and benchmarking across CPU and GPU platforms, we map waveform-induced computation patterns to hardware affinity and offer concrete guidelines for implementing real-time OTFS baseband processing in vRAN deployments. Index Terms: Zak-OTFS, Real-time Signal Processing, GPUs TABLE I: Waveform Characteristics and Time–Frequency Occupancy for OFDM and Zak-OTFS. OFDM Zak-OTFS Modulation Domain Frequency Bin Delay–Doppler (DD) Grid Time Domain Carrier Sinusoid (tone) Pulsone Bandwidth, B B (sampling rate, F s F_{\\textrm{s}} ) N FFT ​ Δ ​ f N_{\\textrm{FFT}}\\Delta f M ​ Δ ​ f M\\Delta f Frame Duration, T frame T_{\\mathrm{frame}} N symbol / Δ ​ f N_{\\textrm{symbol}}/\\Delta f N / Δ ​ f "
-  },
-  {
-   "key": "arxiv:2612.39967",
-   "source": "arXiv",
-   "id": "2612.39967",
-   "title": "The Cost of Going Wide: LLM Training across Geo-Distributed GPU Networks",
-   "abstract": "Training across geo-distributed GPU sites is advocated as an alternative to a single hyperscale data center, and real capital and research now rest on its viability. We quantify that viability for synchronous 3D-parallel training. We extend the profile-driven vTrain model to pipeline stages split across data centers connected by TCP over wide-area links, apply it to Megatron-Turing NLG 530B, and report each result as a range from untuned TCP to tuned transport. Three results hold across the whole range. Egress grows with every pipeline cut, for every parallelization plan: at multi-provider prices it adds 28% of the single-site budget with three sites and 226% with seventeen, so seventeen multi-provider sites never break even and seven need at least 85%. Pipeline ordering matters, and greedy ordering is not enough at scale. In emulation, faster accelerators raise the relative penalty of cross-region training. The time penalty itself depends on transport: three sites slow training by 1.00-1.07x within a region, 1.01-1.60x across the U.S., and 1.23-4.77x across three continents. With untuned TCP each cross-region transfer rivals or exceeds a pipeline stage's compute, so the slowest hop paces the pipeline, and break-even needs node-price discounts of 55% across the U.S. and 85% for three global sites. With tuned transport and ample inter-site bandwidth the slowdown shrinks and egress becomes the binding cost: those three sites still need a 42% discount. A reliability sensitivity shows permissionless peer-to-peer settings fare worse still. vTrainNet is a tool supporting recompute of this frontier as networks and prices change.",
-   "authors": [
-    {
-     "name": "Rabimba Karanjai",
-     "affiliations": []
-    },
-    {
-     "name": "Yang Lu",
-     "affiliations": []
-    },
-    {
-     "name": "Jianyi Yang",
-     "affiliations": []
-    },
-    {
-     "name": "Lei Xu",
-     "affiliations": []
-    },
-    {
-     "name": "Weidong Shi",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.LG",
-    "cs.NI",
-    "cs.PF"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39967",
-   "matched_terms": [
-    "data center",
-    "data centers",
-    "hyperscale"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "The Cost of Going Wide: LLM Training across Geo-Distributed GPU Networks Rabimba Karanjai, Yang Lu, Jianyi Yang, Lei Xu, Weidong Shi Abstract Training across geo-distributed GPU sites is advocated as an alternative to a single hyperscale data center, and real capital and research now rest on its viability. We quantify that viability for synchronous 3D-parallel training. We extend the profile-driven vTrain model to pipeline stages split across data centers connected by TCP over wide-area links, apply it to Megatron-Turing NLG 530B, and report each result as a range from untuned TCP to tuned transport. Three results hold across the whole range. Egress grows with every pipeline cut, for every parallelization plan: at multi-provider prices it adds 28% of the single-site budget with three sites and 226% with seventeen, so seventeen multi-provider sites never break even and seven need at least 85%. Pipeline ordering matters, and greedy ordering is not enough at scale. In emulation, faster accelerators raise the relative penalty of cross-region training. The time penalty itself depends on transport: three sites slow training by 1.00 – 1.07 × 1.00\\text{--}1.07\\times within a region, 1.01 – 1.60 × 1.01\\text{--}1.60\\times across the U.S., and 1.23 – 4.77 × 1.23\\text{--}4.77\\times across three continents. With untuned TCP each cross-region transfer rivals or exceeds a pipeline stage’s compute, so the slowest hop paces the pipeline, and break-even needs node-price discounts of 55% across the U.S. and 85% for three global sites. With tuned transport and ample inter-site bandwidth the slowdown shrinks and egress becomes the binding cost: those three sites still need a 42% discount. A reliability sensitivity shows permissionless peer-to-peer settings fare worse still. vTrainNet is a tool supporting recompute of this frontier as networks and prices change."
-  },
-  {
-   "key": "arxiv:2612.39925",
-   "source": "arXiv",
-   "id": "2612.39925",
-   "title": "From Pragmas to Tensix: Compiling OpenMP and OpenACC HPC codes for Tenstorrent accelerators",
-   "abstract": "Tenstorrent accelerators are built from a mesh of Tensix cores and have shown strong performance and energy efficiency for Machine Learning (ML) and High Performance Computing (HPC). However, their software stack is oriented towards ML, and general HPC codes must be rewritten by hand against the bare-metal Metalium interface, with the programmer responsible for key decisions such as tiling, data movement, synchronisation and placement for an unconventional spatial dataflow architecture. This is a major barrier to HPC adoption. Providing seamless offload of existing Fortran or C loop codes annotated with OpenMP or OpenACC, we present a compilation pipeline that lifts loops to a tensor representation, and lowers through a small number of abstraction levels each determining one class of decision. The tensor level describes what is computed, the shard level which cores hold what data, the data movement level what moves within and between cores, and the hardware level how this is realised. Evaluated on Wormhole and Blackhole, unmodified loops with a one or two line pragma achieve performance within a small factor of vendor-written and hand-written kernels at several times fewer lines of code. Across the Berkeley Dwarfs the same code runs on Blackhole, Zen5 CPU and A100 GPU, with fit to the architecture determining where the Blackhole is beneficial. For the most matrix engine native workload, performance matches cuBLAS on an A100 from unmodified code, whereas workloads dominated by element wise operations or strided data movement are better served by the CPU or GPU.",
-   "authors": [
-    {
-     "name": "Jake Davies",
-     "affiliations": []
-    },
-    {
-     "name": "Nick Brown",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39925",
-   "matched_terms": [
-    "gpu",
-    "hpc"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "From Pragmas to Tensix: Compiling OpenMP and OpenACC HPC codes for Tenstorrent accelerators ISBN: 978-1-4503-XXXX-X/2018/06 Jake Davies email: jake.davies@ed.ac.uk Affiliation: EPCC at the University of Edinburgh , Edinburgh , UK and Nick Brown Affiliation: EPCC at the University of Edinburgh , Edinburgh , UK Abstract. Tenstorrent accelerators are built from a mesh of Tensix cores and have shown strong performance and energy efficiency for Machine Learning (ML) and High Performance Computing (HPC). However, their software stack is oriented towards ML, and general HPC codes must be rewritten by hand against the bare-metal Metalium interface, with the programmer responsible for key decisions such as tiling, data movement, synchronisation and placement for an unconventional spatial dataflow architecture. This is a major barrier to HPC adoption. Providing seamless offload of existing Fortran or C loop codes annotated with OpenMP or OpenACC, we present a compilation pipeline that lifts loops to a tensor representation, and lowers through a small number of abstraction levels each determining one class of decision. The tensor level describes what is computed, the shard level which cores hold what data, the data movement level what moves within and between cores, and the hardware level how this is realised. Evaluated on Wormhole and Blackhole, unmodified loops with a one or two line pragma achieve performance within a small factor of vendor-written and hand-written kernels at several times fewer lines of code. Across the Berkeley Dwarfs the same code runs on Blackhole, Zen5 CPU and A100 GPU, with fit to the architecture determining where the Blackhole is beneficial. For the most matrix engine native workload, performance matches cuBLAS on an A100 from unmodified code, whereas workloads dominated by element wise operations or strided data movement are better served by the CPU or GPU. Keywords: MLIR, Tenstorrent, HPC, compilers, spatial dataflow"
-  },
-  {
-   "key": "arxiv:2612.39911",
-   "source": "arXiv",
-   "id": "2612.39911",
-   "title": "Scalable Decentralized Training on Heterogeneous GPU Clusters",
-   "abstract": "Large language models are typically trained on tightly interconnected, homogeneous GPU clusters, which requires large numbers of co-located accelerators and expensive, power-intensive networking. This makes it difficult to use compute that is spread across heterogeneous or geographically distributed environments. Distributed Low-Communication training (DiLoCo) offers an alternative: workers perform many local optimization steps before synchronizing, which enables training across decentralized, bandwidth-constrained clusters. Existing DiLoCo implementations, however, assume that every cluster has the same number of GPUs. In this work we extend DiLoCo to clusters of unequal size and heterogeneous hardware. We port the open-source Prime framework to AMD GPUs, show that cross-vendor training across AMD Instinct MI250 and NVIDIA V100 clusters matches a homogeneous run, and modify its device mesh so that clusters can contain different numbers of GPUs. To address the convergence problems caused by unequal compute throughput, we study throughput-based gradient weighting, learning-rate scaling, and a momentum look-ahead outer update. On Llama~2 models with 40M and 150M parameters across 8:1, 8:2 and 8:4 cluster configurations, these techniques train stably, and in the 8:1 setting every variant reaches a lower perplexity than an equal-sized synchronous DiLoCo baseline at the same global batch size. We also report two negative results: an asynchronous DiLoCo variant plateaus well above its synchronous counterpart, and a FedProx proximal term does not reduce local divergence enough to help convergence.",
-   "authors": [
-    {
-     "name": "Mohammad Abdul Basit",
-     "affiliations": []
-    },
-    {
-     "name": "Adeem Jassani",
-     "affiliations": []
-    },
-    {
-     "name": "Steve Reinhardt",
-     "affiliations": []
-    },
-    {
-     "name": "Tharun Aditya Srikrishnan",
-     "affiliations": []
-    },
-    {
-     "name": "Gerald Penn",
-     "affiliations": []
-    },
-    {
-     "name": "Gabriel Weisz",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.AI"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-23",
-   "url": "https://arxiv.org/abs/2612.39911",
-   "matched_terms": [
-    "gpu",
-    "gpus",
-    "large language models"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "(author block not found in HTML)"
-  },
-  {
-   "key": "doi:10.1109/tsg.2026.3767566",
+   "key": "doi:10.1016/j.apenergy.2026.129654",
    "source": "journal",
-   "journal": "IEEE Transactions on Smart Grid",
-   "journal_short": "TSG",
-   "doi": "10.1109/tsg.2026.3767566",
-   "title": "City-Scale Evaluation of Air-Conditioning Demand Response Capacity via Large Language Model–Assisted Hygro-Thermal Modeling",
+   "journal": "Applied Energy",
+   "journal_short": "Applied Energy",
+   "doi": "10.1016/j.apenergy.2026.129654",
+   "title": "Cyber-physical coordinated optimization of Carnot-battery-integrated AI data centers for renewable energy accommodation",
    "abstract": "",
    "abstract_source": "",
    "authors": [
     {
-     "name": "Taoyi Qi",
-     "affiliations": [
-      "University of Macau"
-     ]
+     "name": "Xueru Lin",
+     "affiliations": []
     },
     {
-     "name": "Hongxun Hui",
-     "affiliations": [
-      "University of Macau"
-     ]
+     "name": "Wei Zhong",
+     "affiliations": []
     },
     {
-     "name": "Yonghua Song",
-     "affiliations": [
-      "University of Macau"
-     ]
+     "name": "Jing Li",
+     "affiliations": []
     },
     {
-     "name": "Chengjin Ye",
-     "affiliations": [
-      "Zhejiang University"
-     ]
+     "name": "Xiaojie Lin",
+     "affiliations": []
     },
     {
-     "name": "Yi Ding",
-     "affiliations": [
-      "Zhejiang University"
-     ]
+     "name": "Long Huang",
+     "affiliations": []
     },
     {
-     "name": "Hong Tang",
-     "affiliations": [
-      "The Hong Kong Polytechnic University"
-     ]
-    },
-    {
-     "name": "Shengwei Wang",
-     "affiliations": [
-      "The Hong Kong Polytechnic University"
-     ]
+     "name": "Wei Wei",
+     "affiliations": []
     }
    ],
    "type": "journal-article",
-   "date": "2026-12-24",
-   "url": "https://doi.org/10.1109/tsg.2026.3767566",
+   "date": "2026-12-28",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129654",
    "matched_terms": [
-    "large language model"
+    "data centers"
    ],
    "screened_on": "title only",
-   "affiliation_source": "crossref"
-  },
-  {
-   "key": "doi:10.1109/tsg.2026.3767577",
-   "source": "journal",
-   "journal": "IEEE Transactions on Smart Grid",
-   "journal_short": "TSG",
-   "doi": "10.1109/tsg.2026.3767577",
-   "title": "Contextual Robust Optimization for AI Data Center Scheduling with Statistical Guarantees",
-   "abstract": "The rapid growth of AI workloads is substantially increasing data center electricity demand and carbon emissions, motivating the development of carbon-aware scheduling methods. However, effective scheduling is challenging because renewable generation and AI workloads are subject to forecast errors, while training and inference workloads exhibit heterogeneity in computational characteristics. This paper proposes a contextual robust optimization framework for AI data center operation. The proposed model explicitly captures the heterogeneous computational characteristics of AI training and inference workloads. To deal with renewable generation and workload forecast errors, we develop loss-based uncertainty learning models that directly map contextual features to covariate-dependent uncertainty sets. The resulting contextual joint chance-constrained scheduling problem is reformulated into a tractable robust optimization problem, and a calibration algorithm is developed to provide finite-sample probabilistic feasibility guarantees for multiple joint chance constraints. Numerical experiments based on real-world AI workload traces and renewable generation data show that the proposed method reduces operating costs by an average of 5.57% compared to benchmark methods while maintaining reliable feasibility and strong computational scalability.",
-   "abstract_source": "openalex",
-   "authors": [
-    {
-     "name": "Yijie Yang",
-     "affiliations": [
-      "Chinese University of Hong Kong"
-     ]
-    },
-    {
-     "name": "Xi Weng",
-     "affiliations": [
-      "Peking University"
-     ]
-    },
-    {
-     "name": "Yue Chen",
-     "affiliations": [
-      "Chinese University of Hong Kong"
-     ]
-    }
-   ],
-   "type": "journal-article",
-   "date": "2026-12-24",
-   "url": "https://doi.org/10.1109/tsg.2026.3767577",
-   "matched_terms": [
-    "data center"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_source": "crossref"
+   "affiliation_source": "not available yet"
   }
  ],
- "title_only_final": [],
- "pending_items": [
-  {
-   "source": "Applied Energy",
-   "title": "Dynamic support method for zero‑carbon operation of parks via virtual direct supply of green power",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129586",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Triple-robust defense for PV-rich cyber–physical distribution systems under coordinated physical and observation attacks",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129587",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Uniform-light vertical agrivoltaics for mitigating shading stress and enhancing agri-energy synergy",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129639",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Advancing multi-source heat pump systems with temperature-humidity independent control: Full-scale field experiments, performance characterization, and predictive scheduling in cold climates",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129511",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A data-driven distributionally robust expansion planning framework for power systems under cross-timescale renewable uncertainty",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129585",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-level energy density analysis of solid-state hydrogen storage: from materials to devices, power systems, and application scenarios",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129616",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Load-dependent coupling of lateral Pt allocation and operating conditions governs power–thermal trade-offs in PEM fuel cells",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129611",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Physics-guided hybrid deep learning for physically consistent and robust output forecasting of multi-energy complementary power systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129621",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Cloud-edge collaborative diagnosis of battery internal short circuits using simulation-assisted semi-supervised broad learning",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129594",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Predictive energy management for extended-range hybrid mining trucks: A multi-objective framework integrating driving condition forecasting and life-cycle assessment",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129638",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Corrigendum to “A capability-margin-aware power control method for DFIG-based wind farms with energy storage systems” [Appl. Energy 430 (2027) 129501]",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129624",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Physics-informed health state decoupling and interpretable prediction for fuel cell systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129625",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Coordinated planning of grid-forming BESS and synchronous condensers for frequency and voltage support in renewable energy station groups",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129563",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-timescale community integrated energy management via adaptive hierarchical deep reinforcement learning with strategy–control coordination",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129589",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Repurposing firewater infrastructure for city-scale building-to-grid flexibility",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129626",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Data-informed bi-level planning of battery-swapping infrastructure for heavy-duty electric trucks: A single-route case study",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129628",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Artificial intelligence-guided discovery and design of carbon-based materials for energy storage: Progress, challenges, and future perspectives",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129635",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Path-dependent planning of green hydrogen infrastructure for industrial decarbonization under uncertainty",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129623",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Exergoeconomic scheduling of a renewable-powered ethylene glycol oxidation-assisted hydrogen and formate co-production system",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129558",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Deployment-oriented and sample-efficient reinforcement learning for energy management in air-cooled PEMFC-powered UAVs",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129619",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
-   "url": "https://doi.org/10.1038/s41560-026-02140-4",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
-   "url": "https://doi.org/10.1038/s41467-026-81060-z",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Health risks of living alone and loneliness vary systematically across 58 nations",
-   "url": "https://doi.org/10.1038/s41467-026-81273-2",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
-   "url": "https://doi.org/10.1038/s41467-026-78750-z",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
-   "url": "https://doi.org/10.1038/s41467-026-80584-8",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Dual-path heat transfer analysis of thermal runaway propagation in lithium-ion battery modules with busbar thermal bridges and insulation spacers",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129631",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A distributionally robust flexibility coordination framework for multi-area distribution energy systems with heterogeneous resources and discrete operational decisions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129633",
-   "first_seen": "2026-12-22"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multidimensional assessment of the dynamic operation of PV-integrated electric-heat hybrid energy storage central air-conditioning system",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129579",
-   "first_seen": "2026-12-22"
-  },
+ "title_only_final": [
   {
    "source": "Applied Energy",
    "title": "Reactor-informed techno-economic assessment of a transoceanic power-to-chemical-to-power supply chain via a liquid organic hydrogen carrier: A multi-energy integrated framework",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129636",
-   "first_seen": "2026-12-22"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129636"
   },
   {
    "source": "Applied Energy",
    "title": "Multi-geometry spatiotemporal learning for photovoltaic power: Single- and multi-site forecasting with missing-data robustness and attention-driven fusion",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129581",
-   "first_seen": "2026-12-22"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129581"
   },
   {
    "source": "Applied Energy",
    "title": "Corrigendum to “Adaptive modular transfer learning for model predictive control in robust building operations” [Appl. Energy 430 (2026) 129493]",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129627",
-   "first_seen": "2026-12-22"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129627"
   },
   {
    "source": "Applied Energy",
    "title": "Degradation-aware model predictive control of second-life batteries for PV-integrated buildings under day-ahead pricing",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129537",
-   "first_seen": "2026-12-22"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129537"
   },
   {
    "source": "Applied Energy",
    "title": "Transferring laboratory cell aging models to field battery storage systems: Quantifying uncertainty in lifetime predictions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129591",
-   "first_seen": "2026-12-23"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129591"
   },
   {
    "source": "Applied Energy",
    "title": "ATLAS: Assessment of exTreme event impacts on LArge-scale power systems via Synthetic augmentation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129595",
-   "first_seen": "2026-12-23"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129595"
   },
   {
    "source": "Applied Energy",
    "title": "Unlocking liquidity in cross-regional energy markets with an automated market maker-based exchange mechanism",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129599",
-   "first_seen": "2026-12-23"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129599"
   },
   {
    "source": "Applied Energy",
    "title": "A data-driven phase-type structured Markov framework for power-market operating environment modeling with an application to energy storage systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129656",
-   "first_seen": "2026-12-23"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129656"
   },
   {
    "source": "Applied Energy",
    "title": "Integrated predictive speed planning and multi-objective reinforcement learning optimization energy management for fuel cell mobile robots under varying scenarios",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129629",
-   "first_seen": "2026-12-23"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129629"
   },
+  {
+   "source": "Applied Energy",
+   "title": "Dynamic support method for zero‑carbon operation of parks via virtual direct supply of green power",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129586"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Triple-robust defense for PV-rich cyber–physical distribution systems under coordinated physical and observation attacks",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129587"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Uniform-light vertical agrivoltaics for mitigating shading stress and enhancing agri-energy synergy",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129639"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Advancing multi-source heat pump systems with temperature-humidity independent control: Full-scale field experiments, performance characterization, and predictive scheduling in cold climates",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129511"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A data-driven distributionally robust expansion planning framework for power systems under cross-timescale renewable uncertainty",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129585"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multi-level energy density analysis of solid-state hydrogen storage: from materials to devices, power systems, and application scenarios",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129616"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Load-dependent coupling of lateral Pt allocation and operating conditions governs power–thermal trade-offs in PEM fuel cells",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129611"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Physics-guided hybrid deep learning for physically consistent and robust output forecasting of multi-energy complementary power systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129621"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Cloud-edge collaborative diagnosis of battery internal short circuits using simulation-assisted semi-supervised broad learning",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129594"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Predictive energy management for extended-range hybrid mining trucks: A multi-objective framework integrating driving condition forecasting and life-cycle assessment",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129638"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Corrigendum to “A capability-margin-aware power control method for DFIG-based wind farms with energy storage systems” [Appl. Energy 430 (2027) 129501]",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129624"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Physics-informed health state decoupling and interpretable prediction for fuel cell systems",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129625"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Coordinated planning of grid-forming BESS and synchronous condensers for frequency and voltage support in renewable energy station groups",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129563"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multi-timescale community integrated energy management via adaptive hierarchical deep reinforcement learning with strategy–control coordination",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129589"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Repurposing firewater infrastructure for city-scale building-to-grid flexibility",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129626"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Data-informed bi-level planning of battery-swapping infrastructure for heavy-duty electric trucks: A single-route case study",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129628"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Artificial intelligence-guided discovery and design of carbon-based materials for energy storage: Progress, challenges, and future perspectives",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129635"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Path-dependent planning of green hydrogen infrastructure for industrial decarbonization under uncertainty",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129623"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Exergoeconomic scheduling of a renewable-powered ethylene glycol oxidation-assisted hydrogen and formate co-production system",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129558"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Deployment-oriented and sample-efficient reinforcement learning for energy management in air-cooled PEMFC-powered UAVs",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129619"
+  },
+  {
+   "source": "Nature Energy",
+   "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
+   "url": "https://doi.org/10.1038/s41560-026-02140-4"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
+   "url": "https://doi.org/10.1038/s41467-026-81060-z"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Health risks of living alone and loneliness vary systematically across 58 nations",
+   "url": "https://doi.org/10.1038/s41467-026-81273-2"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
+   "url": "https://doi.org/10.1038/s41467-026-78750-z"
+  },
+  {
+   "source": "Nature Communications",
+   "title": "Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
+   "url": "https://doi.org/10.1038/s41467-026-80584-8"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Dual-path heat transfer analysis of thermal runaway propagation in lithium-ion battery modules with busbar thermal bridges and insulation spacers",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129631"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A distributionally robust flexibility coordination framework for multi-area distribution energy systems with heterogeneous resources and discrete operational decisions",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129633"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Multidimensional assessment of the dynamic operation of PV-integrated electric-heat hybrid energy storage central air-conditioning system",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129579"
+  }
+ ],
+ "pending_items": [
   {
    "source": "Applied Energy",
    "title": "Statistical feature extraction based probabilistic forecasting of source-load across multiple scenarios",
@@ -743,18 +368,6 @@
   },
   {
    "source": "TSG",
-   "title": "Exact and Efficient Tangent-Plane Linear Models of Implicit Z-Bus Load Flow for Accurate Distribution AC-OPF and DLMP Calculation",
-   "url": "https://doi.org/10.1109/tsg.2026.3767296",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "source": "TSG",
-   "title": "Local-Measurement-Based Safe Escape Time Prediction for Early Warning of Leakage-Induced Gas-to-Power Cascading Failures",
-   "url": "https://doi.org/10.1109/tsg.2026.3767731",
-   "first_seen": "2026-12-25"
-  },
-  {
-   "source": "TSG",
    "title": "IEEE Transactions on Smart Grid Publication Information",
    "url": "https://doi.org/10.1109/tsg.2026.3763281",
    "first_seen": "2026-12-25"
@@ -776,10 +389,64 @@
    "title": "Grid configuration for reverse power flow accommodation under transmission-distribution coordination",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129630",
    "first_seen": "2026-12-25"
+  },
+  {
+   "source": "TSG",
+   "title": "Fault Recovery Time Sequence Decoupling-Based Controller Parameter Identification of Converter-Interfaced New Energy Sources",
+   "url": "https://doi.org/10.1109/tsg.2026.3767477",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Integrated disturbance mitigation and energy management in off-grid DC microgrids for renewable hydrogen production",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129574",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Endogenous evolution of cross-regional hydrogen energy supply chain driven by supply chain maturity: the synergy of technological learning, economies of scale and staged local supplementary hydrogen sources",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129588",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Corrigendum to “Decision consistency enhancement for off-grid photovoltaic‑hydrogen systems with multi-stack electrolyzers: An ensemble-based decision-focused learning approach” [Appl. Energy 431(Part A) (2027) 129573]",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129661",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Comparative post-mortem analysis of fuel-side interconnect degradation in solid oxide cell stacks under SOFC and SOEC operation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129693",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Energy savings potential of solar PV vacuum glazing (SPVG) for window retrofits",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129647",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A stage-specific physics-informed neural network with sparse regression for full-lifecycle SOH estimation of lithium-ion batteries",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129655",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Adaptable catalyst layer designs enabling stable low-humidity operation of proton exchange membrane fuel cells",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129688",
+   "first_seen": "2026-12-28"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Semi-Markov availability scenarios for power plants under extreme weather",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129664",
+   "first_seen": "2026-12-28"
   }
  ],
- "pending_abstract": 50,
+ "pending_abstract": 20,
  "runs_utc": [
-  "2026-12-25T12:01:34+00:00"
+  "2026-12-28T14:01:50+00:00"
  ]
 }
