@@ -1,65 +1,65 @@
 {
- "date": "2026-12-28",
- "generated_utc": "2026-12-28T14:01:50+00:00",
+ "date": "2026-12-29",
+ "generated_utc": "2026-12-29T13:25:47+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-25",
+   "2026-12-29"
   ],
   "journal_doi_created": [
-   "2026-12-22",
-   "2026-12-28"
+   "2026-12-23",
+   "2026-12-29"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 23,
-   "new": 0,
-   "candidates": 0
+   "in_window": 69,
+   "new": 69,
+   "candidates": 6
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 15,
-   "new": 0,
-   "candidates": 0
+   "in_window": 51,
+   "new": 51,
+   "candidates": 6
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 18,
-   "new": 0,
-   "candidates": 0
+   "in_window": 63,
+   "new": 63,
+   "candidates": 2
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 11,
-   "new": 3,
+   "in_window": 13,
+   "new": 2,
    "candidates": 0,
-   "new_with_abstract": 2
+   "new_with_abstract": 0
   },
   {
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 7,
-   "new": 1,
+   "in_window": 10,
+   "new": 8,
    "candidates": 0,
-   "new_with_abstract": 1
+   "new_with_abstract": 0
   },
   {
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 31,
-   "new": 11,
-   "candidates": 1,
-   "new_with_abstract": 2
+   "in_window": 28,
+   "new": 7,
+   "candidates": 0,
+   "new_with_abstract": 0
   },
   {
    "source": "Nature Energy",
@@ -74,7 +74,7 @@
    "source": "Nature Communications",
    "journal": "Nature Communications",
    "status": "ok",
-   "in_window": 51,
+   "in_window": 3,
    "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
@@ -92,274 +92,539 @@
  "errors": [],
  "candidates": [
   {
-   "key": "doi:10.1016/j.apenergy.2026.129654",
-   "source": "journal",
-   "journal": "Applied Energy",
-   "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129654",
-   "title": "Cyber-physical coordinated optimization of Carnot-battery-integrated AI data centers for renewable energy accommodation",
-   "abstract": "",
-   "abstract_source": "",
+   "key": "arxiv:2612.45191",
+   "source": "arXiv",
+   "id": "2612.45191",
+   "title": "Resilient Data Center Thermal Management: Cyberattacks and Real-Time Detection in Data-Center Cooling",
+   "abstract": "The expansion of artificial intelligence and cloud services increases the need for secure, energy-efficient data-center cooling. However, false temperature readings or altered commands can change chiller power as the cooling plant responds, complicating attack assessment and detection. This paper develops a closed-loop evaluation framework and a method that pairs a physical detector (Physics multiview) with a graph-constrained predictor (Physics--Control Graph--VARX). Either can trigger an alarm; the graph model ranks likely attack targets at that instant. A simulation case study uses AlphaDataCenterCooling, a seven-day load and weather trace, and fourteen sensor and command attack scenarios, each simulated at four start times. We compare the pair with its individual components and with linear and nonlinear predictors. Results show that attacks can change aggregate chiller electric power in either direction, while physical diagnosis and temporal prediction provide complementary coverage. The proposed method detects 51 of 54 observable events and ranks an attacked variable among the top three in 49 of the 54.",
    "authors": [
     {
-     "name": "Xueru Lin",
+     "name": "Hannan Chen",
      "affiliations": []
     },
     {
-     "name": "Wei Zhong",
+     "name": "Ali Mahboub Rad",
      "affiliations": []
     },
     {
-     "name": "Jing Li",
-     "affiliations": []
-    },
-    {
-     "name": "Xiaojie Lin",
-     "affiliations": []
-    },
-    {
-     "name": "Long Huang",
-     "affiliations": []
-    },
-    {
-     "name": "Wei Wei",
+     "name": "Jie Zhang",
      "affiliations": []
     }
    ],
-   "type": "journal-article",
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
    "date": "2026-12-28",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129654",
+   "url": "https://arxiv.org/abs/2612.45191",
+   "matched_terms": [
+    "data center",
+    "data-center",
+    "datacenter"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Resilient Data Center Thermal Management: Cyberattacks and Real-Time Detection in Data-Center Cooling Journal: Applied Energy Hannan Chen Ali Mahboub Rad Jie Zhang Address: The University of Texas at Dallas, Richardson, Texas, USA Abstract The expansion of artificial intelligence and cloud services increases the need for secure, energy-efficient data-center cooling. However, false temperature readings or altered commands can change chiller power as the cooling plant responds, complicating attack assessment and detection. This paper develops a closed-loop evaluation framework and a method that pairs a physical detector (Physics multiview) with a graph-constrained predictor (Physics–Control Graph–VARX). Either can trigger an alarm; the graph model ranks likely attack targets at that instant. A simulation case study uses AlphaDataCenterCooling, a seven-day load and weather trace, and fourteen sensor and command attack scenarios, each simulated at four start times. We compare the pair with its individual components and with linear and nonlinear predictors. Results show that attacks can change aggregate chiller electric power in either direction, while physical diagnosis and temporal prediction provide complementary coverage. The proposed method detects 51 of 54 observable events and ranks an attacked variable among the top three in 49 of the 54. Keywords: Data-center cooling , cyber-physical security , chiller power , false-data injection , online detection , target localization , Physics–Control Graph–VARX"
+  },
+  {
+   "key": "arxiv:2612.44357",
+   "source": "arXiv",
+   "id": "2612.44357",
+   "title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
+   "abstract": "Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a task-driven collaborative inference(TDCI) framework that exploits distributed computing resources across multiple satellites. By exploiting redundancy in intermediate representations, the framework adapts the degree of token merging to task-specific accuracy requirements, thereby reducing computational workloads and intermediate feature sizes. To leverage this flexibility, we further develop a distributed hierarchical reinforcement learning approach that jointly determines model partitioning and routing according to task-dependent resource demands and time-varying network conditions. A case study using SatMAE demonstrates that reducing the patch-token count by 50% incurs a classification accuracy loss of approximately one percentage point. At the highest evaluated task generation rate, the proposed approach improves task success rates by 9%-33% and reduces average inference latency by 22%-34% relative to three representative baselines. These results highlight the benefits of coordinating information reduction, model execution, and network resource allocation according to task requirements.",
+   "authors": [
+    {
+     "name": "Wenyu Liang",
+     "affiliations": []
+    },
+    {
+     "name": "Zesong Fei",
+     "affiliations": []
+    },
+    {
+     "name": "Xinyi Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Peng Liu",
+     "affiliations": []
+    },
+    {
+     "name": "Zhong Zheng",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY",
+    "cs.LG"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44357",
+   "matched_terms": [
+    "computing resources"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks Wenyu Liang Zesong Fei Xinyi Wang Peng Liu Zhong Zheng † † thanks: Wenyu Liang, Zesong Fei, Xinyi Wang, Peng Liu, and Zhong Zheng are with the School of Information and Electronics, Beijing Institute of Technology, Beijing 100081, China (e-mail: 13360736036@163.com, feizesong@bit.edu.cn, wangxinyi@bit.edu.cn, bit_peng_liu@163.com, zhong.zheng@bit.edu.cn). Abstract Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit (LEO) satellite networks. In this article, we present a task-driven collaborative inference (TDCI) framework that exploits distributed computing resources across multiple satellites. By exploiting redundancy in intermediate representations, the framework adapts the degree of token merging to task-specific accuracy requirements, thereby reducing computational workloads and intermediate feature sizes. To leverage this flexibility, we further develop a distributed hierarchical reinforcement learning approach that jointly determines model partitioning and routing according to task-dependent resource demands and time-varying network conditions. A case study using SatMAE demonstrates that reducing the patch-token count by 50% incurs a classification accuracy loss of approximately one percentage point. At the highest evaluated task generation rate, the proposed approach improves task success rates by 9–33% and reduces average inference latency by 22%–34% relative to three representative baselines. These results highlight the benefits of coordinating information reduction, model execution, and network resource allocation according to task requirements."
+  },
+  {
+   "key": "arxiv:2612.44181",
+   "source": "arXiv",
+   "id": "2612.44181",
+   "title": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx",
+   "abstract": "Universities and national computing centers increasingly run their own large language model (LLM) inference services so that research data stays on premises and open, locally developed models are available to every researcher. We present mdx-MaaS, a model-as-a-service platform for open-weight models, built on mdx, a virtualized academic IaaS cloud jointly operated by universities and research institutes in Japan. mdx-MaaS runs vLLM and llama.cpp on Kubernetes with Knative scale-to-zero and a VM tier driven by the cloud's REST API, offers OpenAI- and Anthropic-compatible APIs, a batch tier, and a chat interface with login through the GakuNin academic identity federation, enforces per-key concurrency limits, and joins per-request logs with vLLM OpenTelemetry spans and per-GPU counters. We describe the design, its evolution from a public beta in January 2026 to a production service with a catalog of open-weight chat, reasoning, vision-language, OCR, and embedding models, and a 13-week production window (2.11 M requests, 5.9 B tokens, 32 users). We find that (i) traffic is predominantly programmatic, with scripts issuing 70-96% of requests and research support and programming as the most common tasks; (ii) long requests are dominated by decode and, beyond 120 s, by queueing and cold starts; and (iii) KV-cache pressure and preemption concentrated in a single model operated near the memory limit. Capacity tests of a dense 33B and a mixture-of-experts 32B-A3B model of the same family show a 3x difference in sustainable concurrency per GPU pair, which shaped the serving policy. We distill lessons for operators of academic inference services.",
+   "authors": [
+    {
+     "name": "Toyotaro Suzumura",
+     "affiliations": []
+    },
+    {
+     "name": "Atsushi Fukuda",
+     "affiliations": []
+    },
+    {
+     "name": "Yuta Kanzawa",
+     "affiliations": []
+    },
+    {
+     "name": "Hiroki Kanezashi",
+     "affiliations": []
+    },
+    {
+     "name": "Emi Kawamura",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC",
+    "cs.LG"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44181",
+   "matched_terms": [
+    "ai inference",
+    "gpu",
+    "large language model",
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "mdx-MaaS: A Scalable AI Inference Service on the Academic Cloud mdx Toyotaro Suzumura 1 , Atsushi Fukuda 2 , Yuta Kanzawa 2 , Hiroki Kanezashi 2 , Emi Kawamura 2 Affiliation: 1 The University of Tokyo 2 Independent Researcher suzumura@acm.org Abstract Universities and national computing centers increasingly run their own large language model (LLM) inference services so that research data stays on premises and open, locally developed models are available to every researcher. We present mdx-MaaS, a model-as-a-service platform for open-weight models, built on mdx, a virtualized academic IaaS cloud jointly operated by universities and research institutes in Japan. mdx-MaaS runs vLLM and llama.cpp on Kubernetes with Knative scale-to-zero and a VM tier driven by the cloud’s REST API, offers OpenAI- and Anthropic-compatible APIs, a batch tier, and a chat interface with login through the GakuNin academic identity federation, enforces per-key concurrency limits, and joins per-request logs with vLLM OpenTelemetry spans and per-GPU counters. We describe the design, its evolution from a public beta in January 2026 to a production service with a catalog of open-weight chat, reasoning, vision-language, OCR, and embedding models, and a 13-week production window (2.11 M requests, 5.9 B tokens, 32 users). We find that (i) traffic is predominantly programmatic, with scripts issuing 70–96% of requests and research support and programming as the most common tasks; (ii) long requests are dominated by decode and, beyond 120 s, by queueing and cold starts; and (iii) KV-cache pressure and preemption concentrated in a single model operated near the memory limit. Capacity tests of a dense 33B and a mixture-of-experts 32B-A3B model of the same family show a 3 × 3\\times difference in sustainable concurrency per GPU pair, which shaped the serving policy. We distill lessons for operators of academic inference services. Index Terms: LLM inference, model as a service, academic cloud, serverless, workload characterization, research infrastructure"
+  },
+  {
+   "key": "arxiv:2612.44062",
+   "source": "arXiv",
+   "id": "2612.44062",
+   "title": "Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference",
+   "abstract": "As embedded systems such as robots and field equipment run language models on heterogeneous on-device platforms, it is difficult to decide which processors execute each request. The optimal execution path changes with request length, energy-delay preference, and operating conditions. However, the existing dispatchers select processors from input length alone or predict output length by a fixed rule. This causes the platform to use unsuitable processors or spend latency and energy on predictions that do not change the path. To address this problem, we characterize which information decides the execution path, and propose a regime-aware dispatcher that reads the path from an offline map and predicts output length only where it could be worth the cost. The relative delay and energy of two processors determine where output length matters. On a Jetson AGX Orin and an x86 host with a Mobilint NPU, the preference alone decides the path in 67% of the evaluated cases. Profiles at four length combinations already exclude all of these cases and retain every case in which the full profiles show no fixed path within 1% of the per-request optimum. On these platforms, the dispatcher keeps total cost under every evaluated preference within about 3.6% of the per-request optimum, versus 8.7% for the best fixed path, in trace-based evaluation with active energy, controlled output lengths, and input-length KV-cache transfer. The gain is larger for the initial delay than for the completion delay, where predictions are inexpensive but rarely improve path selection.",
+   "authors": [
+    {
+     "name": "Seongjin Yun",
+     "affiliations": []
+    },
+    {
+     "name": "Gunju Park",
+     "affiliations": []
+    },
+    {
+     "name": "Seungtae Hong",
+     "affiliations": []
+    },
+    {
+     "name": "Youjin Kim",
+     "affiliations": []
+    },
+    {
+     "name": "Jeong-Si Kim",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC",
+    "cs.AR",
+    "cs.PF"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-28",
+   "url": "https://arxiv.org/abs/2612.44062",
+   "matched_terms": [
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference CCS: Computer systems organization Heterogeneous (hybrid) systems CCS: Computer systems organization Embedded systems CCS: Hardware Power estimation and optimization CCS: Computing methodologies Natural language processing Seongjin Yun email: yun38@etri.re.kr Affiliation: Electronics and Telecommunications Research Institute (ETRI) , Daejeon , Republic of Korea , Gunju Park email: parkgj@etri.re.kr Affiliation: Electronics and Telecommunications Research Institute (ETRI) , Daejeon , Republic of Korea , Seungtae Hong Note: Corresponding author email: sthong@etri.re.kr Affiliation: Electronics and Telecommunications Research Institute (ETRI) , Daejeon , Republic of Korea Affiliation: University of Science and Technology (UST) , Daejeon , Republic of Korea , Youjin Kim email: youjin@etri.re.kr Affiliation: Electronics and Telecommunications Research Institute (ETRI) , Daejeon , Republic of Korea and Jeong-Si Kim email: sikim00@etri.re.kr Affiliation: Electronics and Telecommunications Research Institute (ETRI) , Daejeon , Republic of Korea © none Abstract. As embedded systems such as robots and field equipment run language models on heterogeneous on-device platforms, it is difficult to decide which processors execute each request. The optimal execution path changes with request length, energy-delay preference, and operating conditions. However, the existing dispatchers select processors from input length alone or predict output length by a fixed rule. This causes the platform to use unsuitable processors or spend latency and energy on predictions that do not change the path. To address this problem, we characterize which information decides the execution path, and propose a regime-aware dispatcher that reads the path from an offline map and predicts output length only where it could be worth the cost. The relative delay and energy of two processors determine where output length matters. On a Jetson AGX Orin and an x86 host with a Mobilint NPU, the preference alone decides the path in 67% of the evaluated cases. Profiles at four length combinations already exclude all of these cases and retain every case in which the full profiles show no fixed path within 1% of the per-request optimum. On these platforms, the dispatcher keeps total cost under every evaluated preference within about 3.6% of the per-request optimum, versus 8.7% for the best fixed path, in trace-based evaluat"
+  },
+  {
+   "key": "arxiv:2612.43939",
+   "source": "arXiv",
+   "id": "2612.43939",
+   "title": "Economic Dispatch With Coordinated Computing and Cooling Demand Response From Data Centers",
+   "abstract": "Data center flexibility is constrained by computing deadlines, cooling dynamics, and recovery requirements. This paper develops a convex, multi-period, network-constrained economic dispatch formulation coordinating generation with delay-tolerant computing and cooling demand. Workload conservation ensures completion of deferred tasks, while terminal thermal constraints enforce recovery of the facility's thermal state. A marginal valuation condition relates load-shifting benefits to nodal electricity prices, recovery consumption, and service costs. Reproducible comparisons assess individual and coordinated computing and cooling controls and identify conditions under which flexibility provides economic value. The framework is evaluated on the IEEE 39-bus system with a 700 MW data center load. The data center can adjust up to 20% of its demand, and coordinated demand response reduces its operating cost by 5%.",
+   "authors": [
+    {
+     "name": "Ahmed Alfatlawi",
+     "affiliations": []
+    },
+    {
+     "name": "Masoud H. Nazari",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-27",
+   "url": "https://arxiv.org/abs/2612.43939",
+   "matched_terms": [
+    "data center",
+    "data centers"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Economic Dispatch With Coordinated Computing and Cooling Demand Response From Data Centers Thanks: * Corresponding author: Masoud H. Nazari. Thanks: Ahmed Alfatlawi acknowledges scholarship support from the Higher Committee for Education Development in Iraq (HCED). Ahmed Alfatlawi Affiliation: Department of Electrical and Computer Engineering Wayne State University Detroit, Michigan, USA Masoud H. Nazari * Affiliation: Department of Electrical and Computer Engineering Wayne State University Detroit, Michigan, USA Affiliation: Abstract Data center flexibility is constrained by computing deadlines, cooling dynamics, and recovery requirements. This paper develops a convex, multi-period, network-constrained economic dispatch formulation coordinating generation with delay-tolerant computing and cooling demand. Workload conservation ensures completion of deferred tasks, while terminal thermal constraints enforce recovery of the facility’s thermal state. A marginal valuation condition relates load-shifting benefits to nodal electricity prices, recovery consumption, and service costs. Reproducible comparisons assess individual and coordinated computing and cooling controls and identify conditions under which flexibility provides economic value. The framework is evaluated on the IEEE 39-bus system with a 700 700 MW data center load. The data center can adjust up to 20 % 20\\% of its demand, and coordinated demand response reduces its operating cost by 5 % 5\\% . Index Terms: Cooling, data centers, demand response, economic dispatch, workload scheduling."
+  },
+  {
+   "key": "arxiv:2612.43933",
+   "source": "arXiv",
+   "id": "2612.43933",
+   "title": "Physics-Informed AI and Stochastic Hybrid Systems for Early Contingency Detection in Data Center-Integrated Power Grids",
+   "abstract": "The integration of hyperscale data centers into electric power systems introduces new challenges for grid reliability and dynamic security. Computational workloads, cooling systems, power electronic interfaces and uninterruptible power supplies can produce rapid demand variations resembling physical or cyber-induced disturbances. This paper proposes a physics-informed spatio-temporal graph neural network method for early detection, identification and risk assessment of contingencies. Continuous grid and data center dynamics are integrated with discrete operating modes and state-dependent stochastic transitions. The proposed method incorporates stochastic hybrid system observer at the inference stage to classify contingencies and data-center operating variations from bus voltages, relative angles, and generator speeds. The accuracy of the contingency detection method is validated on the modified IEEE 39-bus system with 700 MW of integrated data center. The framework provides a basis for physics-consistent monitoring and proactive risk management in power systems with large computational loads.",
+   "authors": [
+    {
+     "name": "Ahmed Alfatlawi",
+     "affiliations": []
+    },
+    {
+     "name": "Masoud H. Nazari",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-27",
+   "url": "https://arxiv.org/abs/2612.43933",
+   "matched_terms": [
+    "data center",
+    "data centers",
+    "data-center",
+    "hyperscale"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Physics-Informed AI and Stochastic Hybrid Systems for Early Contingency Detection in Data Center-Integrated Power Grids Ahmed Alfatlawi Note: Ahmed Alfatlawi acknowledges scholarship support from the Higher Committee for Education Development in Iraq (HCED). Masoud H. Nazari Email: masoud.nazari@wayne.edu Address: Department of Electrical and Computer Engineering, Wayne State University, Detroit, Michigan, USA. Corresponding author: Corresponding author: Masoud H. Nazari. Abstract The integration of hyperscale data centers into electric power systems introduces new challenges for grid reliability and dynamic security. Computational workloads, cooling systems, power electronic interfaces and uninterruptible power supplies can produce rapid demand variations resembling physical or cyber-induced disturbances. This paper proposes a physics-informed spatio-temporal graph neural network method for early detection, identification and risk assessment of contingencies. Continuous grid and data center dynamics are integrated with discrete operating modes and state-dependent stochastic transitions. The proposed method incorporates stochastic hybrid system observer at the inference stage to classify contingencies and data-center operating variations from bus voltages, relative angles, and generator speeds. The accuracy of the contingency detection method is validated on the modified IEEE 39-bus system with 700 MW of integrated data center. The framework provides a basis for physics-consistent monitoring and proactive risk management in power systems with large computational loads. Keywords: Contingency detection, data centers, graph neural networks, topology-informed learning, stochastic hybrid systems."
+  },
+  {
+   "key": "arxiv:2612.43305",
+   "source": "arXiv",
+   "id": "2612.43305",
+   "title": "An Estimation-Based Disturbance Rejection Approach to Enhance the Performance of Modern Data Centers Supplying AI Workloads",
+   "abstract": "Modern data centers (MDCs) house the computational infrastructure associated with artificial intelligence (AI). The AI workloads go back and forth between high- and low-intensity computational phases. Consequently, the power demanded by these MDCs varies rapidly. With the growing adoption of AI, this unique power signature of MDCs, and its effect on the power system, demand critical attention. In general, MDCs can operate in two distinct modes: grid-connected mode and islanded mode. In this paper, we analyze the issues regarding these modes of MDCs. In particular, when the MDC is grid-connected, these loads can induce undesired forced oscillations; when the MDC is islanded but intends to connect to the grid, these loads impose difficulty in meeting resynchronization requirements. The proposed grid-friendly, load-aware, and data-driven countermeasures to both of these issues include two data-driven load estimation methods, namely a polynomial-based estimator with dynamically varying coefficients and a neural-network-based estimator. Both of these techniques can be applied to the inverter-based resources (IBRs) in MDCs through the supervisory (or plant-level) control of MDCs, in a resource-agnostic manner. We conduct simulation studies using MATLAB/Simulink and OPAL-RT/RT-LAB that, on the one hand, expose the risk that the data center load poses to the power system of the MDC and to the grid, and, on the other hand, validate the efficacy of our proposed solutions in mitigating the risks.",
+   "authors": [
+    {
+     "name": "Bijit Kumar Dey",
+     "affiliations": []
+    },
+    {
+     "name": "Mohammed Tuhin Rana",
+     "affiliations": []
+    },
+    {
+     "name": "Murti Salapaka",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-27",
+   "url": "https://arxiv.org/abs/2612.43305",
+   "matched_terms": [
+    "data center",
+    "data centers"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "An Estimation-Based Disturbance Rejection Approach to Enhance the Performance of Modern Data Centers Supplying AI Workloads Bijit Kumar Dey Mohammed Tuhin Rana Murti Salapaka Abstract Modern data centers (MDCs) house the computational infrastructure associated with artificial intelligence (AI). The AI workloads go back and forth between high- and low-intensity computational phases. Consequently, the power demanded by these MDCs varies rapidly. With the growing adoption of AI, this unique power signature of MDCs, and its effect on the power system, demand critical attention. In general, MDCs can operate in two distinct modes: grid-connected mode and islanded mode. In this paper, we analyze the issues regarding these modes of MDCs. In particular, when the MDC is grid-connected, these loads can induce undesired forced oscillations; when the MDC is islanded but intends to connect to the grid, these loads impose difficulty in meeting resynchronization requirements. The proposed grid-friendly, load-aware, and data-driven countermeasures to both of these issues include two data-driven load estimation methods, namely a polynomial-based estimator with dynamically varying coefficients and a neural-network-based estimator. Both of these techniques can be applied to the inverter-based resources (IBRs) in MDCs through the supervisory (or plant-level) control of MDCs, in a resource-agnostic manner. We conduct simulation studies using MATLAB/Simulink and OPAL-RT/RT-LAB that, on the one hand, expose the risk that the data center load poses to the power system of the MDC and to the grid, and, on the other hand, validate the efficacy of our proposed solutions in mitigating the risks. Index Terms: Artificial intelligence, data-driven control, grid-forming technology, modern data center."
+  },
+  {
+   "key": "arxiv:2612.42955",
+   "source": "arXiv",
+   "id": "2612.42955",
+   "title": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks",
+   "abstract": "Language model inference is shifting toward agentic tasks that run for hundreds of model turns, so deployments should be evaluated per completed task rather than per model query. Completing a task spans the models that run, the middleware that serves them, and the machines they run on. We call this decision space the Intelligence Control Plane and one instantiation within it an Intelligence System, and we measure completed-task cost in dollars and joules across 18 model tiers on TerminalBench V2.1, SWE-bench Verified, GAIA, and Terminal-Bench 4.0. We find that a simple structure, local-first escalation, performs strongly: a local model attempts every task, and only its observed failures escalate, first to an open-weight model on owned accelerators and then to a provider model. On TerminalBench V2.1 this Intelligence System keeps 75.1% of tasks on a laptop and sends 7.6% to a closed-source provider, reaching 86.3% at $53\\times$ lower cost than the Claude Fable 5.1 anchor on owned hardware, and on that basis no single model we measure is both more accurate and cheaper. The laptop draws more joules per solved task than a datacenter accelerator serving sixteen agents, but the deployment owns it rather than renting it, so each task is charged only for electricity. Local-first escalation repeats its result on SWE-bench Verified but not on GAIA, where local failures are hard to observe, or Terminal-Bench 4.0, where the local model rarely succeeds; there the most accurate system starts from the open-weight model. Which system is cheapest depends on the accuracy target and on whether accelerators are owned or rented, so a deployment should fix a strategy rather than a configuration and re-select models, middleware, and machines as new ones become available",
+   "authors": [
+    {
+     "name": "Jon Saad-Falcon",
+     "affiliations": []
+    },
+    {
+     "name": "Avanika Narayan",
+     "affiliations": []
+    },
+    {
+     "name": "Catherine Deng",
+     "affiliations": []
+    },
+    {
+     "name": "Ravenor Davion",
+     "affiliations": []
+    },
+    {
+     "name": "Elliot Slusky",
+     "affiliations": []
+    },
+    {
+     "name": "Amirreza Zeinali",
+     "affiliations": []
+    },
+    {
+     "name": "Matthew Hart",
+     "affiliations": []
+    },
+    {
+     "name": "John Hennessy",
+     "affiliations": []
+    },
+    {
+     "name": "Azalia Mirhoseini",
+     "affiliations": []
+    },
+    {
+     "name": "Christopher Ré",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.CL",
+    "cs.DC",
+    "cs.LG"
+   ],
+   "primary_category": "cs.CL",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42955",
+   "matched_terms": [
+    "datacenter"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "The Intelligence Control Plane: Optimizing Intelligence per Joule and per Dollar for Agentic Tasks Jon Saad-Falcon ∗1 Avanika Narayan ∗1 Catherine Deng ∗1 Ravenor Davion 1 Elliot Slusky 1 Amirreza Zeinali 1 Matthew Hart 1 John Hennessy 1 Azalia Mirhoseini 1 Christopher Ré 1"
+  },
+  {
+   "key": "arxiv:2612.42657",
+   "source": "arXiv",
+   "id": "2612.42657",
+   "title": "LeanRAN: Toward Energy-Efficient Convergence of Wireless and AI Services on Shared 6G Infrastructure",
+   "abstract": "AI radio access networks (AI-RAN) envision transforming wireless base stations into shared computing platforms for wireless and AI services at the edge. However, the growing computational and memory demands of 6G radio processing threaten the energy-efficiency benefits of this convergence. We identify a fundamental source of this inefficiency in the mismatch between wireless physics and radio software. While wireless signals propagate along a limited number of physical paths, existing base stations store and process dense channel state information (CSI) across every antenna and frequency. We introduce LeanRAN, a GPU-based system that performs conventional radio processing tasks directly on physical path representations without reconstructing dense CSI. LeanRAN reduces the computational and memory scaling costs of radio processing while preserving the outputs of dense CSI processing under the same channel model. Across three GPUs with 256 antennas, LeanRAN roughly halves processing time, reduces GPU energy consumption by 41-53%, and supports at least twice as many cells within the same deadline. On shared GPU infrastructure, these savings improve concurrent language model throughput by up to 45% at the same radio update rate.",
+   "authors": [
+    {
+     "name": "Rafid Umayer Murshed",
+     "affiliations": []
+    },
+    {
+     "name": "Elahe Soltanaghai",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.NI",
+    "cs.DC",
+    "eess.SP"
+   ],
+   "primary_category": "cs.NI",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42657",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "LeanRAN: Toward Energy-Efficient Convergence of Wireless and AI Services on Shared 6G Infrastructure Rafid Umayer Murshed Elahe Soltanaghai Abstract AI radio access networks (AI-RAN) envision transforming wireless base stations into shared computing platforms for wireless and AI services at the edge. However, the growing computational and memory demands of 6G radio processing threaten the energy-efficiency benefits of this convergence. We identify a fundamental source of this inefficiency in the mismatch between wireless physics and radio software. While wireless signals propagate along a limited number of physical paths, existing base stations store and process dense channel state information (CSI) across every antenna and frequency. We introduce LeanRAN, a GPU-based system that performs conventional radio processing tasks directly on physical path representations without reconstructing dense CSI. LeanRAN reduces the computational and memory scaling costs of radio processing while preserving the outputs of dense CSI processing under the same channel model. Across three GPUs with 256 antennas, LeanRAN roughly halves processing time, reduces GPU energy consumption by 41–53%, and supports at least twice as many cells within the same deadline. On shared GPU infrastructure, these savings improve concurrent language model throughput by up to 45% at the same radio update rate. Department of Computer Science, University of Illinois Urbana-Champaign {rum3, elahe}@illinois.edu"
+  },
+  {
+   "key": "arxiv:2612.42567",
+   "source": "arXiv",
+   "id": "2612.42567",
+   "title": "PCOR: Predictive Collective-Aware Orbital Routing for Space-Based AI Compute Clusters",
+   "abstract": "Clusters of low Earth orbit (LEO) satellites with artificial intelligence (AI) accelerators and free-space optical (FSO) links are being explored as space-based AI data centers. In the absence of failures, inter-satellite connectivity remains fixed, while orbital motion causes predictable variations in link distances and capacities. Training traffic is dominated by synchronous all-reduce, which sums the satellites' gradients and returns the sum to all. A single radiation-induced satellite failure can interrupt the all-reduce operation. We propose Predictive Collective-Aware Orbital Routing (PCOR) to accelerate all-reduce and recover quickly from failures. On the ground, PCOR precomputes time-indexed unicast tables with node-disjoint backup paths, all-reduce rings from edge-disjoint spanning trees, backup rings for up to two failed satellites, and a schedule of high-bandwidth periods. On board, every routing decision is a table lookup. We prove that a ring built from a maximum spanning tree attains the largest bottleneck bandwidth of any ring. In simulations of an 81-satellite cluster training a 70-billion-parameter model, adaptively splitting the gradient across two or three edge-disjoint trees makes all-reduce 1.95 times faster than a single per-snapshot ring. Recomputing a single ring at every snapshot shortens the mean all-reduce time by 7.1% relative to the best fixed ring, and deferring all-reduce to high-bandwidth periods shortens it by a further 9.9\\%, excluding waiting time. Both gains vanish once bottleneck links reach the transceiver rate limit. Backup rings take over within 0.4~s of a failure, raising seven-day training throughput by 5.2% over per-snapshot rings that wait for the reboot. With three node-disjoint paths, at least one route between the source and destination remains available if up to two intermediate satellites fail.",
+   "authors": [
+    {
+     "name": "Samiru Gayan",
+     "affiliations": []
+    },
+    {
+     "name": "Hazer Inaltekin",
+     "affiliations": []
+    },
+    {
+     "name": "Chanula Luckshan",
+     "affiliations": []
+    },
+    {
+     "name": "Vinay Mohan",
+     "affiliations": []
+    },
+    {
+     "name": "Wonjae Shin",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SP",
+    "cs.NI"
+   ],
+   "primary_category": "eess.SP",
+   "date": "2026-12-26",
+   "url": "https://arxiv.org/abs/2612.42567",
    "matched_terms": [
     "data centers"
    ],
-   "screened_on": "title only",
-   "affiliation_source": "not available yet"
+   "screened_on": "title+abstract",
+   "affiliation_block": "PCOR: Predictive Collective-Aware Orbital Routing for Space-Based AI Compute Clusters Samiru Gayan Hazer Inaltekin Chanula Luckshan Vinay Mohan and Wonjae Shin † † thanks: This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible. † † thanks: S.˜Gayan and C.˜Luckshan are with the Department of Electronic and Telecommunication Engineering, University of Moratuwa, Katubedda 10400, Sri Lanka. † † thanks: H.˜Inaltekin is with the School of Engineering, Macquarie University, North Ryde, NSW 2109, Australia. † † thanks: V.˜Mohan and W.˜Shin are with the School of Electrical Engineering, Korea University, Seoul 02841, South Korea. † † thanks: Corresponding author: Wonjae Shin (e-mail: wjshin@korea.ac.kr). Abstract Clusters of low Earth orbit (LEO) satellites with artificial intelligence (AI) accelerators and free-space optical (FSO) links are being explored as space-based AI data centers. In the absence of failures, inter-satellite connectivity remains fixed, while orbital motion causes predictable variations in link distances and capacities. Training traffic is dominated by synchronous all-reduce, which sums the satellites’ gradients and returns the sum to all. A single radiation-induced satellite failure can interrupt the all-reduce operation. We propose Predictive Collective-Aware Orbital Routing (PCOR) to accelerate all-reduce and recover quickly from failures. On the ground, PCOR precomputes time-indexed unicast tables with node-disjoint backup paths, all-reduce rings from edge-disjoint spanning trees, backup rings for up to two failed satellites, and a schedule of high-bandwidth periods. On board, every routing decision is a table lookup. We prove that a ring built from a maximum spanning tree attains the largest bottleneck bandwidth of any ring. In simulations of an 81-satellite cluster training a 70-billion-parameter model, adaptively splitting the gradient across two or three edge-disjoint trees makes all-reduce 1.95 times faster than a single per-snapshot ring. Recomputing a single ring at every snapshot shortens the mean all-reduce time by 7.1% relative to the best fixed ring, and deferring all-reduce to high-bandwidth periods shortens it by a further 9.9%, excluding waiting time. Both gains vanish once bottleneck links reach the transceiver rate limit. Backup rings take over within 0.4 s of a failure, raising seven-day training throughput by 5.2%"
+  },
+  {
+   "key": "arxiv:2612.42181",
+   "source": "arXiv",
+   "id": "2612.42181",
+   "title": "Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes",
+   "abstract": "Can a multi-turn large language model (LLM) service deliver a promised power reduction without shifting demand into recovery or sacrificing completed work? We present a measurement-driven framework for auditing power flexibility in stateful LLM serving across four contract dimensions: metering boundary, compliance window, recovery budget, and service obligation. Hardware measurements reveal two limitations of peak power as a proxy for deliverable flexibility. First, restricting key-value (KV) cache capacity increases energy per completed agent by factors of 2.40-2.87 on RTX 6000 Ada and 2.15 on H800 NVL, despite zero scheduler preemptions on Ada. Cache hit rates collapse at model-dependent occupancy levels, challenging universal KV safety thresholds. Second, staggering two GPU replicas by half a cycle reduces the 95th percentile of 500 ms power by 60.8 W on average across ten paired workloads, yet increases above-cap energy in 15 s windows in three. A separate throttling action satisfies the event power cap but incurs a 536.7 J recovery rebound against a 250 J budget. A complementary 250 MW site simulation shows that one policy meets its admission target by accepting 24 additional synthetic workflow cohorts while rejecting 120.12 MWh more lifetime demand. Across six blind hardware action families, our audit identifies all three deliverable actions without false approvals and saves 150 GPU-seconds relative to exhaustive probing. A simple heuristic matches these decisions without probing. Extending the recovery window from 15 to 30 s under the same budget invalidates two approvals. These findings demonstrate that lower peak power alone does not establish deliverable flexibility. Credible power commitments require joint accounting of execution efficiency, temporal compliance, recovery rebound, and service outcomes.",
+   "authors": [
+    {
+     "name": "Jiaheng Huang",
+     "affiliations": []
+    },
+    {
+     "name": "Dingfeng Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Huck Boon Soon",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY",
+    "cs.DC",
+    "cs.PF"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.42181",
+   "matched_terms": [
+    "gpu",
+    "large language model",
+    "llm"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Hardware Cliffs and the Limits of State Exposure: Serving Multi-Turn LLM Agents under Connect-and-Manage Power Envelopes CCS: Hardware Power estimation and optimization CCS: Computer systems organization Distributed architectures CCS: Computing methodologies Artificial intelligence Jiaheng Huang Affiliation: NVIDIA , Shenzhen , China email: kilianh@nvidia.com , Dingfeng Wang Affiliation: NVIDIA , Shenzhen , China email: dwang@nvidia.com and Huck Boon Soon Affiliation: NVIDIA , Shenzhen , China email: hsoon@nvidia.com © none Abstract. Can a multi-turn LLM service deliver a promised power reduction without shifting demand into recovery or sacrificing completed work? We audit power-control actions against four contract terms: the metering boundary, compliance window, recovery budget, and service obligation. GPU measurements reveal two limits of peak power as a proxy for flexibility. Restricting the key–value cache increased energy per completed agent by a factor of 2.40 2.40 – 2.87 2.87 on RTX 6000 Ada and 2.15 2.15 on H800 NVL. The Ada runs recorded no scheduler preemptions. Cache hit rates dropped at different occupancy levels across models. Staggering two GPUs by half a cycle reduced the 95 95 th percentile of 500 500 ms power by 60.8 60.8 W on average across ten paired workloads. Yet energy above the cap in 15 15 s windows rose in three. A separate throttling action met the event cap but produced a 536.7 536.7 J recovery rebound against a 250 250 J budget. In a separate 250 250 MW site simulation, one policy met an admission target by accepting 24 24 more synthetic workflow cohorts while rejecting an additional 120.12 120.12 MWh of lifetime demand. Across six blind hardware tests, the audit identified all three deliverable actions without false approvals and saved 150 150 GPU-seconds relative to exhaustive probing. A simple rule matched these decisions without probing. Extending the recovery window from 15 15 to 30 30 s at the same 250 250 J budget invalidated two approvals. These results show how contract terms change decisions, not how reliably the audit generalizes to production. Keywords: LLM serving, KV cache, GPU power capping, connect-and-manage, data center energy flexibility, power auditing"
+  },
+  {
+   "key": "arxiv:2612.41953",
+   "source": "arXiv",
+   "id": "2612.41953",
+   "title": "InvisiViT: Disaggregated VLM Pretraining at Near-LLM Speed",
+   "abstract": "Existing VLM training systems face an undesirable trade-off between the operational simplicity of disaggregation and the execution efficiency of co-location. We present InvisiViT, a disaggregated VLM pretraining system that brings VLM training close to the execution efficiency of LLM training. The key insight behind InvisiViT is that two intrinsic asymmetries of VLMs can be exploited to eliminate vision-induced bubbles: first, the vision model (e.g., ViT) can cheaply reconstruct its activations from raw inputs, allowing InvisiViT to break the memory-induced dependencies of 1F1B scheduling and advance visual feature production independently of backward progress; second, text-only sequences are inherently independent of vision computation, allowing InvisiViT to repack and reorder microbatches to hide vision computation at both update boundaries. InvisiViT also exploits media reuse to minimize redundant cross-datacenter data transfers. On a cluster with up to 272 GPUs running dense and MoE Qwen3.5 models, InvisiViT achieves 1.23$\\times$--1.56$\\times$ the throughput of disaggregated baselines and 1.03$\\times$--1.22$\\times$ that of the co-located baseline.",
+   "authors": [
+    {
+     "name": "Fan Zhang",
+     "affiliations": []
+    },
+    {
+     "name": "Yuheng He",
+     "affiliations": []
+    },
+    {
+     "name": "Shaoxun Zeng",
+     "affiliations": []
+    },
+    {
+     "name": "Yang Yu",
+     "affiliations": []
+    },
+    {
+     "name": "Xinyu Gao",
+     "affiliations": []
+    },
+    {
+     "name": "Youmin Chen",
+     "affiliations": []
+    },
+    {
+     "name": "Feifei Zhang",
+     "affiliations": []
+    },
+    {
+     "name": "Jijun Chi",
+     "affiliations": []
+    },
+    {
+     "name": "Xuyang Ao",
+     "affiliations": []
+    },
+    {
+     "name": "Laiyi Li",
+     "affiliations": []
+    },
+    {
+     "name": "Shaohong Fu",
+     "affiliations": []
+    },
+    {
+     "name": "Wenteng Liang",
+     "affiliations": []
+    },
+    {
+     "name": "Yinuo Zhao",
+     "affiliations": []
+    },
+    {
+     "name": "Yuwen Chen",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-25",
+   "url": "https://arxiv.org/abs/2612.41953",
+   "matched_terms": [
+    "datacenter"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "InvisiViT: Disaggregated VLM Pretraining at Near-LLM Speed Fan Zhang Affiliation: WeChat AI, Tencent Yuheng He Affiliation: Shanghai Jiao Tong University Shaoxun Zeng Affiliation: WeChat AI, Tencent Yang Yu Affiliation: WeChat AI, Tencent Xinyu Gao Affiliation: WeChat AI, Tencent Youmin Chen Affiliation: Shanghai Jiao Tong University Feifei Zhang Affiliation: WeChat AI, Tencent Jijun Chi Affiliation: WeChat AI, Tencent Xuyang Ao Affiliation: WeChat AI, Tencent Laiyi Li Affiliation: WeChat AI, Tencent Shaohong Fu Affiliation: WeChat AI, Tencent Wenteng Liang Affiliation: WeChat AI, Tencent Yinuo Zhao Affiliation: WeChat AI, Tencent Yuwen Chen Affiliation: WeChat AI, Tencent Abstract Existing VLM training systems face an undesirable trade-off between the operational simplicity of disaggregation and the execution efficiency of co-location. We present InvisiViT, a disaggregated VLM pretraining system that brings VLM training close to the execution efficiency of LLM training. The key insight behind InvisiViT is that two intrinsic asymmetries of VLMs can be exploited to eliminate vision-induced bubbles: first, the vision model (e.g., ViT) can cheaply reconstruct its activations from raw inputs, allowing InvisiViT to break the memory-induced dependencies of 1F1B scheduling and advance visual feature production independently of backward progress; second, text-only sequences are inherently independent of vision computation, allowing InvisiViT to repack and reorder microbatches to hide vision computation at both update boundaries. InvisiViT also exploits media reuse to minimize redundant cross-datacenter data transfers. On a cluster with up to 272 GPUs running dense and MoE Qwen3.5 models, InvisiViT achieves 1.23 × \\times –1.56 × \\times the throughput of disaggregated baselines and 1.03 × \\times –1.22 × \\times that of the co-located baseline. 1 1 footnotetext: Equal contribution. 2 2 footnotetext: Corresponding author: Youmin Chen ( chenyoumin@sjtu.edu.cn ). 3 3 footnotetext: Work done during an internship at Tencent."
   }
  ],
  "title_only_final": [
   {
    "source": "Applied Energy",
-   "title": "Reactor-informed techno-economic assessment of a transoceanic power-to-chemical-to-power supply chain via a liquid organic hydrogen carrier: A multi-energy integrated framework",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129636"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-geometry spatiotemporal learning for photovoltaic power: Single- and multi-site forecasting with missing-data robustness and attention-driven fusion",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129581"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Corrigendum to “Adaptive modular transfer learning for model predictive control in robust building operations” [Appl. Energy 430 (2026) 129493]",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129627"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Degradation-aware model predictive control of second-life batteries for PV-integrated buildings under day-ahead pricing",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129537"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Transferring laboratory cell aging models to field battery storage systems: Quantifying uncertainty in lifetime predictions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129591"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "ATLAS: Assessment of exTreme event impacts on LArge-scale power systems via Synthetic augmentation",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129595"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Unlocking liquidity in cross-regional energy markets with an automated market maker-based exchange mechanism",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129599"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A data-driven phase-type structured Markov framework for power-market operating environment modeling with an application to energy storage systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129656"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Integrated predictive speed planning and multi-objective reinforcement learning optimization energy management for fuel cell mobile robots under varying scenarios",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129629"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Dynamic support method for zero‑carbon operation of parks via virtual direct supply of green power",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129586"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Triple-robust defense for PV-rich cyber–physical distribution systems under coordinated physical and observation attacks",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129587"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Uniform-light vertical agrivoltaics for mitigating shading stress and enhancing agri-energy synergy",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129639"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Advancing multi-source heat pump systems with temperature-humidity independent control: Full-scale field experiments, performance characterization, and predictive scheduling in cold climates",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129511"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A data-driven distributionally robust expansion planning framework for power systems under cross-timescale renewable uncertainty",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129585"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-level energy density analysis of solid-state hydrogen storage: from materials to devices, power systems, and application scenarios",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129616"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Load-dependent coupling of lateral Pt allocation and operating conditions governs power–thermal trade-offs in PEM fuel cells",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129611"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Physics-guided hybrid deep learning for physically consistent and robust output forecasting of multi-energy complementary power systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129621"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Cloud-edge collaborative diagnosis of battery internal short circuits using simulation-assisted semi-supervised broad learning",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129594"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Predictive energy management for extended-range hybrid mining trucks: A multi-objective framework integrating driving condition forecasting and life-cycle assessment",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129638"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Corrigendum to “A capability-margin-aware power control method for DFIG-based wind farms with energy storage systems” [Appl. Energy 430 (2027) 129501]",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129624"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Physics-informed health state decoupling and interpretable prediction for fuel cell systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129625"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Coordinated planning of grid-forming BESS and synchronous condensers for frequency and voltage support in renewable energy station groups",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129563"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multi-timescale community integrated energy management via adaptive hierarchical deep reinforcement learning with strategy–control coordination",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129589"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Repurposing firewater infrastructure for city-scale building-to-grid flexibility",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129626"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Data-informed bi-level planning of battery-swapping infrastructure for heavy-duty electric trucks: A single-route case study",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129628"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Artificial intelligence-guided discovery and design of carbon-based materials for energy storage: Progress, challenges, and future perspectives",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129635"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Path-dependent planning of green hydrogen infrastructure for industrial decarbonization under uncertainty",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129623"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Exergoeconomic scheduling of a renewable-powered ethylene glycol oxidation-assisted hydrogen and formate co-production system",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129558"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Deployment-oriented and sample-efficient reinforcement learning for energy management in air-cooled PEMFC-powered UAVs",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129619"
-  },
-  {
-   "source": "Nature Energy",
-   "title": "Homogenizing cations in wide-bandgap perovskites with a self-assembled molecule for air-processed perovskite–organic tandem modules",
-   "url": "https://doi.org/10.1038/s41560-026-02140-4"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: The efficacy, immunogenicity and safety of the LZ901 vaccine for herpes zoster virus in adults 40 years of age or older: a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
-   "url": "https://doi.org/10.1038/s41467-026-81060-z"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Health risks of living alone and loneliness vary systematically across 58 nations",
-   "url": "https://doi.org/10.1038/s41467-026-81273-2"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Inhibition of cytoplasmic EZH2 induces antitumor activity through stabilization of the DLC1 tumor suppressor protein",
-   "url": "https://doi.org/10.1038/s41467-026-78750-z"
-  },
-  {
-   "source": "Nature Communications",
-   "title": "Author Correction: Spectral decoupling regulation through targeted ion migration in electro-optical resonators",
-   "url": "https://doi.org/10.1038/s41467-026-80584-8"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Dual-path heat transfer analysis of thermal runaway propagation in lithium-ion battery modules with busbar thermal bridges and insulation spacers",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129631"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "A distributionally robust flexibility coordination framework for multi-area distribution energy systems with heterogeneous resources and discrete operational decisions",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129633"
-  },
-  {
-   "source": "Applied Energy",
-   "title": "Multidimensional assessment of the dynamic operation of PV-integrated electric-heat hybrid energy storage central air-conditioning system",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129579"
-  }
- ],
- "pending_items": [
-  {
-   "source": "Applied Energy",
    "title": "Statistical feature extraction based probabilistic forecasting of source-load across multiple scenarios",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129578",
-   "first_seen": "2026-12-24"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129578"
   },
   {
    "source": "Applied Energy",
    "title": "Investigation of water, gas, thermal, and electrical distribution characteristics in unitized regenerative proton exchange membrane fuel cells under constant electrode mode",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129658",
-   "first_seen": "2026-12-24"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129658"
   },
   {
    "source": "Applied Energy",
    "title": "Forecast value assessment for virtual power plants in two-settlement markets: A measurement protocol",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129600",
-   "first_seen": "2026-12-24"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129600"
   },
   {
    "source": "Applied Energy",
    "title": "Performance retention and bottleneck migration in low-temperature thermochemical energy storage: application-constrained material and reactor co-design",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129642",
-   "first_seen": "2026-12-24"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129642"
   },
   {
    "source": "Applied Energy",
    "title": "A light-conversion radiative cooling photosynthetically active film: Solving greenhouse heat stress under the trend of “global warming”",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129648",
-   "first_seen": "2026-12-24"
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129648"
   },
   {
    "source": "Nature Energy",
    "title": "Publisher Correction: Resilience implications of consumer energy resources control",
-   "url": "https://doi.org/10.1038/s41560-026-02193-5",
-   "first_seen": "2026-12-24"
-  },
+   "url": "https://doi.org/10.1038/s41560-026-02193-5"
+  }
+ ],
+ "pending_items": [
   {
    "source": "TSG",
    "title": "IEEE Transactions on Smart Grid Information for Authors",
@@ -443,10 +708,112 @@
    "title": "Semi-Markov availability scenarios for power plants under extreme weather",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129664",
    "first_seen": "2026-12-28"
+  },
+  {
+   "source": "TSG",
+   "title": "Coordinated Mitigation Method for Violations and Distortions of Voltage in Distribution Networks Considering Frequency Coupling",
+   "url": "https://doi.org/10.1109/tsg.2026.3768681",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TSG",
+   "title": "Federated Multi-Agent Reinforcement Learning for Grid-Aware Electric Vehicle Charging Coordination",
+   "url": "https://doi.org/10.1109/tsg.2026.3768873",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Frequency Propagation",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3768396",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Geographically Distributed Co-Simulation of Power Systems: Time Delay Characterization and Deep Reinforcement Learning Aided Adaptive Compensation",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3768714",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "A Topology-Adaptive Data-Driven Method for Linear Power Flow Approximation",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3768422",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "A Generic Mechanism for Grid Frequency Support From Electrified Traction Loads",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3768393",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Blank Page",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3762701",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "IEEE Transactions on Power Systems Information for Authors",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3762699",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "IEEE Power & Energy Society Publication Information",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3762697",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "TPWRS",
+   "title": "Table of Contents",
+   "url": "https://doi.org/10.1109/tpwrs.2026.3762695",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Hydrogen-thermal Co-storage reactor for renewable energy systems: multi-physics modeling, objective weighting-based evaluation",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129569",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Climate-adjusted performance benchmarking for tropical photovoltaic systems: stochastic frontier and quantile regression analysis of a 50 MW installation at BUI power authority",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129662",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Dynamic performance and power response analysis of distributed energy system consisting of nuclear-driven S-CO2 system and storage battery",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129671",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Cross-chemistry transfer learning of a physics-informed electro-thermal equivalent circuit model for NMC, NCA and LFP lithium-ion cells",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129683",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Generation expansion planning under decision-dependent renewable output uncertainty: An equivalent model transformation approach",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129703",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Endogenous decarbonization of load aggregators in multi-market systems: a bi-level decision framework with TCN-TD3",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129676",
+   "first_seen": "2026-12-29"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "A discrete probabilistic framework for short-term solar irradiance forecasting",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129698",
+   "first_seen": "2026-12-29"
   }
  ],
- "pending_abstract": 20,
+ "pending_abstract": 31,
  "runs_utc": [
-  "2026-12-28T14:01:50+00:00"
+  "2026-12-29T13:25:47+00:00"
  ]
 }
