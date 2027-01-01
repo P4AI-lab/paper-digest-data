@@ -1,54 +1,54 @@
 {
- "date": "2026-12-31",
- "generated_utc": "2026-12-31T12:57:29+00:00",
+ "date": "2027-01-01",
+ "generated_utc": "2027-01-01T13:30:07+00:00",
  "first_run": false,
  "windows": {
   "arxiv_submitted": [
-   "2026-12-27",
-   "2026-12-31"
+   "2026-12-28",
+   "2027-01-01"
   ],
   "journal_doi_created": [
-   "2026-12-25",
-   "2026-12-31"
+   "2026-12-26",
+   "2027-01-01"
   ]
  },
  "sources": [
   {
    "source": "arXiv eess.SY",
    "status": "ok",
-   "in_window": 87,
-   "new": 20,
-   "candidates": 0
+   "in_window": 110,
+   "new": 38,
+   "candidates": 5
   },
   {
    "source": "arXiv cs.DC",
    "status": "ok",
-   "in_window": 87,
-   "new": 24,
-   "candidates": 5
+   "in_window": 90,
+   "new": 17,
+   "candidates": 3
   },
   {
    "source": "arXiv eess.SP",
    "status": "ok",
-   "in_window": 75,
-   "new": 13,
+   "in_window": 81,
+   "new": 22,
    "candidates": 1
   },
   {
    "source": "TSG",
    "journal": "IEEE Transactions on Smart Grid",
    "status": "ok",
-   "in_window": 8,
-   "new": 1,
-   "candidates": 0,
+   "in_window": 10,
+   "new": 5,
+   "candidates": 2,
    "new_with_abstract": 0
   },
   {
    "source": "TPWRS",
    "journal": "IEEE Transactions on Power Systems",
    "status": "ok",
-   "in_window": 11,
-   "new": 1,
+   "in_window": 10,
+   "new": 0,
    "candidates": 0,
    "new_with_abstract": 0
   },
@@ -56,10 +56,10 @@
    "source": "Applied Energy",
    "journal": "Applied Energy",
    "status": "ok",
-   "in_window": 47,
-   "new": 16,
-   "candidates": 1,
-   "new_with_abstract": 4
+   "in_window": 49,
+   "new": 4,
+   "candidates": 0,
+   "new_with_abstract": 2
   },
   {
    "source": "Nature Energy",
@@ -92,42 +92,78 @@
  "errors": [],
  "candidates": [
   {
-   "key": "arxiv:2612.48300",
+   "key": "arxiv:2612.50314",
    "source": "arXiv",
-   "id": "2612.48300",
-   "title": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence",
-   "abstract": "Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer's MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received smashed data via analog-domain MVM; during backward propagation (BP), the cut layer's error signal is computed in the analog domain and fed back to the user device, thereby reducing the computational burden on the user side. The results confirm that the proposed ACE-SL significantly reduces the training latency and energy consumption of users compared with conventional fully digital SL.",
+   "id": "2612.50314",
+   "title": "Fenjue & Sharinga: Dual-Loop Verifiable Recursive Self-Improvement for Extreme Single-Stream and Multi-Concurrency LLM Serving",
+   "abstract": "Interactive reasoning and agentic tool chains make single-stream decoding latency as decisive as cluster throughput, yet production deployments still split bare-metal single-stream runtimes from general-purpose serving engines. We close this divide directly atop vanilla upstream SGLang for sparse Mixture-of-Experts (MoE) DeepSeek-V4.1-Flash serving across two frozen checkpoints (1017 and 1214) without modifying any of the 40 base layers (Delta NLL = 0.0). Our unified zero-intrusion engine combines hardware Programmatic Dependent Launch (PDL) relays, five-branch Device Burst Graphs with frozen-backbone dual-round cyclic drafting (DLoop), exact pigeonhole BlockAmax-Skip pruning (87% fewer sparse-indexer KV-score reads), and batch-gated energy-first dispatch under a fixed power limit. Humans specified the physical models, architectures, and verification contracts. Agents synthesized all CUDA, SASS, and engine optimization code. We introduce Fenjue & Sharinga, an automated Dual-Loop Verifiable Recursive Self-Improvement (RSI) factory pairing offline X-Ray diagnostics with a resident virtual-memory crucible (approximately 16 ms flag-only resets without graph recapture, sub-minute bit-exact screens, and default-off binary equivalence). Across more than 1,500 GPU-tested candidates, it compressed short-to-medium-context BS=1 bring-up across six model families to 1.5-3 days (with full context-length and multi-BS matrix coverage taking 3-7 days) and ruled out six approaches. On vanilla TP8+EP1 SGLang, checkpoint 1017 preserves accuracy on public benchmarks. At T=1.0, a single lossless 1214 engine delivers 1.4k-2.1k tok/s on open chat/code (BS=1), 3.25k tok/s on Fixed8k, and 1.83k tok/s with a 950K-token context. Aggregate pure-decode throughput reaches 14.3k-21.2k tok/s at BS=64. In a separate TP4 test, energy per token falls by a factor of 9.2 from BS=1 to BS=64.",
    "authors": [
     {
-     "name": "Lifeng Wang",
+     "name": "Xiyang Chen",
      "affiliations": []
     },
     {
-     "name": "Yujin Yuan",
+     "name": "Enmao Lv",
      "affiliations": []
     },
     {
-     "name": "Yicheng Yang",
+     "name": "Wei Wei",
      "affiliations": []
     },
     {
-     "name": "Yifei Zhu",
+     "name": "Pengbin Lv",
      "affiliations": []
     },
     {
-     "name": "Jingjing Zhang",
+     "name": "Chenglong Pan",
      "affiliations": []
     },
     {
-     "name": "Tao Yang",
+     "name": "Jingxuan Peng",
      "affiliations": []
     },
     {
-     "name": "Chenyun Dai",
+     "name": "Shuaishuai Han",
      "affiliations": []
     },
     {
-     "name": "Bo Tan",
+     "name": "Guangya Jiang",
+     "affiliations": []
+    },
+    {
+     "name": "Shaojun Luo",
+     "affiliations": []
+    },
+    {
+     "name": "Xin Tang",
+     "affiliations": []
+    },
+    {
+     "name": "Guangyue Chen",
+     "affiliations": []
+    },
+    {
+     "name": "Yinzhen He",
+     "affiliations": []
+    },
+    {
+     "name": "Zheng Zhang",
+     "affiliations": []
+    },
+    {
+     "name": "Jintao Han",
+     "affiliations": []
+    },
+    {
+     "name": "Wenjie Liu",
+     "affiliations": []
+    },
+    {
+     "name": "Xiaojing Shao",
+     "affiliations": []
+    },
+    {
+     "name": "Yao Deng",
      "affiliations": []
     }
    ],
@@ -135,225 +171,408 @@
     "cs.DC"
    ],
    "primary_category": "cs.DC",
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48300",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50314",
    "matched_terms": [
-    "edge server"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "ACE-SL: Analog Computing Empowered Split Learning For Wireless Edge Intelligence Lifeng Wang Yujin Yuan Yicheng Yang Yifei Zhu Affiliation: Jingjing Zhang, Tao Yang, Chenyun Dai, Bo Tan Abstract Fully digital split learning (SL) can impose a heavy computational burden and considerable energy consumption on users, because users have to perform matrix-vector multiplication (MVM) operations in the digital domain and repeatedly exchange activations and gradients with the edge server in every training batch. To address this issue, we propose analog-computing-empowered SL (ACE-SL), an SL training framework that offloads the cut layer’s MVM operations to the analog RF domain. Specifically, during forward propagation (FP), the edge server computes the pre-activation values from the received smashed data via analog-domain MVM; during backward propagation (BP), the cut layer’s error signal is computed in the analog domain and fed back to the user device, thereby reducing the computational burden on the user side. The results confirm that the proposed ACE-SL significantly reduces the training latency and energy consumption of users compared with conventional fully digital SL. Index Terms: Analog computing, Split learning, Energy efficiency."
-  },
-  {
-   "key": "arxiv:2612.48021",
-   "source": "arXiv",
-   "id": "2612.48021",
-   "title": "Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving",
-   "abstract": "Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV state is produced and fetched, while retention determines future prefix accessibility. Optimizing them separately causes hotspot queueing under session affinity, excessive cross-node transfers under load balancing, or premature demotion of active sessions under recency-based eviction. We jointly optimize prefill routing and tiered KV retention to maximize sustainable throughput under a tail time-to-first-token (TTFT) service-level objective (SLO). Both decisions share a structural TTFT cost model accounting for queueing backlog, wait-load overlap, multi-channel link contention, recomputation fallback, and online quantile calibration. We combine single-authority soft-holder residency and hazard-conditioned expected-savings-per-token retention with two routing policies: deadline-bounded minimum-work routing (DB-MinWork) and Erlang-C congestion-priced routing (CP-Route). Discrete-event simulations of 3- and 8-instance prefill pools using synthetic workloads and real Claude Code sessions from AgentX show that our closed-loop policies improve sustainable throughput by 1.33x-1.82x over least-loaded shared-pool dispatch, 1.49x-2.50x over sticky local caching, and 1.12x-1.26x over greedy minimum-TTFT routing. Ablations show that token hit rate (92-94%) poorly predicts tiered-pool capacity, reuse-value retention drives most throughput gains, DB-MinWork reduces cross-node KV reads by 41-54% versus CP-Route (44-60% versus minimum-TTFT), and online quality monitoring with LRU fallback protects against degraded revisit metadata.",
-   "authors": [
-    {
-     "name": "Chaofan Ling",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.48021",
-   "matched_terms": [
+    "gpu",
     "llm"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Chaofan Ling Affiliation: Shenzhen Research Institute of Big Data Email: lingchaofan@sribd.cn Abstract Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill–decode (PD) disaggregated serving clusters with distributed DRAM and SSD key–value (KV) cache pools, request routing and cache retention form a coupled control loop: routing determines where KV state is produced and fetched, while retention determines which prefixes remain fast to access on later turns. Existing systems optimize routing and eviction separately, resulting in hotspot queueing under session affinity, excessive cross-node transfers under load-balanced dispatch, or premature demotion of active sessions under recency-based eviction. We formulate joint prefill routing and tiered KV retention as maximizing sustainable throughput under a tail time-to-first-token (TTFT) service-level objective (SLO). Both decisions share a structural TTFT cost model that accounts for queueing backlog, wait–load overlap, multi-channel link contention, recomputation fallback, and online quantile calibration. Using this cost model, we pair single-authority soft-holder residency and hazard-conditioned expected-savings-per-token retention with two routing policies: deadline-bounded minimum-work routing ( DB-MinWork ) and Erlang-C congestion-priced routing ( CP-Route ). In discrete-event simulations of 3- and 8-instance prefill pools on synthetic workloads and real Claude Code sessions from AgentX, our closed-loop policies raise sustainable throughput by 1.33 × 1.33\\times – 1.82 × 1.82\\times over least-loaded shared-pool dispatch, 1.49 × 1.49\\times – 2.50 × 2.50\\times over sticky local caching, and 1.12 × 1.12\\times – 1.26 × 1.26\\times over greedy minimum-TTFT routing. Ablations show that aggregate token hit rate ( 92 92 – 94 % 94\\% ) poorly predicts capacity in tiered pools, reuse-value retention drives the bulk of the throughput gain while DB-MinWork cuts cross-node KV reads by 41 41 – 54 % 54\\% relative to CP-Route ( 44 44 – 60 % 60\\% relative to minimum-TTFT), and online quality monitoring with LRU fallback protects against degraded revisit metadata. Keywords: LLM serving, prefill–decode disaggregation, KV cache management, cache-aware routing, tiered storage, agentic workloads"
+   "affiliation_block": "(author block not found in HTML)"
   },
   {
-   "key": "arxiv:2612.47940",
+   "key": "arxiv:2612.50220",
    "source": "arXiv",
-   "id": "2612.47940",
-   "title": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving",
-   "abstract": "Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing one stage at a time underutilizes streaming multiprocessors and stalls urgent requests. Although overlapping heterogeneous stages reclaims idle GPU capacity, it introduces asymmetric interference across combinations too numerous to profile. Our characterization of VLA serving reveals that this interference decomposes into per-stage properties when multiple stages run concurrently under CUDA stream priorities. We present ROCADE, a multi-GPU serving system that calibrates each stage against a small reference pool to predict slowdowns for unseen overlaps, guiding cross-GPU dispatch and priority-aware stage scheduling. Across two datacenter GPU generations under heterogeneous multi-model fleets, ROCADE serves up to 2.62$\\times$ as many robots as the strongest baseline while meeting per-variant latency SLOs.",
+   "id": "2612.50220",
+   "title": "Admission Region of Periodic AI Training Loads: Analytical Boundary in Amplitude and Frequency (Long Version)",
+   "abstract": "Synchronous AI training jobs draw power that rises and falls with every iteration. The iteration period can be close to the periods of electromechanical modes and the response times of governors and excitation. Sustained operation is studied on the stable periodic orbit that grows from the operating equilibrium as the swing increases. The security region of an equilibrium is extended to this orbit. For a given mean power and period, a swing belongs to the admission region if, up to this swing, the orbit exists, is stable, and meets every limit. To first order, the largest swing allowed by a limit that applies at every instant is the static margin divided by the peak linear response per unit swing. The smallest such value is the first-order boundary. If the first-order response has a unique and nondegenerate peak, the margin near zero swing is a power series in the swing, with explicit coefficients to fourth order. Under the nearly two-level waveform of a training load, the least margin can switch to another response peak, and the original peak can disappear. If it merges nondegenerately with a neighboring minimum, the margin series converges no further than the swing of the merger, although the orbit remains analytic. The constrained quantity is therefore expanded and truncated at each instant of the cycle, and the least margin is taken afterward. On IEEE 39-bus restoration instances that reach an operating limit under constant reactive demand, the fourth-order prediction is within 0.5% of direct computation on all but two, and within 0.3% wherever the least margin switches peaks. The check by two directly computed orbits detects the two exceptions. In a single-pole model with fixed residue and static margin, admitting a swing at every period requires a decay rate proportional to the swing. The open-source tool GRIP implements the first-order results.",
    "authors": [
     {
-     "name": "Jiyoung Jeong",
+     "name": "Francis Yunhe Hou",
      "affiliations": []
     },
     {
-     "name": "Yelim Han",
-     "affiliations": []
-    },
-    {
-     "name": "Sanghyeon Lee",
-     "affiliations": []
-    },
-    {
-     "name": "Hongbeen Kim",
-     "affiliations": []
-    },
-    {
-     "name": "Jaehyuk Huh",
+     "name": "Wei Sun",
      "affiliations": []
     }
    ],
    "categories": [
-    "cs.DC"
+    "eess.SY"
    ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.47940",
+   "primary_category": "eess.SY",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50220",
    "matched_terms": [
-    "datacenter"
+    "ai training"
    ],
    "screened_on": "title+abstract",
-   "affiliation_block": "Characterizing and Predicting Stage Contention in Heterogeneous Vision-Language-Action Serving Thanks: 1 These authors contributed equally to this work. Jiyoung Jeong 1 , Yelim Han 1 , Sanghyeon Lee, Hongbeen Kim, and Jaehyuk Huh Affiliation: School of Computing, KAIST Daejeon, Republic of Korea {jyjeong, ylhan, leesh6796, hbkim}@casys.kaist.ac.kr, jhhuh@kaist.ac.kr Affiliation: Abstract Robot factories offload heterogeneous vision-language-action (VLA) inference to shared multi-GPU servers under strict latency service-level objectives (SLOs). Executing one stage at a time underutilizes streaming multiprocessors and stalls urgent requests. Although overlapping heterogeneous stages reclaims idle GPU capacity, it introduces asymmetric interference across combinations too numerous to profile. Our characterization of VLA serving reveals that this interference decomposes into per-stage properties when multiple stages run concurrently under CUDA stream priorities. We present Rocade , a multi-GPU serving system that calibrates each stage against a small reference pool to predict slowdowns for unseen overlaps, guiding cross-GPU dispatch and priority-aware stage scheduling. Across two datacenter GPU generations under heterogeneous multi-model fleets, Rocade serves up to 2.62 × \\times as many robots as the strongest baseline while meeting per-variant latency SLOs."
+   "affiliation_block": "Admission Region of Periodic AI Training Loads: Analytical Boundary in Amplitude and Frequency (Long Version) Francis Yunhe Hou † † thanks: Bradley Department of Electrical and Computer Engineering, Virginia Tech, Blacksburg, VA 24061, USA (fyhou@vt.edu). Wei Sun † † thanks: Department of Electrical and Computer Engineering, University of Central Florida, Orlando, FL 32816, USA (sun@ucf.edu). December 2026 Abstract Synchronous AI training jobs draw power that rises and falls with every iteration. The iteration period can be close to the periods of electromechanical modes and the response times of governors and excitation. Sustained operation is studied on the stable periodic orbit that grows from the operating equilibrium as the swing increases. The security region of an equilibrium is extended to this orbit. For a given mean power and period, a swing belongs to the admission region if, up to this swing, the orbit exists, is stable, and meets every limit. To first order, the largest swing allowed by a limit that applies at every instant is the static margin divided by the peak linear response per unit swing. The smallest such value is the first-order boundary. If the first-order response has a unique and nondegenerate peak, the margin near zero swing is a power series in the swing, with explicit coefficients to fourth order. Under the nearly two-level waveform of a training load, the least margin can switch to another response peak, and the original peak can disappear. If it merges nondegenerately with a neighboring minimum, the margin series converges no further than the swing of the merger, although the orbit remains analytic. The constrained quantity is therefore expanded and truncated at each instant of the cycle, and the least margin is taken afterward. On IEEE 39-bus restoration instances that reach an operating limit under constant reactive demand, the fourth-order prediction is within 0.5% of direct computation on all but two, and within 0.3% wherever the least margin switches peaks. The check by two directly computed orbits detects the two exceptions. In a single-pole model with fixed residue and static margin, admitting a swing at every period requires a decay rate proportional to the swing. The open-source tool GRIP implements the first-order results. Keywords: AI data center, periodic load, weak grid, island, admission region, periodic orbit, margin series, boundary prediction, frequency response, resonance. Contents 1 Introduction 2 Physical p"
   },
   {
-   "key": "arxiv:2612.47588",
+   "key": "arxiv:2612.50191",
    "source": "arXiv",
-   "id": "2612.47588",
-   "title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
-   "abstract": "In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies have systematically explored how to exploit multimodal observations from the fixed viewpoints of base stations (BSs) and the moving viewpoints of UAVs, independently or jointly, to support diverse communication tasks. To address this gap, we propose a unified large multimodal model (LMM)- empowered architecture for low-altitude UAV communications that supports BS-side sensing, UAV-side sensing, and joint airground sensing. The proposed architecture incorporates wireless propagation knowledge, scenario descriptions, and task requirements into task-specific prompts that guide the LMM in fusing environmental observations, UAV motion information, and wireless measurements to establish associations between multimodal observations and wireless propagation. We systematically examine five key enabling technologies for the practical deployment of the proposed architecture, focusing on the challenges they address, their implementation mechanisms, and their potential benefits. Building on this architecture, we develop tailored schemes for six representative communication tasks and illustrate how LMM predictions can benefit estimation, optimization, and decision-making in communication systems. We further conduct a simulation study on low-altitude channel estimation. Simulation results demonstrate that vision-aided LMM schemes outperform the considered baselines and that joint air-ground sensing further improves channel estimation accuracy over single-sided sensing. Finally, we discuss key challenges concerning consistency, reliability, generalizability, and deployment feasibility and outline future research directions.",
+   "id": "2612.50191",
+   "title": "Transform-free time-domain demodulation and end-to-end neural network for optical frequency-domain reflectometry",
+   "abstract": "Existing distributed strain demodulation in optical frequency-domain reflectometry relies on Fourier-transformed intensity-correlation or phase-based methods, where intensity cross-correlation suffers from spectral windowing and low-overlap false peaks under large strain while phase tracking fails under unwrapping ambiguity. Here we propose a transform-free time-domain demodulation method and, built directly on this principle, an end-to-end time-domain neural network architecture that recover signed distributed strain straight from paired real beat waveforms without any Fourier transform. Our deterministic method, LagLens, decouples strain-induced inter-sweep time displacement from position-encoding internal delays via fixed quadrature projections and spatial consensus. Extending this principle into a compact network, SweepWeave jointly learns waveform encoding, sparse cross-sweep time-segment pairing and continuous strain readout. On simulated 63-m fibres under a 2-GHz sweep, LagLens and SweepWeave achieve near-full-range single-reference recovery across 95.2% and 94.4% of the sweep and resolve 20 and 12-$\\mathrm{n}\\varepsilon$ increments over 5 m, surpassing enhanced spectral-correlation and spectral-input neural baselines while SweepWeave requires only 0.534 GFLOP and 0.384 ms resident GPU latency per pair. Both routes demonstrate loop-consistent fixed-reference tracking across 5,500 piezoelectric sweeps and cut nominal-mould error on archived epoxy-curing scans from 223.3 to 36.5 $μ\\varepsilon$ after lightweight decoder adaptation, establishing a fast, wide-range and high-resolution time-domain sensing paradigm.",
    "authors": [
     {
-     "name": "Jiayang Wan",
+     "name": "Zikang Liu",
      "affiliations": []
     },
     {
-     "name": "Yafei Wang",
+     "name": "Weilin Xie",
      "affiliations": []
     },
     {
-     "name": "Zheng Lin",
+     "name": "Xiang Zheng",
      "affiliations": []
     },
     {
-     "name": "Wenjin Wang",
+     "name": "Yide Huang",
      "affiliations": []
     },
     {
-     "name": "Shi Jin",
+     "name": "Zhaoheng Liu",
      "affiliations": []
     },
     {
-     "name": "Tony Q. S. Quek",
+     "name": "Bowen Li",
      "affiliations": []
     },
     {
-     "name": "Bjorn Ottersten",
+     "name": "Congfan Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Qiang Yang",
+     "affiliations": []
+    },
+    {
+     "name": "Wei Wei",
+     "affiliations": []
+    },
+    {
+     "name": "Yi Dong",
      "affiliations": []
     }
    ],
    "categories": [
+    "physics.optics",
     "eess.SP"
    ],
-   "primary_category": "eess.SP",
-   "date": "2026-12-30",
-   "url": "https://arxiv.org/abs/2612.47588",
+   "primary_category": "physics.optics",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50191",
    "matched_terms": [
-    "edge computing"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges Jiayang Wan Yafei Wang Zheng Lin Wenjin Wang Shi Jin Tony Q. S. Quek Bjorn Ottersten † † thanks: Jiayang Wan, Yafei Wang, and Wenjin Wang are with the National Mobile Communications Research Laboratory, Southeast University, Nanjing 210096, China, and also with Purple Mountain Laboratories, Nanjing 211100, China (e-mail: {jywan, wangyf, wangwj}@seu.edu.cn). † † thanks: Z. Lin is with the Interdisciplinary Centre for Security, Reliability and Trust (SnT), University of Luxembourg, L-1855 Luxembourg, Luxembourg (e-mail: zhenglin@ieee.org). † † thanks: S. Jin is with the National Mobile Communications Research Laboratory, Southeast University, Nanjing 210096, China (e-mail: jinshi@seu.edu.cn). † † thanks: Tony Q. S. Quek is with the Information Systems Technology and Design Pillar, Singapore University of Technology and Design, Singapore 487372, and also with the Yonsei Frontier Laboratory, Yonsei University, Seoul 03722, South Korea (e-mail: tonyquek@sutd.edu.sg). † † thanks: Bjorn Ottersten is with the Interdisciplinary Centre for Security, Reliability and Trust (SnT), University of Luxembourg, 1855 Luxembourg, Luxembourg (e-mail: bjorn.ottersten@uni.lu). Abstract In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies have systematically explored how to exploit multimodal observations from the fixed viewpoints of base stations (BSs) and the moving viewpoints of UAVs, independently or jointly, to support diverse communication tasks. To address this gap, we propose a unified large multimodal model (LMM)-empowered architecture for low-altitude UAV communications that supports BS-side sensing, UAV-side sensing, and joint air-ground sensing. The proposed architecture incorporates wireless propagation knowledge, scenario descriptions, and task requirements into task-specific prompts that guide the LMM in fusing environmental observations, UAV motion information, and wireless measurements to establish associations between multimodal observations and wireless propagation. We systematically examine five key enabling technologies for the practical deployment of the proposed architecture, focusing on the challenges they address, their implementa"
-  },
-  {
-   "key": "arxiv:2612.47389",
-   "source": "arXiv",
-   "id": "2612.47389",
-   "title": "Interconnect Studio: A Unified Framework for Constructing, Analysing, Stress-Testing and Publishing Interconnection Networks",
-   "abstract": "Research on interconnection networks for parallel computers, data centres and networks-on- chip repeatedly follows the same chain of work: build a topology, compute its structural parameters, test claimed properties on small instances, study its behaviour under faults, try routing algorithms, and finally draw figures and tabulate comparisons. These steps are often carried out with separate tools and one-off scripts, which makes results harder to reproduce and lets figures drift away from the numbers they illustrate. This paper describes Interconnect Studio, a framework that covers the whole chain with a single engine, usable as a self-contained web page, as a Node.js library and from the command line. It provides 34 built-in network families and several ways to define new ones; structural, fault-tolerance, embedding, routing and simulation analyses, including Eulerian circuits and minimum trail decompositions under faults; witnesses that are checked before they are reported; answers explicitly labelled as exact, bounded or unknown; and publication-oriented vector figures and LATEX tables generated from a declarative description. We describe its architecture and main algorithms, check its output through 476 comparisons with closed-form values, an independent brute-force program, exhaustive spanning-tree checks and exhaustive search for trail decompositions, and illustrate it with a case study on hypercube variants. All figures of networks in this paper were produced with the framework itself.",
-   "authors": [
-    {
-     "name": "Aymen Takie Eddine Selmi",
-     "affiliations": []
-    },
-    {
-     "name": "Mohamed Faouzi Zerarka",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-29",
-   "url": "https://arxiv.org/abs/2612.47389",
-   "matched_terms": [
-    "data centres"
-   ],
-   "screened_on": "title+abstract",
-   "affiliation_block": "Interconnect Studio : A Unified Framework for Constructing, Analysing, Stress-Testing and Publishing Interconnection Networks [Aymen Takie Eddine SELMI] Affiliation: [RLP Laboratory, Biskra, Algeria] [University of Batna, Batna, Algeria] [aymentakieeddine.selmi@univ-batna.dz] [Mohamed Faouzi ZERARKA] Affiliation: [RLP Laboratory, Biskra, Algeria] [faouzi.zerarka@univ-biskra.dz ] Abstract Research on interconnection networks for parallel computers, data centres and networks-on-chip repeatedly follows the same chain of work: build a topology, compute its structural parameters, test claimed properties on small instances, study its behaviour under faults, try routing algorithms, and finally draw figures and tabulate comparisons. These steps are often carried out with separate tools and one-off scripts, which makes results harder to reproduce and lets figures drift away from the numbers they illustrate. This paper describes Interconnect Studio , a framework that covers the whole chain with a single engine, usable as a self-contained web page, as a Node.js library and from the command line. It provides 34 built-in network families and several ways to define new ones; structural, fault-tolerance, embedding, routing and simulation analyses, including Eulerian circuits and minimum trail decompositions under faults; witnesses that are checked before they are reported; answers explicitly labelled as exact, bounded or unknown; and publication-oriented vector figures and L a T e X tables generated from a declarative description. We describe its architecture and main algorithms, check its output through 476 comparisons with closed-form values, an independent brute-force program, exhaustive spanning-tree checks and exhaustive search for trail decompositions, and illustrate it with a case study on hypercube variants. All figures of networks in this paper were produced with the framework itself. Keywords: interconnection networks; hypercube variants; fault diameter; embeddings; network simulation; research software; reproducibility."
-  },
-  {
-   "key": "arxiv:2612.47288",
-   "source": "arXiv",
-   "id": "2612.47288",
-   "title": "PPMT: A Scalable and Hardware-Aware Power Measurement Toolkit for Distributed HPC Applications",
-   "abstract": "We present the first release of the Parallel Power Measurement Toolkit (PPMT), a C++20 library with a C interface that measures the energy consumed by user-defined code regions of MPI applications on CPUs (through RAPL) and NVIDIA GPUs (through NVML). PPMT extends the single-process Power Measurement Toolkit (PMT) to distributed memory: it aggregates the measurements of all MPI processes along the hardware topology and reports them per process, per socket, per node and for the whole run. We characterise the instrumentation overhead and the measurement error of the CPU back-end and show that both are small for regions lasting seconds. As a case study, we instrument the radio-interferometric imaging code RICK and run strong-scaling tests from one to eight nodes on the CPU-only (DCGP) and GPU-accelerated (Booster) partitions of the Leonardo supercomputer. PPMT reports the absolute energy-to-solution, time-to-solution and average power of each code region, exposes the load imbalance of the gridding step at socket level, and distinguishes slowdowns caused by waiting on I/O from changes in the power drawn by the hardware. On a single node the CPU partition runs RICK faster and with less energy, while from five nodes on the GPU partition consumes 10--25% less energy at a comparable time-to-solution; the best partition differs from kernel to kernel and changes with scale.",
-   "authors": [
-    {
-     "name": "David Goz",
-     "affiliations": []
-    },
-    {
-     "name": "Giovanni Lacopo",
-     "affiliations": []
-    },
-    {
-     "name": "Cristiano Urban",
-     "affiliations": []
-    },
-    {
-     "name": "Giuliano Taffoni",
-     "affiliations": []
-    },
-    {
-     "name": "Cristina Knapic",
-     "affiliations": []
-    }
-   ],
-   "categories": [
-    "cs.DC",
-    "cs.PF"
-   ],
-   "primary_category": "cs.DC",
-   "date": "2026-12-29",
-   "url": "https://arxiv.org/abs/2612.47288",
-   "matched_terms": [
-    "gpu",
-    "gpus",
-    "hpc",
-    "supercomputer"
+    "gpu"
    ],
    "screened_on": "title+abstract",
    "affiliation_block": "(HTML version not available: HTTPError)"
   },
   {
-   "key": "doi:10.1016/j.apenergy.2026.129645",
-   "source": "journal",
-   "journal": "Applied Energy",
-   "journal_short": "Applied Energy",
-   "doi": "10.1016/j.apenergy.2026.129645",
-   "title": "An LLM-based agent system to prioritize buildings for tree planting by cooling energy saving potential",
-   "abstract": "",
-   "abstract_source": "",
+   "key": "arxiv:2612.50094",
+   "source": "arXiv",
+   "id": "2612.50094",
+   "title": "Grakone: A GPU-Native Differentiable Conic Solver for Decision-Focused Learning in Power Systems",
+   "abstract": "Decision-focused learning has emerged as a new paradigm for power system decision-making, where prediction models are trained to improve downstream decision quality. Its training generally involves two steps: forward optimization under predicted parameters, and backward differentiation to obtain training gradients. However, this process is computationally expensive and may yield numerically unstable gradients at near-degenerate solutions. To address these challenges, this paper proposes and open-sources Grakone, a GPU-native differentiable conic solver. First, the forward optimization computes the optimal solution based on an interior-point method. Then, a perturbation is introduced into the Karush-Kuhn-Tucker (KKT) conditions to obtain a nearby interior point, where the backward differentiation is performed to provide smoothed gradients. A reduced KKT formulation is also derived, which enables the reuse of matrix factorizations between forward and backward computations, thereby accelerating the training process. Finally, the solver is implemented on the GPU to perform batched computations in parallel. Three power system benchmarks covering different problem classes and uncertainty structures are developed to evaluate solver performance. Case studies show that Grakone achieves substantial speedups over existing differentiable optimization solvers while reducing the decision loss.",
    "authors": [
     {
-     "name": "Gowoon Lee",
+     "name": "Hongzhang Sheng",
      "affiliations": []
     },
     {
-     "name": "Sungmin Yoon",
+     "name": "Tingwei Cao",
      "affiliations": []
+    },
+    {
+     "name": "Dunjian Xie",
+     "affiliations": []
+    },
+    {
+     "name": "Yan Xu",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.50094",
+   "matched_terms": [
+    "gpu"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "(HTML version not available: HTTPError)"
+  },
+  {
+   "key": "arxiv:2612.49712",
+   "source": "arXiv",
+   "id": "2612.49712",
+   "title": "A Memory-Efficiency Evaluation Framework for GPU-Based CFD Solvers: Theoretical Lower Bounds, Cost Modeling, and Guided Optimization",
+   "abstract": "In GPU-based 3D computational fluid dynamics (CFD) simulations, memory capacity often limits per-GPU cell count before computational speed becomes the bottleneck, forcing simulations onto more GPUs. However, existing evaluations lack a clear reference metric for how efficiently a solver translates available memory into usable grid capacity. Inspired by the Roofline model, we propose a framework that establishes an algorithm's minimum inherent memory requirement as the theoretical memory lower bound, defines memory efficiency accordingly, and combines it with speed to estimate the required GPU count and total GPU-hour cost. We applied this framework to JANC, a JAX-based 3D reacting flow solver. Module-level and full-step evaluations pinpointed low efficiency in the point-implicit chemical integration and MUSCL reconstruction modules, yielding a baseline full-step efficiency of 7.4% and revealing substantial memory overhead. Analysis traced this overhead mainly to implementation-level redundancy within these modules and numerous intermediate fields retained in global memory across module boundaries. Eliminating internal redundancy and fusing consecutive modules to avoid storing temporary variables raised full-step memory efficiency to 62.8%, enabling a single 16 GB Tesla V100 GPU to accommodate 94.8 million grid cells. Furthermore, Roofline analysis showed a transition from memory-bandwidth-bound to compute-bound execution, achieving more than a sixfold speedup. Cost evaluation for a 3D reacting flow simulation with 100 million grid cells over 10,000 time steps showed that these improvements reduced required GPUs by a factor of 8.5 and lowered total cost from 35.9 to 5.54 GPU-hours, demonstrating the framework's utility in guiding memory optimization for GPU-based CFD solvers.",
+   "authors": [
+    {
+     "name": "Hanbing Zou",
+     "affiliations": []
+    },
+    {
+     "name": "Haotian Chen",
+     "affiliations": []
+    },
+    {
+     "name": "Haocheng Wen",
+     "affiliations": []
+    },
+    {
+     "name": "Bing Wang",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "physics.flu-dyn",
+    "cs.DC"
+   ],
+   "primary_category": "physics.flu-dyn",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.49712",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "A Memory-Efficiency Evaluation Framework for GPU-Based CFD Solvers: Theoretical Lower Bounds, Cost Modeling, and Guided Optimization Hanbing Zou Affiliation: School of Aerospace Engineering, Tsinghua University, Beijing, 100084, PR China Haotian Chen Affiliation: School of Aerospace Engineering, Tsinghua University, Beijing, 100084, PR China Haocheng Wen Email: wen@tsinghua.edu.cn Corresponding author: Corresponding author. Affiliation: Institute for Aero Engine, Tsinghua University, Beijing, 100084, PR China Bing Wang Affiliation: School of Aerospace Engineering, Tsinghua University, Beijing, 100084, PR China Affiliation: Institute for Aero Engine, Tsinghua University, Beijing, 100084, PR China Abstract In GPU-based three-dimensional computational fluid dynamics simulations, memory capacity often becomes the primary bottleneck before computational speed, limiting the number of grid cells per GPU and forcing simulations onto more GPUs. However, existing evaluations lack a clear reference metric to assess a solver’s memory utilization, namely its efficiency in translating available memory into usable grid capacity. Inspired by the Roofline model, which evaluates performance against theoretical limits, this study proposes an evaluation framework that establishes the minimum memory inherently required by a given algorithm as the theoretical memory lower bound, defines memory efficiency accordingly, and combines it with computational speed to estimate the required GPU count and total GPU-hour cost for a target simulation. As a case study, we applied this framework to JANC, a JAX-based three-dimensional reacting flow solver. Evaluating individual modules and the full time step identified relatively low efficiency in the point-implicit chemical integration and MUSCL reconstruction modules and yielded a full-step memory efficiency of 7.4% for the baseline implementation, indicating that the solver’s actual memory footprint was substantially higher than the theoretical lower bound. Further analysis revealed that this memory overhead mainly arose from implementation-level redundancy within these modules and a large number of intermediate fields retained in global memory across module boundaries. To address these two issues, we eliminated the internal redundancy in these modules and fused consecutive modules so that temporary intermediate variables no longer needed to be stored in memory. After optimization, the full-step memory efficiency increased to 62.8%, enabli"
+  },
+  {
+   "key": "arxiv:2612.49663",
+   "source": "arXiv",
+   "id": "2612.49663",
+   "title": "Temperature-Based Predictive Workload Distribution in Data Centers",
+   "abstract": "In data centers, graphics processing units (GPUs) operating at different temperatures can complete the same workload at different times. Higher temperatures can cause GPUs to reduce their clock frequency or pause computation, increasing the workload's overall completion time. This research proposes a predictive, temperature-based scheduling algorithm that distributes batches of independent, double-precision general matrix multiplication (GEMM) tasks among GPUs based on their initial temperatures and predicted performance. A two-node thermal model simulates temperature changes in the silicon die and cooling assembly. We evaluated two thermal control methods, the maximum junction temperature limit (hard limit) and thermal throttling. The hard limit pauses the computation once the GPU reaches 95 degree Celsius, while thermal throttling gradually reduces the clock frequency starting at 90 degree Celsius. Three optimization algorithms, greedy, genetic algorithm, and particle swarm optimization, were compared against uniform allocation and thermal headroom allocation. We performed simulations using 6, 10, 20, and 200 GPUs across ten different initial temperature configurations. We also measured the computational overhead of each algorithm. Compared with uniform allocation, the proposed greedy algorithm reduced average execution time by 3.41% - 3.59% under the hard limit and 2.38% - 2.56% under thermal throttling for workloads averaging 60 GEMM tasks per GPU. The results show that predictive workload distribution can reduce overall computation time while holding GPU temperatures within allowable limits.",
+   "authors": [
+    {
+     "name": "Suraj Datta",
+     "affiliations": []
+    },
+    {
+     "name": "Zheng Liu",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.49663",
+   "matched_terms": [
+    "data centers"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "Temperature-Based Predictive Workload Distribution in Data Centers Suraj Datta 1 , Zheng Liu 2 Affiliation: Affiliation: 1 Department of Computer and Information Science 2 Department of Industrial and Manufacturing Systems Engineering College of Engineering and Computer Science University of Michigan-Dearborn, Dearborn, MI 48128, USA Abstract In data centers, graphics processing units (GPUs) operating at different temperatures can complete the same workload at different times. Higher temperatures can cause GPUs to reduce their clock frequency or pause computation, increasing the workload’s overall completion time. This research proposes a predictive, temperature-based scheduling algorithm that distributes batches of independent, double-precision general matrix multiplication (GEMM) tasks among GPUs based on their initial temperatures and predicted performance. A two-node thermal model simulates temperature changes in the silicon die and cooling assembly. We evaluated two thermal control methods, the maximum junction temperature limit (hard limit) and thermal throttling. The hard limit pauses the computation once the GPU reaches 95 ∘ C {}^{\\circ}\\mathrm{C} , while thermal throttling gradually reduces the clock frequency starting at 90 ∘ C {}^{\\circ}\\mathrm{C} . Three optimization algorithms, greedy, genetic algorithm, and particle swarm optimization, were compared against uniform allocation and thermal headroom allocation. We performed simulations using 6, 10, 20, and 200 GPUs across ten different initial temperature configurations. We also measured the computational overhead of each algorithm. Compared with uniform allocation, the proposed greedy algorithm reduced average execution time by 3.41% - 3.59% under the hard limit and 2.38% - 2.56% under thermal throttling for workloads averaging 60 GEMM tasks per GPU. The results show that predictive workload distribution can reduce overall computation time while holding GPU temperatures within allowable limits. Index Terms: Data center thermal management, workload allocation, scheduling, optimization"
+  },
+  {
+   "key": "arxiv:2612.49615",
+   "source": "arXiv",
+   "id": "2612.49615",
+   "title": "IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs",
+   "abstract": "Data-intensive AI workloads increasingly access data on NVMe SSDs, yet the per-I/O cost of NVMe queue processing can exhaust CPU cycles before next-generation SSDs reach their throughput limit. We propose IAU, an I/O Assistant Uncore that integrates NVMe queue execution into the CPU's cache-coherent domain. IAU retains request state on chip, generates NVMe commands and their data pointers on demand, and processes completions. A CPU core posts a compact 32-Byte descriptor per I/O, signals IAU once per batch, and reads 16-Byte completion records. We evaluate the IAU fast path on real 5th-generation Intel Xeon cores with emulated next-generation SSDs and a timing model of IAU. For 4~KB reads, IAU achieves up to 1.95$\\times$ the host-side I/O processing throughput of native SPDK, with a 1.9$\\times$ gain across eight cores sharing one modeled IAU. RTL synthesis in ASAP7 7~nm at 300~MHz estimates an area of 0.33~mm$^2$, including 0.727~MB of SRAM, and power of 0.18~W. The work is available at https://github.com/fangyunh/IAU.git.",
+   "authors": [
+    {
+     "name": "Yunhua Fang",
+     "affiliations": []
+    },
+    {
+     "name": "Rui Xie",
+     "affiliations": []
+    },
+    {
+     "name": "Asad Ul Haq",
+     "affiliations": []
+    },
+    {
+     "name": "Linsen Ma",
+     "affiliations": []
+    },
+    {
+     "name": "Kaoutar El Maghraoui",
+     "affiliations": []
+    },
+    {
+     "name": "Naigang Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Meng Wang",
+     "affiliations": []
+    },
+    {
+     "name": "Tong Zhang",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.DC",
+    "cs.AR"
+   ],
+   "primary_category": "cs.DC",
+   "date": "2026-12-31",
+   "url": "https://arxiv.org/abs/2612.49615",
+   "matched_terms": [
+    "ai workloads"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "IAU: Assisting the CPU for Next-Generation Multi-Million-IOPS NVMe SSDs Thanks: Yunhua Fang, Rui Xie, Asad Ul Haq, Linsen Ma, Meng Wang, and Tong Zhang are with the Rensselaer Polytechnic Institute, Troy, NY 12180 USA. Thanks: Kaoutar El Maghraoui and Naigang Wang are with IBM T.J. Watson Research Center, Yorktown Heights, NY 10598 USA. Yunhua Fang Rui Xie Asad Ul Haq Linsen Ma Kaoutar El Maghraoui Affiliation: Naigang Wang , Meng Wang , Tong Zhang Abstract Data-intensive AI workloads increasingly access data on NVMe SSDs, yet the per-I/O cost of NVMe queue processing can exhaust CPU cycles before next-generation SSDs reach their throughput limit. We propose IAU, an I/O Assistant Uncore that integrates NVMe queue execution into the CPU’s cache-coherent domain. IAU retains request state on chip, generates NVMe commands and their data pointers on demand, and processes completions. A CPU core posts a compact 32-Byte descriptor per I/O, signals IAU once per batch, and reads 16-Byte completion records. We evaluate the IAU fast path on real 5th-generation Intel Xeon cores with emulated next-generation SSDs and a timing model of IAU. For 4 KB reads, IAU achieves up to 1.95 × \\times the host-side I/O processing throughput of native SPDK, with a 1.9 × \\times gain across eight cores sharing one modeled IAU. RTL synthesis in ASAP7 7 nm at 300 MHz estimates an area of 0.33 mm 2 , including 0.727 MB of SRAM, and power of 0.18 W. The work is available at https://github.com/fangyunh/IAU.git . Index Terms: SSD, NVMe, CPU uncore, I/O offload, SPDK, AI storage."
+  },
+  {
+   "key": "arxiv:2612.49457",
+   "source": "arXiv",
+   "id": "2612.49457",
+   "title": "From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools",
+   "abstract": "Transmission interconnection studies for large loads, such as data center campuses, typically require multiple engineering specialists and simulation tools. This work demonstrates an end-to-end autonomous transmission planning framework driven by large language model (LLM) agents, integrating steady-state, phasor-domain dynamic, and electromagnetic transient (EMT) analyses. A master agent interprets study requirements, formulates a study plan, coordinates specialist agents, and synthesizes their findings into a unified engineering report. The specialist agents independently construct and execute simulation studies using existing computational platforms without modifying their underlying implementations. Structured messages, immutable result packets, and computational agreement checks enable traceable coordination, with the entire workflow observable through a live dashboard. The framework is demonstrated through a 300 MW large-load interconnection study on the public ACTIVSg200 transmission network. In the fourth of four developmental runs, the agents completed the workflow in approximately 40 minutes, executing 58 simulation processes, recording 22 agent decisions, and resolving three inter-agent disagreements. Across the four runs, the agents consistently identified the principal network constraints, although their reinforcement recommendations varied. The identified tool limitations have since been addressed, but the original agent-generated report is reproduced unedited to preserve the integrity of the recorded demonstration. This work demonstrates the potential of AI agents to transform power system planning from manually orchestrated studies into autonomous, cross-domain engineering workflows, while recognizing the need for independent verification and engineering oversight before practical deployment.",
+   "authors": [
+    {
+     "name": "Tianqi Hong",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "eess.SY"
+   ],
+   "primary_category": "eess.SY",
+   "date": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.49457",
+   "matched_terms": [
+    "data center"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools Tianqi Hong Affiliation: University of Georgia , Athens , Georgia , USA email: tianqi.hong@uga.edu Abstract. Transmission interconnection studies for large loads, such as data center campuses, typically require multiple engineering specialists and simulation tools. This work demonstrates an end-to-end autonomous transmission planning framework driven by large language model (LLM) agents, integrating steady-state, phasor-domain dynamic, and electromagnetic transient (EMT) analyses. A master agent interprets study requirements, formulates a study plan, coordinates specialist agents, and synthesizes their findings into a unified engineering report. The specialist agents independently construct and execute simulation studies using existing computational platforms without modifying their underlying implementations. Structured messages, immutable result packets, and computational agreement checks enable traceable coordination, with the entire workflow observable through a live dashboard. The framework is demonstrated through a 300 MW large-load interconnection study on the public ACTIVSg200 transmission network. In the fourth of four developmental runs, the agents completed the workflow in approximately 40 minutes, executing 58 simulation processes, recording 22 agent decisions, and resolving three inter-agent disagreements. Across the four runs, the agents consistently identified the principal network constraints, although their reinforcement recommendations varied. The identified tool limitations have since been addressed, but the original agent-generated report is reproduced unedited to preserve the integrity of the recorded demonstration. This work demonstrates the potential of AI agents to transform power system planning from manually orchestrated studies into autonomous, cross-domain engineering workflows, while recognizing the need for independent verification and engineering oversight before practical deployment. Keywords: large language models, multi-agent systems, power system planning, large-load interconnection, data centers, electromagnetic transient simulation"
+  },
+  {
+   "key": "arxiv:2612.49421",
+   "source": "arXiv",
+   "id": "2612.49421",
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "abstract": "To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution network. At batch size 100, geometric mean speedups over NVIDIA cuDSS are 1.55x and 1.26x for transmission and distribution, respectively. 4) Sparse implicit differentiation of AC power flow, which supports more efficient learning while adding only 15.6% and 48.9% to the respective forward solve times on the two largest networks. Using four GH200 GPUs, SAGEflex trained 1,020,000 agents without parameter sharing for 614,400 environment steps in 1.82 hours on a 1,024,206-node network (comparable in scale to the UK electricity grid down to the lowest secondary substation level).",
+   "authors": [
+    {
+     "name": "Yihong Zhou",
+     "affiliations": []
+    },
+    {
+     "name": "Dylan Cope",
+     "affiliations": []
+    },
+    {
+     "name": "Hongtai Zeng",
+     "affiliations": []
+    },
+    {
+     "name": "Abhishek Dasgupta",
+     "affiliations": []
+    },
+    {
+     "name": "James Briant",
+     "affiliations": []
+    },
+    {
+     "name": "Jakob Foerster",
+     "affiliations": []
+    },
+    {
+     "name": "Thomas Morstyn",
+     "affiliations": []
+    }
+   ],
+   "categories": [
+    "cs.AI",
+    "eess.SY"
+   ],
+   "primary_category": "cs.AI",
+   "date": "2026-12-30",
+   "url": "https://arxiv.org/abs/2612.49421",
+   "matched_terms": [
+    "gpu",
+    "gpus"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_block": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility James Briant Affiliation: University of Oxford Affiliation: University of Oxford Jakob Foerster Affiliation: University of Oxford Affiliation: University of Oxford Thomas Morstyn Affiliation: University of Oxford Correspondence to: thomas.morstyn@eng.ox.ac.uk Affiliation: University of Oxford Correspondence to: thomas.morstyn@eng.ox.ac.uk Yihong Zhou Affiliation: University of Oxford Affiliation: University of Oxford Dylan Cope Affiliation: University of Oxford Affiliation: University of Oxford Hongtai Zeng Affiliation: University of Oxford Affiliation: University of Oxford Abhishek Dasgupta Affiliation: University of Oxford Affiliation: University of Oxford James Briant Affiliation: University of Oxford Affiliation: University of Oxford Jakob Foerster Affiliation: University of Oxford Affiliation: University of Oxford Thomas Morstyn Affiliation: University of Oxford Correspondence to: thomas.morstyn@eng.ox.ac.uk Affiliation: University of Oxford Correspondence to: thomas.morstyn@eng.ox.ac.uk Abstract To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2 × 14.2\\times . With 3,000 agents, SAGEflex achieves 626.3 626.3 – 818.9 × 818.9\\times the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116 × 116\\times faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142 × 142\\times faster than OpenDSS on an 853,503-node distribution network. At batch size 100, geometric mean speedups over NVIDIA cuDSS are 1.55 × 1.55\\times and 1.26 × 1.26\\times for transmission and distribution, respectively. 4) Sparse implicit differentiation of AC powe"
+  },
+  {
+   "key": "doi:10.1109/tsg.2026.3769650",
+   "source": "journal",
+   "journal": "IEEE Transactions on Smart Grid",
+   "journal_short": "TSG",
+   "doi": "10.1109/tsg.2026.3769650",
+   "title": "Adaptive Battery Control Design for Stable Unplanned Islanding of Microgrids during Weak Grid Contingencies",
+   "abstract": "Unplanned islanding of microgrids from weak utility grids poses significant operational challenges due to large, unpredictable transients and strict ride-through requirements. This paper presents a two-stage adaptive nonlinear control strategy using a battery energy storage system (BESS) to supply active-power support, enabling standards-compliant ride-through and a stable transition to islanded operation. The solution is intended for microgrid operators and facility owners managing weak-grid-connected critical infrastructure, such as data centers, military microgrids, industrial campuses, and other critical facilities. The approach comprises a primary (grid-connected) controller and a secondary (islanded) controller with local sensing at the Point of Common Coupling (PCC) including frequency and breaker status. In the primary stage, a nonlinear microgrid model that captures utility-inertia interaction is linearized at representative loading conditions enabling eigenvalue-trajectory analysis to reveal critical margins. BESS control gains are scheduled subject to power limits, ensuring pre-islanding robustness. In the secondary stage, a Control Lyapunov Function (CLF)-based design framework determines controller gains to restore frequency while explicitly enforcing actuator constraints. A detailed state-space formulation supports the characterization of small-signal transfer functions for primary-stage control, whereas a simplified large-signal model guides secondary-stage regulation. The controller is implemented and validated in CHIL tests, showing reliable performance in both grid-connected and islanded regimes. Results demonstrate under-frequency ride-through per IEEE Std 1547 without nuisance tripping of microgrid assets. The method provides a practical and scalable means to enhance the resilience of microgrids tied to weak grids with a minimal measurement burden at the PCC.",
+   "abstract_source": "openalex",
+   "authors": [
+    {
+     "name": "Luis Montoya",
+     "affiliations": [
+      "North Carolina State University - Raleigh"
+     ]
+    },
+    {
+     "name": "Siye Cen",
+     "affiliations": [
+      "North Carolina State University - Raleigh"
+     ]
+    },
+    {
+     "name": "Souvik Chandra",
+     "affiliations": [
+      "Eaton Research Labs, CO"
+     ]
+    },
+    {
+     "name": "Iqbal Husain",
+     "affiliations": [
+      "North Carolina State University - Raleigh"
+     ]
+    },
+    {
+     "name": "Edward Buck",
+     "affiliations": [
+      "Eaton Research Labs, CO"
+     ]
     }
    ],
    "type": "journal-article",
    "date": "2026-12-30",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129645",
+   "url": "https://doi.org/10.1109/tsg.2026.3769650",
    "matched_terms": [
-    "llm"
+    "data centers"
+   ],
+   "screened_on": "title+abstract",
+   "affiliation_source": "crossref"
+  },
+  {
+   "key": "doi:10.1109/tsg.2026.3769956",
+   "source": "journal",
+   "journal": "IEEE Transactions on Smart Grid",
+   "journal_short": "TSG",
+   "doi": "10.1109/tsg.2026.3769956",
+   "title": "Coordinated BESS and GPU Workload Control for Distribution-Feeder Voltage Regulation via Online Feedback Optimization",
+   "abstract": "",
+   "abstract_source": "",
+   "authors": [
+    {
+     "name": "Md. Hasib Ur Rashid",
+     "affiliations": [
+      "Bangladesh University of Engineering and Technology"
+     ]
+    }
+   ],
+   "type": "journal-article",
+   "date": "2026-12-31",
+   "url": "https://doi.org/10.1109/tsg.2026.3769956",
+   "matched_terms": [
+    "gpu"
    ],
    "screened_on": "title only",
-   "affiliation_source": "not available yet"
+   "affiliation_source": "crossref"
   }
  ],
  "title_only_final": [],
@@ -533,18 +752,6 @@
    "first_seen": "2026-12-30"
   },
   {
-   "source": "TSG",
-   "title": "Adaptive Battery Control Design for Stable Unplanned Islanding of Microgrids during Weak Grid Contingencies",
-   "url": "https://doi.org/10.1109/tsg.2026.3769650",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "source": "TPWRS",
-   "title": "Investigating the Impact of Incomplete Air Mixing on HVAC-Based Virtual Battery Performance",
-   "url": "https://doi.org/10.1109/tpwrs.2026.3769571",
-   "first_seen": "2026-12-31"
-  },
-  {
    "source": "Applied Energy",
    "title": "Experimental study on air starvation cold-start strategy for 100-kW-level fuel cell stacks",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129601",
@@ -600,19 +807,49 @@
   },
   {
    "source": "Applied Energy",
-   "title": "Negative electrode potential dynamics in hydrogen-vanadium redox flow batteries: implications for high-power-density systems",
-   "url": "https://doi.org/10.1016/j.apenergy.2026.129699",
-   "first_seen": "2026-12-31"
-  },
-  {
-   "source": "Applied Energy",
    "title": "Reliability-constrained techno-economic optimization of a wind-powered hybrid microgrid for de-dieselization: a sub-Arctic Canadian community case study",
    "url": "https://doi.org/10.1016/j.apenergy.2026.129665",
    "first_seen": "2026-12-31"
+  },
+  {
+   "source": "TSG",
+   "title": "Adaptive Hierarchical Neural Representations for High-Resolution Waveform and Synchro-Waveform Modeling and Analytics in Power Systems",
+   "url": "https://doi.org/10.1109/tsg.2026.3769208",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "TSG",
+   "title": "A Hybrid NN-UIO Framework for Detection and Mitigation of Combined FDI and Time-Delay Attacks in Multi-Area AGC Systems",
+   "url": "https://doi.org/10.1109/tsg.2026.3770024",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Power Oscillation and Suppression Method for Paralleled VSG-GFI System under Limited Power Capacity",
+   "url": "https://doi.org/10.1109/tsg.2026.3769909",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "TSG",
+   "title": "Forecasting-Aided State Estimation for Active Distribution Networks via Diffusion-Based Temporal Super-Resolution",
+   "url": "https://doi.org/10.1109/tsg.2026.3769276",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Photoelectric-enhanced ionic osmotic energy conversion based on heterostructured MoS2-GO composite membranes",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129726",
+   "first_seen": "2027-01-01"
+  },
+  {
+   "source": "Applied Energy",
+   "title": "Erratum to “Physical-economic-health coordination for hydrogen-electrified ship power systems: A triple-layer unified framework” [Appl. Energy 426(Part B) (2026) 128672]",
+   "url": "https://doi.org/10.1016/j.apenergy.2026.129644",
+   "first_seen": "2027-01-01"
   }
  ],
- "pending_abstract": 42,
+ "pending_abstract": 45,
  "runs_utc": [
-  "2026-12-31T12:57:29+00:00"
+  "2027-01-01T13:30:07+00:00"
  ]
 }
